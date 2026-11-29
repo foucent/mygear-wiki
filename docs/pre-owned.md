@@ -766,6 +766,16 @@ hide:
       <td>Hurricane Sun (Shin Yubin) | 86g</td>
       <td style="text-align:right">$163</td>
     </tr>
+<tr data-added="2026-11-29" data-category="butterfly">
+      <td><img src="/images/cofferlait-j-code-large-round-tag-fl-87g/01.thumb.webp" data-full-src="/images/cofferlait-j-code-large-round-tag-fl-87g/01.jpg" srcset="/images/cofferlait-j-code-large-round-tag-fl-87g/01.thumb-240.webp 180w, /images/cofferlait-j-code-large-round-tag-fl-87g/01.thumb-480.webp 360w, /images/cofferlait-j-code-large-round-tag-fl-87g/01.thumb.webp 540w, /images/cofferlait-j-code-large-round-tag-fl-87g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Cofferlait | J-Code | Large Round Tag | FL | 87g" loading="lazy" data-gallery="/images/cofferlait-j-code-large-round-tag-fl-87g/01.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/02.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/03.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/04.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/05.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/06.jpg,/images/cofferlait-j-code-large-round-tag-fl-87g/07.jpg"></td>
+      <td>Cofferlait | J-Code | Large Round Tag | FL | 87g</td>
+      <td style="text-align:right">$238</td>
+    </tr>
+<tr data-added="2026-11-29" data-category="butterfly">
+      <td><img src="/images/fan-zd-szlc-y-code-cn-87g/01.thumb.webp" data-full-src="/images/fan-zd-szlc-y-code-cn-87g/01.jpg" srcset="/images/fan-zd-szlc-y-code-cn-87g/01.thumb-240.webp 135w, /images/fan-zd-szlc-y-code-cn-87g/01.thumb-480.webp 270w, /images/fan-zd-szlc-y-code-cn-87g/01.thumb.webp 405w, /images/fan-zd-szlc-y-code-cn-87g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SZLC | Y-Code | CN | 87g" loading="lazy" data-gallery="/images/fan-zd-szlc-y-code-cn-87g/01.jpg,/images/fan-zd-szlc-y-code-cn-87g/02.jpg,/images/fan-zd-szlc-y-code-cn-87g/03.jpg,/images/fan-zd-szlc-y-code-cn-87g/04.jpg,/images/fan-zd-szlc-y-code-cn-87g/05.jpg,/images/fan-zd-szlc-y-code-cn-87g/06.jpg,/images/fan-zd-szlc-y-code-cn-87g/07.jpg"></td>
+      <td>Fan ZD SZLC | Y-Code | CN | 87g</td>
+      <td style="text-align:right">$258</td>
+    </tr>
 <tr data-category="nittaku">
       <td><img src="/images/koki-niwa-st-84g/01.thumb.webp" data-full-src="/images/koki-niwa-st-84g/01.jpg" srcset="/images/koki-niwa-st-84g/01.thumb-240.webp 135w, /images/koki-niwa-st-84g/01.thumb-480.webp 270w, /images/koki-niwa-st-84g/01.thumb.webp 405w, /images/koki-niwa-st-84g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Koki Niwa | ST | 84g" loading="lazy" data-gallery="/images/koki-niwa-st-84g/01.jpg,/images/koki-niwa-st-84g/02.jpg,/images/koki-niwa-st-84g/03.jpg,/images/koki-niwa-st-84g/04.jpg,/images/koki-niwa-st-84g/05.jpg,/images/koki-niwa-st-84g/06.jpg,/images/koki-niwa-st-84g/07.jpg"></td>
       <td>Koki Niwa | ST | 84g</td>
