@@ -8,36 +8,14 @@ hide:
   - toc
 ---
 
-<!-- mg-shop--wide (2026-11-12, user: 「是的 rubbers， pre-owned 也同样进行处理」,
-     following /blades/): the marker gives this page the home page's 1200px
-     measure (uncrate.css), and extra.css turns the grid five-up from 1100px. -->
-<div class="mg-shop mg-shop--wide" markdown="0">
-
-  <section class="mg-home-hero mg-home-hero--shop mg-hero-slides" aria-label="Table tennis rubber photos">
-    <div class="mg-hero-slides__track" aria-hidden="true">
-      <img class="mg-hero-slides__img is-active" src="/images/stock-rubbers/butterfly-dignics-09c.thumb.webp" data-full-src="/images/stock-rubbers/butterfly-dignics-09c.webp" srcset="/images/stock-rubbers/butterfly-dignics-09c.thumb-480.webp 480w, /images/stock-rubbers/butterfly-dignics-09c.thumb.webp 720w, /images/stock-rubbers/butterfly-dignics-09c.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" fetchpriority="high">
-      <img class="mg-hero-slides__img" src="/images/stock-rubbers/neo-h3-national-blue.thumb.webp" data-full-src="/images/stock-rubbers/neo-h3-national-blue.jpg" srcset="/images/stock-rubbers/neo-h3-national-blue.thumb-480.webp 480w, /images/stock-rubbers/neo-h3-national-blue.thumb.webp 720w, /images/stock-rubbers/neo-h3-national-blue.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/stock-rubbers/butterfly-zyre-03.thumb.webp" data-full-src="/images/stock-rubbers/butterfly-zyre-03.webp" srcset="/images/stock-rubbers/butterfly-zyre-03.thumb-480.webp 360w, /images/stock-rubbers/butterfly-zyre-03.thumb.webp 540w, /images/stock-rubbers/butterfly-zyre-03.thumb-1000.webp 750w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/featured-rubbers/star-h3-national-malong.thumb.webp" data-full-src="/images/featured-rubbers/star-h3-national-malong.jpg" srcset="/images/featured-rubbers/star-h3-national-malong.thumb-480.webp 480w, /images/featured-rubbers/star-h3-national-malong.thumb.webp 720w, /images/featured-rubbers/star-h3-national-malong.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/stock-rubbers/butterfly-tenergy-05.thumb.webp" data-full-src="/images/stock-rubbers/butterfly-tenergy-05.webp" srcset="/images/stock-rubbers/butterfly-tenergy-05.thumb-240.webp 240w, /images/stock-rubbers/butterfly-tenergy-05.thumb-480.webp 480w, /images/stock-rubbers/butterfly-tenergy-05.thumb.webp 720w, /images/stock-rubbers/butterfly-tenergy-05.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/stock-rubbers/stiga-mantra-m.thumb.webp" data-full-src="/images/stock-rubbers/stiga-mantra-m.webp" srcset="/images/stock-rubbers/stiga-mantra-m.thumb-480.webp 480w, /images/stock-rubbers/stiga-mantra-m.thumb.webp 720w, /images/stock-rubbers/stiga-mantra-m.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-    </div>
-    <div class="mg-home-hero__inner">
-      <p class="mg-home-hero__brand">MyGear.Top</p>
-      <h1 class="mg-home-hero__title">Table Tennis Rubbers</h1>
-      <p class="mg-home-hero__lead">Prices are in <strong>USD</strong> — tap <strong>+</strong> to build a cart, then WhatsApp checkout for your final total (items + shipping). <strong>Proxy-buy</strong> items are ordered from suppliers only after you confirm, so please allow an extra <strong>2–3 days</strong>.</p>
-      <div class="mg-home-hero__actions">
-        <a class="mg-home-hero__btn mg-home-hero__btn--primary" href="https://wa.me/8618627156285?text=Hello%2C%20I%27d%20like%20a%20quote%20for%20table%20tennis%20rubbers.%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A">Get rubber pricing</a>
-        <a class="mg-home-hero__btn mg-home-hero__btn--ghost" href="/order/">How to Order</a>
-      </div>
-    </div>
-  </section>
-
-</div>
+<!-- The hero band (photo carousel, "MyGear.Top / Table Tennis Rubbers" and the
+     two buttons) was removed on 2026-11-29, following /pre-owned/ (user: 「参照
+     /pre-owned/ 页的样式，以及 Tip 的样式进行优化」). Its one paragraph of copy
+     now runs as the tip below the brand pills. -->
 
 <!-- One list, two ways of getting the rubber. The first thirteen are in our own
      inventory; the rest are ordered from suppliers after you confirm, which is
-     the 2-3 day wait the hero warns about. The difference is said with the
+     the 2-3 day wait the tip below the pills warns about. The difference is said with the
      corner badge on each card rather than with a heading over half the grid, so
      the two kinds sit in one continuous list. -->
 
@@ -65,6 +43,11 @@ hide:
   <button type="button" class="mg-shop-pill" data-category="yasaka" aria-pressed="false">Yasaka</button>
   <button type="button" class="mg-shop-pill" data-category="nittaku" aria-pressed="false">Nittaku</button>
   <button type="button" class="mg-shop-pill" data-category="friendship" aria-pressed="false">Friendship</button>
+</div>
+
+<div class="admonition tip">
+  <p class="admonition-title">Tip</p>
+  <p>Prices are in <strong>USD</strong> — tap <strong>+</strong> to build a cart, then WhatsApp checkout for your final total (items + shipping). <strong>Proxy-buy</strong> items are ordered from suppliers only after you confirm, so please allow an extra <strong>2–3 days</strong>.</p>
 </div>
 
 <!-- The cards are drawn as the shelf's are (2026-11-12, same request): a white

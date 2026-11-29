@@ -9,36 +9,10 @@ hide:
   - toc
 ---
 
-<!-- mg-shop--wide (2026-11-12, user: 「将 /blades/ 的页面宽度和布局优化成和 / 页
-     一样，并将商品显示为一行5列」): the modifier is the page's marker, not a
-     style of its own. uncrate.css keys the home page's 1200px measure on it,
-     and extra.css turns the grid five-up from 1100px. It sits on the hero
-     wrapper because that is the element the page's shop markup starts with.
-     /rubbers/ and /pre-owned/ carry the same marker since the same day's
-     follow-up (「是的 rubbers， pre-owned 也同样进行处理」). -->
-<div class="mg-shop mg-shop--wide" markdown="0">
-
-  <section class="mg-home-hero mg-home-hero--shop mg-hero-slides" aria-label="Table tennis blade photos">
-    <div class="mg-hero-slides__track" aria-hidden="true">
-      <img class="mg-hero-slides__img is-active" src="/images/butterfly-viscaria/01.thumb.webp" data-full-src="/images/butterfly-viscaria/01.jpg" srcset="/images/butterfly-viscaria/01.thumb-240.webp 240w, /images/butterfly-viscaria/01.thumb-480.webp 480w, /images/butterfly-viscaria/01.thumb.webp 720w, /images/butterfly-viscaria/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" fetchpriority="high">
-      <img class="mg-hero-slides__img" src="/images/butterfly-fan-zhendong-alc/02.thumb.webp" data-full-src="/images/butterfly-fan-zhendong-alc/02.jpg" srcset="/images/butterfly-fan-zhendong-alc/02.thumb-240.webp 240w, /images/butterfly-fan-zhendong-alc/02.thumb-480.webp 480w, /images/butterfly-fan-zhendong-alc/02.thumb.webp 720w, /images/butterfly-fan-zhendong-alc/02.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/dhs-hurricane-long-5x/01.thumb.webp" data-full-src="/images/dhs-hurricane-long-5x/01.jpg" srcset="/images/dhs-hurricane-long-5x/01.thumb-240.webp 240w, /images/dhs-hurricane-long-5x/01.thumb-480.webp 480w, /images/dhs-hurricane-long-5x/01.thumb.webp 720w, /images/dhs-hurricane-long-5x/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/stiga-cybershape-wood/01.thumb.webp" data-full-src="/images/stiga-cybershape-wood/01.webp" srcset="/images/stiga-cybershape-wood/01.thumb-240.webp 240w, /images/stiga-cybershape-wood/01.thumb-480.webp 480w, /images/stiga-cybershape-wood/01.thumb.webp 720w, /images/stiga-cybershape-wood/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/tibhar-samsonov-alpha/01.thumb.webp" data-full-src="/images/tibhar-samsonov-alpha/01.jpg" srcset="/images/tibhar-samsonov-alpha/01.thumb-240.webp 160w, /images/tibhar-samsonov-alpha/01.thumb-480.webp 320w, /images/tibhar-samsonov-alpha/01.thumb.webp 480w, /images/tibhar-samsonov-alpha/01.thumb-1000.webp 667w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-      <img class="mg-hero-slides__img" src="/images/butterfly-innerforce-layer-alc/01.thumb.webp" data-full-src="/images/butterfly-innerforce-layer-alc/01.webp" srcset="/images/butterfly-innerforce-layer-alc/01.thumb-480.webp 480w, /images/butterfly-innerforce-layer-alc/01.thumb.webp 720w, /images/butterfly-innerforce-layer-alc/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 96vw, 960px" alt="" width="1200" height="900" decoding="async" loading="lazy">
-    </div>
-    <div class="mg-home-hero__inner">
-      <p class="mg-home-hero__brand">MyGear.Top</p>
-      <h1 class="mg-home-hero__title">Table Tennis Blades</h1>
-      <p class="mg-home-hero__lead">Prices are in <strong>USD</strong> — tap <strong>+</strong> to build a cart, then WhatsApp checkout for your final total (items + shipping).</p>
-      <div class="mg-home-hero__actions">
-        <a class="mg-home-hero__btn mg-home-hero__btn--primary" href="https://wa.me/8618627156285?text=Hello%2C%20I%27d%20like%20a%20quote%20for%20table%20tennis%20blades.%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A">Get new blade pricing</a>
-        <a class="mg-home-hero__btn mg-home-hero__btn--ghost" href="/order/">How to Order</a>
-      </div>
-    </div>
-  </section>
-
-</div>
+<!-- The hero band (photo carousel, "MyGear.Top / Table Tennis Blades" and the
+     two buttons) was removed on 2026-11-29, following /pre-owned/ and /rubbers/
+     (user: 「blades 和 add-ons 也同样进行优化」). Its paragraph of copy now runs
+     as the tip below the brand pills. -->
 
   <!-- Every card in this grid is a price: the badge in the corner says how it
        is bought, and the action line is a cart button. The card's name is the
@@ -69,6 +43,11 @@ hide:
   <button type="button" class="mg-shop-pill" data-category="double-fish" aria-pressed="false">Double Fish</button>
   <button type="button" class="mg-shop-pill" data-category="tibhar" aria-pressed="false">Tibhar</button>
   <button type="button" class="mg-shop-pill" data-category="yasaka" aria-pressed="false">Yasaka</button>
+</div>
+
+<div class="admonition tip">
+  <p class="admonition-title">Tip</p>
+  <p>Prices are in <strong>USD</strong> — tap <strong>+</strong> to build a cart, then WhatsApp checkout for your final total (items + shipping).</p>
 </div>
 
 <div class="mg-preowned-grid mg-preowned-grid--blades mg-preowned-grid--shelf" id="blades-priced" markdown="0" role="list">
