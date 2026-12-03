@@ -27,7 +27,6 @@ hide:
   <button type="button" class="mg-shop-pill" data-category="care" aria-pressed="false">Care</button>
   <button type="button" class="mg-shop-pill" data-category="cases" aria-pressed="false">Cases & Bags</button>
   <button type="button" class="mg-shop-pill" data-category="apparel" aria-pressed="false">Apparel</button>
-  <button type="button" class="mg-shop-pill" data-category="shoes" aria-pressed="false">Shoes</button>
   <button type="button" class="mg-shop-pill" data-category="balls" aria-pressed="false">Balls</button>
   <button type="button" class="mg-shop-pill" data-category="tools" aria-pressed="false">Tools</button>
 </div>
@@ -38,15 +37,6 @@ hide:
 </div>
 
 <div class="mg-preowned-grid mg-preowned-grid--addons mg-preowned-grid--shelf" id="addons-grid" markdown="0" role="list">
-
-  <article class="mg-preowned-card" role="listitem" data-category="shoes">
-    <div class="mg-preowned-card__media">
-      <img src="/images/lining-qilin-2-pe/02.thumb.webp" data-full-src="/images/lining-qilin-2-pe/02.jpg" srcset="/images/lining-qilin-2-pe/02.thumb-480.webp 360w, /images/lining-qilin-2-pe/02.thumb.webp 540w, /images/lining-qilin-2-pe/02.thumb-1000.webp 750w, /images/lining-qilin-2-pe/02.jpg 960w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Li-Ning Qilin 2.0 PE table tennis shoe in blue and white" loading="lazy" decoding="async" data-gallery="/images/lining-qilin-2-pe/02.jpg,/images/lining-qilin-2-pe/04.jpg,/images/lining-qilin-2-pe/05.jpg,/images/lining-qilin-2-pe/06.jpg,/images/lining-qilin-2-pe/07.jpg">
-    </div>
-    <h3 class="mg-preowned-card__title">Fan Zhendong's match shoe — Li-Ning Qilin 2.0 PE</h3>
-    <p class="mg-preowned-card__price">$125</p>
-    <button type="button" class="mg-cart-add mg-preowned-card__cart" aria-label="Add Li-Ning Qilin 2.0 PE to cart" data-name="Li-Ning Qilin 2.0 PE" data-price="125"><span aria-hidden="true">+</span><span>Add to cart</span></button>
-  </article>
 
   <article class="mg-preowned-card" role="listitem" data-category="glue">
     <div class="mg-preowned-card__media">

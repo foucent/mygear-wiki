@@ -4,7 +4,7 @@ icon: tt/blade
 source_url: https://mygear.top/product-category/blade/
 source_title: "Blades"
 imported: 2026-07-24
-description: "Table tennis blades in USD — Butterfly Viscaria CN K-Code, Fan Zhendong Golden, DHS W968 and rare collectibles. WhatsApp quote, worldwide shipping."
+description: "Table tennis blades in USD — Butterfly Viscaria, Fan Zhendong Golden, DHS W968 and rare collectibles. WhatsApp quote, worldwide shipping."
 hide:
   - toc
 ---
@@ -52,24 +52,6 @@ hide:
 
 <div class="mg-preowned-grid mg-preowned-grid--blades mg-preowned-grid--shelf" id="blades-priced" markdown="0" role="list">
 
-  <article class="mg-preowned-card" role="listitem" data-category="butterfly">
-    <div class="mg-preowned-card__media">
-      <span class="mg-preowned-card__badge mg-preowned-card__badge--stock">In stock</span>
-      <img src="/images/stock-blades/brand-new-selected-viscaria.thumb.webp" data-full-src="/images/stock-blades/brand-new-selected-viscaria.webp" srcset="/images/stock-blades/brand-new-selected-viscaria.thumb-240.webp 240w, /images/stock-blades/brand-new-selected-viscaria.thumb-480.webp 480w, /images/stock-blades/brand-new-selected-viscaria.thumb.webp 720w, /images/stock-blades/brand-new-selected-viscaria.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Butterfly Viscaria, CN K-Code, 90-93g, selected" loading="lazy" decoding="async">
-    </div>
-    <h3 class="mg-preowned-card__title">Viscaria | CN | K-Code | 90-93g | Selected</h3>
-    <p class="mg-preowned-card__price">$169</p>
-    <button type="button" class="mg-cart-add mg-preowned-card__cart" aria-label="Add Viscaria | CN | K-Code | 90-93g | Selected to cart" data-name="Viscaria | CN | K-Code | 90-93g | Selected" data-price="169"><span aria-hidden="true">+</span><span>Add to cart</span></button>
-  </article>
-  <article class="mg-preowned-card" role="listitem" data-category="butterfly">
-    <div class="mg-preowned-card__media">
-      <span class="mg-preowned-card__badge mg-preowned-card__badge--stock">In stock</span>
-      <img src="/images/stock-blades/brand-new-selected-fan-zhendong-salc.thumb.webp" data-full-src="/images/stock-blades/brand-new-selected-fan-zhendong-salc.webp" srcset="/images/stock-blades/brand-new-selected-fan-zhendong-salc.thumb-480.webp 480w, /images/stock-blades/brand-new-selected-fan-zhendong-salc.thumb.webp 720w, /images/stock-blades/brand-new-selected-fan-zhendong-salc.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC, CN K-Code, 87-90g, selected" loading="lazy" decoding="async">
-    </div>
-    <h3 class="mg-preowned-card__title">Fan ZD SALC | CN | K-Code | 87-90g | Selected</h3>
-    <p class="mg-preowned-card__price">$219</p>
-    <button type="button" class="mg-cart-add mg-preowned-card__cart" aria-label="Add Fan ZD SALC | CN | K-Code | 87-90g | Selected to cart" data-name="Fan ZD SALC | CN | K-Code | 87-90g | Selected" data-price="219"><span aria-hidden="true">+</span><span>Add to cart</span></button>
-  </article>
   <article class="mg-preowned-card" role="listitem" data-category="dhs">
     <div class="mg-preowned-card__media">
       <span class="mg-preowned-card__badge mg-preowned-card__badge--stock">In stock</span>
