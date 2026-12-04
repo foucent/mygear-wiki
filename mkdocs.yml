@@ -11,10 +11,14 @@ validation:
   nav:
     omitted_files: info
 hooks:
+  # Builds the merged Popular Gear page from the cards in blades.md/rubbers.md.
+  - hooks/popular_gear.py
   - hooks/product_schema.py
   # Gives every product card an id and its own search entry, so a search hit
   # scrolls to the card instead of the top of the page.
   - hooks/search_card_anchors.py
+  # Search box only returns products from the two catalogue pages.
+  - hooks/search_products_only.py
   # The guide articles show their photographs through Markdown, so they arrive
   # without the thumb/srcset every other image is hand-written with.
   - hooks/prose_images.py
@@ -47,7 +51,9 @@ plugins:
   - search
   - redirects:
       redirect_maps:
-        price-list.md: blades.md
+        price-list.md: popular-gear.md
+        blades.md: popular-gear.md
+        rubbers.md: popular-gear.md
         # The page moved from /updates-reviews/ to /updates/; the stub the
         # redirects plugin writes keeps the old URL alive for anything already
         # pointing at it (search results, inbound links, the sitemap's history).
@@ -133,20 +139,20 @@ plugins:
         shop/faq.md: FAQ.md
         shop/faq-and-updates.md: FAQ.md
         shop/how-to-order.md: order.md
-        shop/blades.md: blades.md
-        shop/rubbers.md: rubbers.md
+        shop/blades.md: popular-gear.md
+        shop/rubbers.md: popular-gear.md
         shop/add-ons.md: index.md
         shop/pre-owned.md: pre-owned.md
         shop/shipping-and-delivery.md: FAQ.md
         shop/packaging-and-tracking.md: FAQ.md
         shipping.md: FAQ.md
-        shop/price-list.md: rubbers.md
-        shop/pricing-and-sourcing.md: rubbers.md
+        shop/price-list.md: popular-gear.md
+        shop/pricing-and-sourcing.md: popular-gear.md
         shop/log.md: FAQ.md
-        shop/products/index.md: blades.md
-        shop/products/butterfly-marcos-freitas-alc.md: blades.md
-        shop/products/butterfly-harimoto-innerforce-alc.md: blades.md
-        shop/products/butterfly-harimoto-innerforce-super-zlc.md: blades.md
+        shop/products/index.md: popular-gear.md
+        shop/products/butterfly-marcos-freitas-alc.md: popular-gear.md
+        shop/products/butterfly-harimoto-innerforce-alc.md: popular-gear.md
+        shop/products/butterfly-harimoto-innerforce-super-zlc.md: popular-gear.md
 
 markdown_extensions:
   - toc
@@ -176,6 +182,7 @@ extra_css:
   # The home page's own layout (the Superbuy-recipe page). Last, so its plain
   # rules can beat uncrate.css's card/grid defaults on the elements they share.
   - stylesheets/home-superbuy.css
+  - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
   - stylesheets/pre-owned-preview.css
 
@@ -200,6 +207,7 @@ extra_javascript:
   # The shelf's pills, on all four shop pages since 2026-11-12; a no-op on any
   # page without .mg-shop-pills.
   - javascripts/shop-pills.js
+  - javascripts/popular-gear.js
   # home-sb.js is no longer loaded: its link box, chips and shelf went with
   # the hero on 2026-11-13 (the file stays for the day the box comes back).
   # The home page's racket advisor: five questions, a setup from the shop's
@@ -209,6 +217,8 @@ extra_javascript:
 # Local `mkdocs serve` includes these; production `mkdocs build` / GitHub Pages omit them.
 draft_docs: |
   shop/pricing-and-sourcing.backup.md
+  blades.md
+  rubbers.md
 
 # Hot-reload overrides/ (template notes, header tweaks). docs/ is watched by default.
 watch:
@@ -249,12 +259,12 @@ nav:
   # (/gear/viscaria/, /gear/butterfly/, /gear/dang-qiu/, …; ten of them the
   # players' own setups, seven added on 2026-10-26); they stay out of the nav
   # and keep the URLs they have always had.
-  - Blades: blades.md
-  - Rubbers: rubbers.md
+  - Popular: popular-gear.md
   # 2026-11-07 (user: 「Pre-owned放在rubbers后面」): Pre-owned moved up behind
   # Rubbers. It is a shop category like the two above it, and it had been
   # sitting between the two halves of this list.
   - Pre-owned: pre-owned.md
+  - Library: gear-library.md
   # 2026-11-12 (user: 「将Popular add-ons的商品以 add-ons类目放置在 Pre-owned
   # 之后」): the accessories are a catalogue of their own again, behind the nav
   # entry that sits after Pre-owned. Its page is /add-ons/, rebuilt from the
