@@ -176,6 +176,8 @@ extra_css:
   # The home page's own layout (the Superbuy-recipe page). Last, so its plain
   # rules can beat uncrate.css's card/grid defaults on the elements they share.
   - stylesheets/home-superbuy.css
+  # /pre-owned/ card quick view (MyLure-style two-column modal).
+  - stylesheets/pre-owned-preview.css
 
 extra_javascript:
   - javascripts/img-thumbs.js
@@ -185,6 +187,8 @@ extra_javascript:
   # The pre-order form on /pre-owned/; a no-op on any page without it.
   - javascripts/used-preorder.js
   - javascripts/gallery-lightbox.js
+  # Card click on /pre-owned/ opens the two-column quick view.
+  - javascripts/pre-owned-preview.js
   - javascripts/photo-wall.js
   - javascripts/hero-slides.js
   - javascripts/unit-copy.js
