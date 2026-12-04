@@ -353,77 +353,6 @@
     });
   }
 
-  // The shop cards on /rubbers/ carry the same data-options attribute the
-  // rubber tables do, so a card offers the same thickness / colour picker the
-  // table row would have built. The add button is already in the markup — which
-  // is also why these cards must never be moved back into a table, since
-  // enhanceTables() skips any row that already holds a .mg-cart-add.
-  //
-  // Two card recipes take it. /rubbers/ writes the pre-owned one, whose picker
-  // is the labelled <select> preowned-grid.js used to build there — the wrapper
-  // extra.css sizes for it; a plain .mg-card gets the bare centred one it has
-  // always had. Either way the picker goes in above the button, so the action
-  // line stays the last thing on the card.
-  function enhanceCards() {
-    $all(".mg-card, .mg-preowned-card").forEach(function (card) {
-      if (card.dataset.mgCartReady === "1") return;
-      card.dataset.mgCartReady = "1";
-
-      var preowned = card.classList.contains("mg-preowned-card");
-      var img = card.querySelector(
-        (preowned ? ".mg-preowned-card__media" : ".mg-card__media") + " img"
-      );
-      var btn = card.querySelector(".mg-cart-add");
-      if (!img || !btn) return;
-
-      var options = (img.getAttribute("data-options") || "")
-        .split(",")
-        .map(function (s) {
-          return s.trim();
-        })
-        .filter(Boolean);
-      if (!options.length) return;
-
-      var baseName = btn.getAttribute("data-name") || "";
-      var sel = document.createElement("select");
-      sel.className =
-        "mg-cart-row-options " +
-        (preowned ? "mg-preowned-card__opts-select" : "mg-card__options");
-      sel.setAttribute("aria-label", baseName + " option");
-      options.forEach(function (opt, i) {
-        var o = document.createElement("option");
-        o.value = opt;
-        o.textContent = opt;
-        if (i === 0) o.selected = true;
-        sel.appendChild(o);
-      });
-      function syncCardName() {
-        var full = baseName + " · " + sel.value;
-        btn.setAttribute("data-name", full);
-        btn.setAttribute("aria-label", "Add " + full + " to cart");
-      }
-      sel.addEventListener("change", syncCardName);
-      syncCardName();
-
-      if (preowned) {
-        var optWrap = document.createElement("div");
-        optWrap.className = "mg-preowned-card__opts";
-        var label = document.createElement("label");
-        label.className = "mg-preowned-card__opts-label";
-        label.textContent = "Option";
-        optWrap.appendChild(label);
-        optWrap.appendChild(sel);
-        card.insertBefore(optWrap, btn);
-        return;
-      }
-
-      var more = card.querySelector(".mg-card__more");
-      var copy = card.querySelector(".mg-card__copy");
-      if (more && copy) copy.insertBefore(sel, more);
-      else (copy || card).appendChild(sel);
-    });
-  }
-
   function ensureUi() {
     if ($("#mg-cart-root")) return $("#mg-cart-root");
 
@@ -567,7 +496,6 @@
     // elements are absent.
     enhanceTables();
     enhanceListings();
-    enhanceCards();
     ensureUi();
 
     var cart = normalizeCart(loadCart());
@@ -577,6 +505,19 @@
     document.addEventListener("click", function (e) {
       var add = e.target.closest(".mg-cart-add");
       if (add) {
+        // A card with variants opens its detail view first; the preview's own
+        // Add to cart carries the chosen option and sets data-mg-direct.
+        var optionCard = add.closest(".mg-preowned-card, .mg-card");
+        var hasOptions = optionCard && optionCard.querySelector("[data-options]");
+        if (
+          hasOptions &&
+          window.mgOpenPreview &&
+          add.getAttribute("data-mg-direct") !== "1"
+        ) {
+          e.preventDefault();
+          window.mgOpenPreview(optionCard);
+          return;
+        }
         var name = add.getAttribute("data-name");
         var price = parseFloat(add.getAttribute("data-price"));
         var unique = add.getAttribute("data-unique") === "1";

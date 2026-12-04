@@ -183,9 +183,25 @@
     // 处理」, after /rubbers/ and /blades/). The id is what the pill row's
     // data-grid names, and what the filter below is registered under.
     var shelf = wrap.getAttribute("data-shelf") === "1";
+    var gridId = wrap.getAttribute("data-grid-id") || "pre-owned-grid";
+    var isLibrary = gridId === "gear-library-grid";
+    var LIBRARY_BRANDS = {
+      butterfly: "Butterfly", dhs: "DHS", stiga: "Stiga", tibhar: "Tibhar",
+      donic: "Donic", victas: "Victas", xiom: "Xiom", joola: "Joola",
+      nittaku: "Nittaku", yasaka: "Yasaka", loki: "Loki",
+      "double-fish": "Double Fish", friendship: "Friendship", gewo: "Gewo",
+      andro: "Andro", "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
+      yinhe: "Yinhe", neottec: "Neottec", "sauer-troger": "Sauer & Tröger",
+      darker: "Darker", pimplepark: "PimplePark", "red-black": "Red + Black",
+      "metall-tt": "Metall TT", armstrong: "Armstrong", juic: "Juic",
+      avalox: "Avalox", nexy: "Nexy"
+    };
+    var cartPrefix = wrap.hasAttribute("data-cart-prefix")
+      ? wrap.getAttribute("data-cart-prefix")
+      : "Pre-owned · ";
     if (shelf) {
       grid.classList.add("mg-preowned-grid--shelf");
-      grid.id = "pre-owned-grid";
+      grid.id = gridId;
     }
 
     var available = 0;
@@ -200,13 +216,24 @@
       if (cells.length < 3) return;
       var img = cells[0].querySelector("img");
       var name = (cells[1].textContent || "").trim();
+      var category = tr.getAttribute("data-category") || "";
+      // Rows copied from Popular Gear sell at a firm price and join the cart,
+      // unlike the rest of the library, whose prices are estimates and whose
+      // action is a WhatsApp buy request.
+      var fromPopular = tr.getAttribute("data-popular") === "1";
       var priceCell = cells[2];
       var sold = !!priceCell.querySelector("del");
       // The region the blade is held for; the row is in stock otherwise.
       var reservedFor = (tr.getAttribute("data-reserved") || "").trim();
       var reserved = !!reservedFor;
       var price = parsePrice(priceCell.textContent);
-      if (!name || !(price >= 0)) return;
+      if (!name) return;
+      // Imported catalogue rows carry no price at all — the card asks for one
+      // instead — so the row opts out with data-ask-price.
+      if (!(price >= 0)) {
+        if (tr.getAttribute("data-ask-price") === "1") price = 0;
+        else return;
+      }
       var daysAdded = daysSinceAdded(tr.getAttribute("data-added"));
       var isNew = daysAdded !== null && daysAdded < 3;
 
@@ -241,6 +268,13 @@
       if (img) {
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
+      }
+      if (isLibrary && category) {
+        var brandBadge = document.createElement("span");
+        brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
+        brandBadge.textContent = LIBRARY_BRANDS[category] ||
+          category.replace(/-/g, " ").replace(/\w/g, function (c) { return c.toUpperCase(); });
+        media.appendChild(brandBadge);
       }
       if (sold) {
         var oos = document.createElement("span");
@@ -278,6 +312,15 @@
         var del = document.createElement("del");
         del.textContent = money(price);
         priceEl.appendChild(del);
+      } else if (isLibrary) {
+        // Imported catalogue rows have no price on the card at all; only the
+        // Popular Gear rows (the shop's own stock) show one.
+        if (fromPopular) {
+          var priceValue = document.createElement("span");
+          priceValue.className = "mg-preowned-card__price-value";
+          priceValue.textContent = "$" + Math.round(price);
+          priceEl.appendChild(priceValue);
+        }
       } else {
         priceEl.textContent = money(price);
       }
@@ -310,12 +353,33 @@
         cta.target = "_blank";
         cta.rel = "noopener noreferrer";
         cta.textContent = "Ask about this one";
+      } else if (isLibrary) {
+        if (fromPopular) {
+          cta = document.createElement("button");
+          cta.type = "button";
+          cta.className = "mg-cart-add mg-preowned-card__cart";
+          cta.setAttribute("aria-label", "Add " + name + " to cart");
+          cta.setAttribute("data-name", name);
+          cta.setAttribute("data-price", String(price));
+          cta.innerHTML = "<span aria-hidden='true'>+</span><span>Add to cart</span>";
+        } else {
+          cta = document.createElement("a");
+          cta.className = "mg-preowned-card__buy";
+          cta.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(
+            "Hi, I would like to know the price of: " + name +
+            ". Please confirm availability and shipping."
+          );
+          cta.target = "_blank";
+          cta.rel = "noopener noreferrer";
+          cta.setAttribute("aria-label", "Ask for the price of " + name);
+          cta.innerHTML = "<span>I want to know the price</span><span aria-hidden='true'>&rarr;</span>";
+        }
       } else {
         cta = document.createElement("button");
         cta.type = "button";
         cta.className = "mg-cart-add mg-preowned-card__cart";
         cta.setAttribute("aria-label", "Add " + name + " to cart");
-        cta.setAttribute("data-name", "Pre-owned · " + name);
+        cta.setAttribute("data-name", cartPrefix + name);
         cta.setAttribute("data-price", String(price));
         cta.setAttribute("data-unique", "1");
         cta.innerHTML = "<span aria-hidden='true'>+</span><span>Add to cart</span>";
@@ -323,17 +387,64 @@
 
       card.appendChild(media);
       card.appendChild(title);
-      if (shelf) card.appendChild(priceEl);
-      if (reserved) {
-        // The badge says what; this line says where to. The region alone is
-        // enough — the sentence it used to spell out wrapped to three lines
-        // on the phone for no extra information (2026-11-12).
-        var reserveNote = document.createElement("p");
-        reserveNote.className = "mg-preowned-card__reserve-note";
-        reserveNote.textContent = "Reserved for " + reservedFor;
-        card.appendChild(reserveNote);
+      if (isLibrary) {
+        var summaryText = tr.getAttribute("data-summary") || "";
+        if (summaryText) {
+          var summary = document.createElement("p");
+          summary.className = "mg-preowned-card__summary";
+          summary.textContent = summaryText;
+          card.appendChild(summary);
+        }
+        // Blades show Structure / Play style / Recommended setup. Rubbers in
+        // the library reuse the three slots but label them Type / Play style /
+        // Hardness, so a row can pass its own labels.
+        var specLabels = (tr.getAttribute("data-spec-labels") ||
+          "Structure|Play style|Recommended setup").split("|");
+        var specValues = [
+          [specLabels[0] || "Structure", tr.getAttribute("data-structure") || ""],
+          [specLabels[1] || "Play style", tr.getAttribute("data-style") || ""],
+          [specLabels[2] || "Recommended setup", tr.getAttribute("data-recommend") || ""]
+        ].filter(function (pair) { return pair[1]; });
+        if (specValues.length) {
+          var specList = document.createElement("div");
+          specList.className = "mg-preowned-card__spec-list";
+          specValues.forEach(function (pair) {
+            var row = document.createElement("div");
+            row.className = "mg-preowned-card__spec-row";
+            var label = document.createElement("span");
+            label.textContent = pair[0];
+            var value = document.createElement("strong");
+            value.textContent = pair[1];
+            row.appendChild(label);
+            row.appendChild(value);
+            specList.appendChild(row);
+          });
+          card.appendChild(specList);
+        }
+        if (reserved) {
+          var libraryNote = document.createElement("p");
+          libraryNote.className = "mg-preowned-card__reserve-note";
+          libraryNote.textContent = "Reserved for " + reservedFor;
+          card.appendChild(libraryNote);
+        }
+        var foot = document.createElement("div");
+        foot.className = "mg-preowned-card__foot";
+        foot.appendChild(priceEl);
+        foot.appendChild(cta);
+        card.appendChild(foot);
+      } else {
+        if (shelf) card.appendChild(priceEl);
+        if (reserved) {
+          // The badge says what; this line says where to. The region alone is
+          // enough — the sentence it used to spell out wrapped to three lines
+          // on the phone for no extra information (2026-11-12).
+          var reserveNote = document.createElement("p");
+          reserveNote.className = "mg-preowned-card__reserve-note";
+          reserveNote.textContent = "Reserved for " + reservedFor;
+          card.appendChild(reserveNote);
+        }
+        card.appendChild(cta);
       }
-      card.appendChild(cta);
       if (sold) soldCards.push(card);
       else if (isNew)
         newItems.push({ card: card, name: name, days: daysAdded });
@@ -553,6 +664,7 @@
       if (cells.length < 3) return;
       var img = cells[0].querySelector("img");
       var name = (cells[1].textContent || "").trim();
+      var category = tr.getAttribute("data-category") || "";
       var priceCell = cells[2];
       var price = parsePrice(priceCell.textContent);
       if (!name || !(price >= 0)) return;
