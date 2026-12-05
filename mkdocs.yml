@@ -52,6 +52,9 @@ plugins:
   - redirects:
       redirect_maps:
         price-list.md: popular-gear.md
+        # The page was /gear-library/ while it carried the Library name; the
+        # stub keeps old links and bookmarks landing on /catalog/.
+        gear-library.md: catalog.md
         blades.md: popular-gear.md
         rubbers.md: popular-gear.md
         # The page moved from /updates-reviews/ to /updates/; the stub the
@@ -266,7 +269,7 @@ nav:
   # Rubbers. It is a shop category like the two above it, and it had been
   # sitting between the two halves of this list.
   - Pre-owned: pre-owned.md
-  - Library: gear-library.md
+  - Catalog: catalog.md
   # 2026-11-12 (user: 「将Popular add-ons的商品以 add-ons类目放置在 Pre-owned
   # 之后」): the accessories are a catalogue of their own again, behind the nav
   # entry that sits after Pre-owned. Its page is /add-ons/, rebuilt from the

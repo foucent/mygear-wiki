@@ -1,4 +1,4 @@
-"""Keep the site search to the products on Popular Gear and Gear Library.
+"""Keep the site search to the products on Popular Gear and Catalog.
 
 MkDocs indexes every page by default. The shop wanted the search box to find
 products, not guides, reviews and policy pages, so this hook trims the index
@@ -8,7 +8,7 @@ after search_card_anchors.py has finished writing the per-card entries.
 import json
 import os
 
-PREFIXES = ("popular-gear/#", "gear-library/#")
+PREFIXES = ("popular-gear/#", "catalog/#")
 
 # Material groups the anchored card entries under a document-level entry for
 # their page. With those page entries filtered out, the result list tries to
@@ -16,7 +16,7 @@ PREFIXES = ("popular-gear/#", "gear-library/#")
 # title and link without adding any page copy to the index.
 PARENTS = {
     "popular-gear/": "Popular",
-    "gear-library/": "Library",
+    "catalog/": "Catalog",
 }
 
 

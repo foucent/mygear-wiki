@@ -291,7 +291,7 @@
       badgeEl.textContent = badge
         ? badge.textContent.trim()
         : isLibrary
-        ? "Library"
+        ? "Catalog"
         : "Pre-owned";
       badgeEl.className = "mg-preview__badge" +
         (badge && badge.classList.contains("mg-preowned-card__badge--proxy")
@@ -309,7 +309,7 @@
       var tagName = isPopularGear
         ? (badge ? badge.textContent.trim() : "In stock")
         : isLibrary
-        ? "Library"
+        ? "Catalog"
         : "Pre-owned";
       var tags = parts.slice(1);
       if (!tags.length) tags = [tagName];
