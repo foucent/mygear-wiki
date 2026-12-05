@@ -192,9 +192,7 @@
       "double-fish": "Double Fish", friendship: "Friendship", gewo: "Gewo",
       "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
       yinhe: "Yinhe", neottec: "Neottec", "sauer-troger": "Sauer & Tröger",
-      darker: "Darker", pimplepark: "PimplePark", "red-black": "Red + Black",
-      "metall-tt": "Metall TT", armstrong: "Armstrong", juic: "Juic",
-      avalox: "Avalox", nexy: "Nexy", tsp: "TSP"
+      darker: "Darker", pimplepark: "PimplePark", tsp: "TSP"
     };
     var cartPrefix = wrap.hasAttribute("data-cart-prefix")
       ? wrap.getAttribute("data-cart-prefix")
@@ -404,7 +402,11 @@
           [specLabels[0] || "Structure", tr.getAttribute("data-structure") || ""],
           [specLabels[1] || "Play style", tr.getAttribute("data-style") || ""],
           [specLabels[2] || "Recommended setup", tr.getAttribute("data-recommend") || ""]
-        ].filter(function (pair) { return pair[1]; });
+        ].filter(function (pair) {
+          // The Library cards stop after the product's own facts; a suggested
+          // rubber pairing only ever appeared on the Popular Gear imports.
+          return pair[1] && pair[0] !== "Recommended setup";
+        });
         if (specValues.length) {
           var specList = document.createElement("div");
           specList.className = "mg-preowned-card__spec-list";
