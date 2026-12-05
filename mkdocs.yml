@@ -208,6 +208,8 @@ extra_javascript:
   # page without .mg-shop-pills.
   - javascripts/shop-pills.js
   - javascripts/popular-gear.js
+  # Sticky search + brand filter for the long Gear Library shelf.
+  - javascripts/gear-library-toolbar.js
   # home-sb.js is no longer loaded: its link box, chips and shelf went with
   # the hero on 2026-11-13 (the file stays for the day the box comes back).
   # The home page's racket advisor: five questions, a setup from the shop's
