@@ -190,11 +190,11 @@
       donic: "Donic", victas: "Victas", xiom: "Xiom", joola: "Joola",
       nittaku: "Nittaku", yasaka: "Yasaka", loki: "Loki",
       "double-fish": "Double Fish", friendship: "Friendship", gewo: "Gewo",
-      andro: "Andro", "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
+      "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
       yinhe: "Yinhe", neottec: "Neottec", "sauer-troger": "Sauer & Tröger",
       darker: "Darker", pimplepark: "PimplePark", "red-black": "Red + Black",
       "metall-tt": "Metall TT", armstrong: "Armstrong", juic: "Juic",
-      avalox: "Avalox", nexy: "Nexy"
+      avalox: "Avalox", nexy: "Nexy", tsp: "TSP"
     };
     var cartPrefix = wrap.hasAttribute("data-cart-prefix")
       ? wrap.getAttribute("data-cart-prefix")
@@ -269,7 +269,7 @@
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
       }
-      if (isLibrary && category) {
+      if (shelf && category) {
         var brandBadge = document.createElement("span");
         brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
         brandBadge.textContent = LIBRARY_BRANDS[category] ||
@@ -310,7 +310,7 @@
       priceEl.className = "mg-preowned-card__price";
       if (sold) {
         var del = document.createElement("del");
-        del.textContent = money(price);
+        del.textContent = shelf ? "$" + Math.round(price) : money(price);
         priceEl.appendChild(del);
       } else if (isLibrary) {
         // Imported catalogue rows have no price on the card at all; only the
@@ -322,7 +322,7 @@
           priceEl.appendChild(priceValue);
         }
       } else {
-        priceEl.textContent = money(price);
+        priceEl.textContent = shelf ? "$" + Math.round(price) : money(price);
       }
       if (!shelf) {
         title.appendChild(document.createTextNode(" "));
@@ -432,8 +432,21 @@
         foot.appendChild(priceEl);
         foot.appendChild(cta);
         card.appendChild(foot);
+      } else if (shelf) {
+        // /pre-owned/ now wears the same card as the Library: the price and
+        // the action share one foot at the bottom of the tile.
+        if (reserved) {
+          var shelfNote = document.createElement("p");
+          shelfNote.className = "mg-preowned-card__reserve-note";
+          shelfNote.textContent = "Reserved for " + reservedFor;
+          card.appendChild(shelfNote);
+        }
+        var shelfFoot = document.createElement("div");
+        shelfFoot.className = "mg-preowned-card__foot";
+        shelfFoot.appendChild(priceEl);
+        shelfFoot.appendChild(cta);
+        card.appendChild(shelfFoot);
       } else {
-        if (shelf) card.appendChild(priceEl);
         if (reserved) {
           // The badge says what; this line says where to. The region alone is
           // enough — the sentence it used to spell out wrapped to three lines
@@ -537,11 +550,15 @@
     // revealed, and which brand the pill row asks for — so a filter can never
     // be undone by the next batch of cards arriving.
     var filterCat = "all";
+    var searchQuery = "";
 
     function shown(card) {
-      return (
-        filterCat === "all" || card.getAttribute("data-category") === filterCat
-      );
+      var catOK =
+        filterCat === "all" || card.getAttribute("data-category") === filterCat;
+      var textOK =
+        !searchQuery ||
+        (card.getAttribute("data-name") || "").toLowerCase().indexOf(searchQuery) !== -1;
+      return catOK && textOK;
     }
 
     function sync() {
@@ -604,6 +621,18 @@
         // the batch is there to keep the first paint light, not to hide what a
         // filter asked for. Going back to All keeps what has been revealed.
         if (filterCat !== "all" && visible < allCards.length) {
+          revealUpTo(allCards.length);
+        } else {
+          sync();
+        }
+      };
+
+      // The Library toolbar's text search joins the same state, so a match
+      // beyond the first batch is revealed instead of staying hidden.
+      window.mgGridQueries = window.mgGridQueries || {};
+      window.mgGridQueries[grid.id] = function (query) {
+        searchQuery = (query || "").trim().toLowerCase();
+        if (searchQuery && visible < allCards.length) {
           revealUpTo(allCards.length);
         } else {
           sync();
