@@ -809,11 +809,7 @@ hide:
       <td>Donic Original True Carbon</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-joo-sae-hyuk-ii.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-joo-sae-hyuk-ii.jpg" alt="Nexy Joo Sae Hyuk II" loading="lazy" decoding="async"></td>
-      <td>Nexy Joo Sae Hyuk II</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="xiom">
       <td><img src="/images/gear-library-tt11/tt11-xiom-tetra-tmxi.jpg" data-full-src="/images/gear-library-tt11/tt11-xiom-tetra-tmxi.jpg" alt="Xiom Tetra TMXi" loading="lazy" decoding="async"></td>
       <td>Xiom Tetra TMXi</td>
@@ -977,11 +973,7 @@ hide:
       <td>Yasaka Masamune</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="avalox">
-      <td><img src="/images/gear-library-tt11/tt11-avalox-p700.jpg" data-full-src="/images/gear-library-tt11/tt11-avalox-p700.jpg" alt="Avalox P700" loading="lazy" decoding="async"></td>
-      <td>Avalox P700</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="xiom">
       <td><img src="/images/gear-library-tt11/tt11-38647-xiom-aigis-7.jpg" data-full-src="/images/gear-library-tt11/tt11-38647-xiom-aigis-7.jpg" alt="Xiom Aigis 7" loading="lazy" decoding="async"></td>
       <td>Xiom Aigis 7</td>
@@ -1068,11 +1060,7 @@ hide:
       <td>Stiga Allround Evolution</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-joo-sae-hyuk.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-joo-sae-hyuk.jpg" alt="Nexy Joo Sae Hyuk" loading="lazy" decoding="async"></td>
-      <td>Nexy Joo Sae Hyuk</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-koki-niwa-wood-blue-edge-10th-limited-edition.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-koki-niwa-wood-blue-edge-10th-limited-edition.jpg" alt="Victas Koki Niwa Wood Blue Edge 10th Limited Edition" loading="lazy" decoding="async"></td>
       <td>Victas Koki Niwa Wood Blue Edge 10th Limited Edition</td>
@@ -1281,11 +1269,6 @@ hide:
 <tr data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-ovtcharov-1-senso.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-ovtcharov-1-senso.jpg" alt="Donic Original №1 Senso" loading="lazy" decoding="async"></td>
       <td>Donic Original №1 Senso</td>
-      <td style="text-align:right"></td>
-    </tr>
-<tr data-ask-price="1" data-category="avalox">
-      <td><img src="/images/gear-library-tt11/tt11-avalox-p500.jpg" data-full-src="/images/gear-library-tt11/tt11-avalox-p500.jpg" alt="Avalox P500" loading="lazy" decoding="async"></td>
-      <td>Avalox P500</td>
       <td style="text-align:right"></td>
     </tr>
 
@@ -1981,11 +1964,6 @@ hide:
       <td>Tibhar Balsa Allround 50</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-pro-alc.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-pro-alc.jpg" alt="Nexy Pro ALC+" loading="lazy" decoding="async"></td>
-      <td>Nexy Pro ALC+</td>
-      <td style="text-align:right"></td>
-    </tr>
 
 <tr data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-balsa-carbo-certran-fibre.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-balsa-carbo-certran-fibre.jpg" alt="Donic Balsa Carbo Certran Fibre" loading="lazy" decoding="async"></td>
@@ -2236,11 +2214,7 @@ hide:
       <td>Donic Burn OFF</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak.jpg" alt="Red + Black Kazak" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-tt-blade-victas-fire-fall-fc.jpg" data-full-src="/images/gear-library-tt11/tt11-tt-blade-victas-fire-fall-fc.jpg" alt="Victas Fire Fall FC" loading="lazy" decoding="async"></td>
       <td>Victas Fire Fall FC</td>
@@ -2294,11 +2268,7 @@ hide:
       <td>Donic New Impuls 7.5</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="metall-tt">
-      <td><img src="/images/gear-library-tt11/tt11-metall-tt-black-all.jpg" data-full-src="/images/gear-library-tt11/tt11-metall-tt-black-all.jpg" alt="Metall TT Black All+" loading="lazy" decoding="async"></td>
-      <td>Metall TT Black All+</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-fortino-force.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-fortino-force.jpg" alt="Tibhar Fortino Force" loading="lazy" decoding="async"></td>
       <td>Tibhar Fortino Force</td>
@@ -2314,11 +2284,7 @@ hide:
       <td>Tibhar IV-L Light Contact</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak-d.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak-d.jpg" alt="Red + Black Kazak D" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak D</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="joola">
       <td><img src="/images/gear-library-tt11/tt11-joola-proline-aw5.jpg" data-full-src="/images/gear-library-tt11/tt11-joola-proline-aw5.jpg" alt="Joola ProLine AW5" loading="lazy" decoding="async"></td>
       <td>Joola ProLine AW5</td>
@@ -2329,11 +2295,7 @@ hide:
       <td>Yinhe HAM Yu Song</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-1st-dan.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-1st-dan.jpg" alt="Red + Black 1st Dan" loading="lazy" decoding="async"></td>
-      <td>Red + Black 1st Dan</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-fire-fall-ac-new.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-fire-fall-ac-new.jpg" alt="Victas Fire Fall AC" loading="lazy" decoding="async"></td>
       <td>Victas Fire Fall AC</td>
@@ -2416,11 +2378,7 @@ hide:
       <td>Tibhar Techno Power Contact</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak-special.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak-special.jpg" alt="Red + Black Kazak Special" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak Special</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-gladias-ex.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-gladias-ex.jpg" alt="Victas Gladias EX" loading="lazy" decoding="async"></td>
       <td>Victas Gladias EX</td>
@@ -2472,11 +2430,7 @@ hide:
       <td>Joola J Offense</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak-a.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak-a.jpg" alt="Red + Black Kazak A" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak A</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-fire-fall-hc.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-fire-fall-hc.jpg" alt="Victas Fire Fall HC" loading="lazy" decoding="async"></td>
       <td>Victas Fire Fall HC</td>
@@ -2507,22 +2461,13 @@ hide:
       <td>Victas Koki Niwa Regias</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="metall-tt">
-      <td><img src="/images/gear-library-tt11/tt11-metall-tt-doom-all.jpg" data-full-src="/images/gear-library-tt11/tt11-metall-tt-doom-all.jpg" alt="Metall TT Doom ALL" loading="lazy" decoding="async"></td>
-      <td>Metall TT Doom ALL</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="nittaku">
       <td><img src="/images/gear-library-tt11/tt11-nittaku-large-dratsuka.jpg" data-full-src="/images/gear-library-tt11/tt11-nittaku-large-dratsuka.jpg" alt="Nittaku Large Dratsuka" loading="lazy" decoding="async"></td>
       <td>Nittaku Large Dratsuka</td>
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-intense.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-intense.jpg" alt="Red + Black Intense" loading="lazy" decoding="async"></td>
-      <td>Red + Black Intense</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-ask-price="1" data-category="joola">
       <td><img src="/images/gear-library-tt11/tt11-joola-j-allround.jpg" data-full-src="/images/gear-library-tt11/tt11-joola-j-allround.jpg" alt="Joola J Allround" loading="lazy" decoding="async"></td>
       <td>Joola J Allround</td>
@@ -2589,11 +2534,7 @@ hide:
       <td>DHS Bo All-Wood</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak-c.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak-c.jpg" alt="Red + Black Kazak C" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak C</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-t-10s.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-t-10s.jpg" alt="Yinhe T-10s" loading="lazy" decoding="async"></td>
       <td>Yinhe T-10s</td>
@@ -2621,11 +2562,6 @@ hide:
       <td>Yinhe T-1s</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-kazak-ds.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-kazak-ds.jpg" alt="Red + Black Kazak DS" loading="lazy" decoding="async"></td>
-      <td>Red + Black Kazak DS</td>
-      <td style="text-align:right"></td>
-    </tr>
 
 <tr data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-persson-exclusive-off.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-persson-exclusive-off.jpg" alt="Donic Persson Exclusive OFF" loading="lazy" decoding="async"></td>
@@ -2649,11 +2585,7 @@ hide:
       <td>Tibhar Champ</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="red-black">
-      <td><img src="/images/gear-library-tt11/tt11-red-black-bolt.jpg" data-full-src="/images/gear-library-tt11/tt11-red-black-bolt.jpg" alt="Red + Black Bolt" loading="lazy" decoding="async"></td>
-      <td>Red + Black Bolt</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-evolution-el-s.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-evolution-el-s.jpg" alt="Tibhar Evolution EL-S" loading="lazy" decoding="async"></td>
       <td>Tibhar Evolution EL-S</td>
@@ -3550,11 +3482,6 @@ hide:
       <td>DHS Hurricane 3 Neo 38' Wang Chuqin BH red</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="juic">
-      <td><img src="/images/gear-library-tt11/tt11-juic-999-elite.jpg" data-full-src="/images/gear-library-tt11/tt11-juic-999-elite.jpg" alt="Juic 999 Elite" loading="lazy" decoding="async"></td>
-      <td>Juic 999 Elite</td>
-      <td style="text-align:right"></td>
-    </tr>
 
 <tr data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-pf4-50.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-pf4-50.jpg" alt="DHS PF4-50" loading="lazy" decoding="async"></td>
@@ -3628,11 +3555,6 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="juic">
-      <td><img src="/images/gear-library-tt11/tt11-juic-neo-galaxia.jpg" data-full-src="/images/gear-library-tt11/tt11-juic-neo-galaxia.jpg" alt="Juic Neo Galaxia" loading="lazy" decoding="async"></td>
-      <td>Juic Neo Galaxia</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-vari-spin.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-vari-spin.jpg" alt="Tibhar Vari Spin" loading="lazy" decoding="async"></td>
       <td>Tibhar Vari Spin</td>
@@ -3731,11 +3653,7 @@ hide:
       <td>Joola Rhyzen CMD</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="juic">
-      <td><img src="/images/gear-library-tt11/tt11-juic-neo-anti.jpg" data-full-src="/images/gear-library-tt11/tt11-juic-neo-anti.jpg" alt="Juic Neo Anti" loading="lazy" decoding="async"></td>
-      <td>Juic Neo Anti</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-ritc-802-40-mistery-iii.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-ritc-802-40-mistery-iii.jpg" alt="Friendship RITC 802-40 Mistery III" loading="lazy" decoding="async"></td>
       <td>Friendship RITC 802-40 Mistery III</td>
@@ -3895,11 +3813,7 @@ hide:
       <td>Double Fish Polestar P 38'</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-etika-pro-h.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-etika-pro-h.jpg" alt="Nexy Etika Pro H" loading="lazy" decoding="async"></td>
-      <td>Nexy Etika Pro H</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-triple-regular.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-triple-regular.jpg" alt="Victas Triple Regular" loading="lazy" decoding="async"></td>
       <td>Victas Triple Regular</td>
@@ -4052,11 +3966,7 @@ hide:
       <td>Xiom Vega Elite</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="armstrong">
-      <td><img src="/images/gear-library-tt11/tt11-armstrong-attack-8-l-1.jpg" data-full-src="/images/gear-library-tt11/tt11-armstrong-attack-8-l-1.jpg" alt="Armstrong Attack 8 L" loading="lazy" decoding="async"></td>
-      <td>Armstrong Attack 8 L</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="joola">
       <td><img src="/images/gear-library-tt11/tt11-joola-cwx.jpg" data-full-src="/images/gear-library-tt11/tt11-joola-cwx.jpg" alt="Joola CWX" loading="lazy" decoding="async"></td>
       <td>Joola CWX</td>
@@ -4107,12 +4017,6 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="armstrong">
-      <td><img src="/images/gear-library-tt11/tt11-armstrong-new-chopper-35.jpg" data-full-src="/images/gear-library-tt11/tt11-armstrong-new-chopper-35.jpg" alt="Armstrong New Chopper 35´" loading="lazy" decoding="async"></td>
-      <td>Armstrong New Chopper 35´</td>
-      <td style="text-align:right"></td>
-    </tr>
-
 <tr data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-apollo-5-40.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-apollo-5-40.jpg" alt="Yinhe Apollo 5 (40&#x27;)" loading="lazy" decoding="async"></td>
       <td>Yinhe Apollo 5 (40')</td>
@@ -4152,11 +4056,6 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="metall-tt">
-      <td><img src="/images/gear-library-tt11/tt11-metall-tt-brutal.jpg" data-full-src="/images/gear-library-tt11/tt11-metall-tt-brutal.jpg" alt="Metall TT Brutal" loading="lazy" decoding="async"></td>
-      <td>Metall TT Brutal</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-ask-price="1" data-category="double-fish">
       <td><img src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix-2-35.jpg" data-full-src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix-2-35.jpg" alt="Double Fish Volant-Phoenix-2 35&#x27;" loading="lazy" decoding="async"></td>
       <td>Double Fish Volant-Phoenix-2 35'</td>
@@ -4309,11 +4208,7 @@ hide:
       <td>Tibhar Quantum X PRO violet</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="armstrong">
-      <td><img src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-1.jpg" data-full-src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-1.jpg" alt="Armstrong Attack 8 M" loading="lazy" decoding="async"></td>
-      <td>Armstrong Attack 8 M</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="gewo">
       <td><img src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-53-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-53-hard.jpg" alt="Gewo Nexxus EL Pro 53 Hard" loading="lazy" decoding="async"></td>
       <td>Gewo Nexxus EL Pro 53 Hard</td>
@@ -4510,11 +4405,7 @@ hide:
       <td>DHS Hurricane 3 Neo Liang Jingkun Forehand black</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-etika-47.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-etika-47.jpg" alt="Nexy Etika 47" loading="lazy" decoding="async"></td>
-      <td>Nexy Etika 47</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-backhand-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-backhand-red.jpg" alt="DHS Hurricane 3 Neo 37.5&#x27;Sun Yungsha Backhand red" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 3 Neo 37.5'Sun Yungsha Backhand red</td>
@@ -4554,11 +4445,7 @@ hide:
       <td>Victas Swat PW Spin</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-etika-51.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-etika-51.jpg" alt="Nexy Etika 51" loading="lazy" decoding="async"></td>
-      <td>Nexy Etika 51</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="double-fish">
       <td><img src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix.jpg" data-full-src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix.jpg" alt="Double Fish Volant-Phoenix 39&#x27;" loading="lazy" decoding="async"></td>
       <td>Double Fish Volant-Phoenix 39'</td>
@@ -4603,11 +4490,6 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="juic">
-      <td><img src="/images/gear-library-tt11/tt11-juic-999-chn.jpg" data-full-src="/images/gear-library-tt11/tt11-juic-999-chn.jpg" alt="Juic 999 CHN" loading="lazy" decoding="async"></td>
-      <td>Juic 999 CHN</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-c7-ox.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-c7-ox.jpg" alt="DHS C7 OX" loading="lazy" decoding="async"></td>
       <td>DHS C7 OX</td>
@@ -4619,11 +4501,6 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-ask-price="1" data-category="armstrong">
-      <td><img src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-48-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-48-hard.jpg" alt="Armstrong Attack 8 M 48 (hard)" loading="lazy" decoding="async"></td>
-      <td>Armstrong Attack 8 M 48 (hard)</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-backhand-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-backhand-red.jpg" alt="DHS Hurricane 3 Neo Liang Jingkun Backhand red" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 3 Neo Liang Jingkun Backhand red</td>
@@ -4669,11 +4546,7 @@ hide:
       <td>Double Fish Volant-Phoenix 40'</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-ask-price="1" data-category="armstrong">
-      <td><img src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-super-i-version-43.jpg" data-full-src="/images/gear-library-tt11/tt11-armstrong-attack-8-m-super-i-version-43.jpg" alt="Armstrong Attack 8 M Super-I version 43" loading="lazy" decoding="async"></td>
-      <td>Armstrong Attack 8 M Super-I version 43</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-ellen-off.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-ellen-off.jpg" alt="Tibhar Ellen Off" loading="lazy" decoding="async"></td>
       <td>Tibhar Ellen Off</td>
@@ -4728,11 +4601,6 @@ hide:
 <tr data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-mercury-ii-euro.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-mercury-ii-euro.jpg" alt="Yinhe Mercury III Euro" loading="lazy" decoding="async"></td>
       <td>Yinhe Mercury III Euro</td>
-      <td style="text-align:right"></td>
-    </tr>
-<tr data-ask-price="1" data-category="nexy">
-      <td><img src="/images/gear-library-tt11/tt11-nexy-etika-pro-47.jpg" data-full-src="/images/gear-library-tt11/tt11-nexy-etika-pro-47.jpg" alt="Nexy Etika Pro 47" loading="lazy" decoding="async"></td>
-      <td>Nexy Etika Pro 47</td>
       <td style="text-align:right"></td>
     </tr>
 
