@@ -256,9 +256,12 @@
       card.dataset.price = String(price);
       if (sold) card.dataset.sold = "1";
       if (reserved) card.dataset.reserved = reservedFor;
-      // The brand the row carries; the pill row reads it off the card.
+      // The brand and product type the row carries; the toolbar reads both.
       if (tr.getAttribute("data-category")) {
         card.setAttribute("data-category", tr.getAttribute("data-category"));
+      }
+      if (tr.getAttribute("data-type")) {
+        card.setAttribute("data-type", tr.getAttribute("data-type"));
       }
 
       var media = document.createElement("div");
@@ -386,43 +389,9 @@
       card.appendChild(media);
       card.appendChild(title);
       if (isLibrary) {
-        var summaryText = tr.getAttribute("data-summary") || "";
-        if (summaryText) {
-          var summary = document.createElement("p");
-          summary.className = "mg-preowned-card__summary";
-          summary.textContent = summaryText;
-          card.appendChild(summary);
-        }
-        // Blades show Structure / Play style / Recommended setup. Rubbers in
-        // the library reuse the three slots but label them Type / Play style /
-        // Hardness, so a row can pass its own labels.
-        var specLabels = (tr.getAttribute("data-spec-labels") ||
-          "Structure|Play style|Recommended setup").split("|");
-        var specValues = [
-          [specLabels[0] || "Structure", tr.getAttribute("data-structure") || ""],
-          [specLabels[1] || "Play style", tr.getAttribute("data-style") || ""],
-          [specLabels[2] || "Recommended setup", tr.getAttribute("data-recommend") || ""]
-        ].filter(function (pair) {
-          // The Library cards stop after the product's own facts; a suggested
-          // rubber pairing only ever appeared on the Popular Gear imports.
-          return pair[1] && pair[0] !== "Recommended setup";
-        });
-        if (specValues.length) {
-          var specList = document.createElement("div");
-          specList.className = "mg-preowned-card__spec-list";
-          specValues.forEach(function (pair) {
-            var row = document.createElement("div");
-            row.className = "mg-preowned-card__spec-row";
-            var label = document.createElement("span");
-            label.textContent = pair[0];
-            var value = document.createElement("strong");
-            value.textContent = pair[1];
-            row.appendChild(label);
-            row.appendChild(value);
-            specList.appendChild(row);
-          });
-          card.appendChild(specList);
-        }
+        // The tile is the way into the detail view, so it no longer carries
+        // the action button. The button stays in the DOM, hidden, because the
+        // quick view clicks it to add / ask; the modal owns the visible CTA.
         if (reserved) {
           var libraryNote = document.createElement("p");
           libraryNote.className = "mg-preowned-card__reserve-note";
@@ -431,9 +400,21 @@
         }
         var foot = document.createElement("div");
         foot.className = "mg-preowned-card__foot";
-        foot.appendChild(priceEl);
-        foot.appendChild(cta);
+        if (fromPopular || sold) foot.appendChild(priceEl);
+        if (sold || reserved) {
+          foot.appendChild(cta);
+        } else {
+          // The only visible cue that the tile opens a detail view.
+          var details = document.createElement("span");
+          details.className = "mg-preowned-card__details";
+          details.textContent = "View details →";
+          foot.appendChild(details);
+        }
         card.appendChild(foot);
+        if (!sold && !reserved) {
+          cta.style.display = "none";
+          card.appendChild(cta);
+        }
       } else if (shelf) {
         // /pre-owned/ now wears the same card as the Library: the price and
         // the action share one foot at the bottom of the tile.
@@ -552,15 +533,18 @@
     // revealed, and which brand the pill row asks for — so a filter can never
     // be undone by the next batch of cards arriving.
     var filterCat = "all";
+    var filterType = "all";
     var searchQuery = "";
 
     function shown(card) {
       var catOK =
         filterCat === "all" || card.getAttribute("data-category") === filterCat;
+      var typeOK =
+        filterType === "all" || card.getAttribute("data-type") === filterType;
       var textOK =
         !searchQuery ||
         (card.getAttribute("data-name") || "").toLowerCase().indexOf(searchQuery) !== -1;
-      return catOK && textOK;
+      return catOK && typeOK && textOK;
     }
 
     function sync() {
@@ -635,6 +619,17 @@
       window.mgGridQueries[grid.id] = function (query) {
         searchQuery = (query || "").trim().toLowerCase();
         if (searchQuery && visible < allCards.length) {
+          revealUpTo(allCards.length);
+        } else {
+          sync();
+        }
+      };
+
+      // Blade / rubber filter, same reveal rule as the brand filter.
+      window.mgGridTypes = window.mgGridTypes || {};
+      window.mgGridTypes[grid.id] = function (type) {
+        filterType = type || "all";
+        if (filterType !== "all" && visible < allCards.length) {
           revealUpTo(allCards.length);
         } else {
           sync();

@@ -394,6 +394,9 @@
       }
       var card = e.target.closest("#pre-owned-grid .mg-preowned-card, #gear-library-grid .mg-preowned-card, #popular-gear-grid .mg-preowned-card, .mg-sb .mg-card--player");
       if (!card) return;
+      // Catalogue titles are for reading and copying; the photo and the rest
+      // of the tile still open the quick view.
+      if (e.target.closest("#gear-library-grid .mg-preowned-card__title")) return;
       if (e.target.closest("button, select, option, label, a, input, textarea")) return;
       e.preventDefault();
       e.stopPropagation();
