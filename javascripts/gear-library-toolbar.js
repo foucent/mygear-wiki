@@ -13,6 +13,7 @@
     if (!grid || !toolbar) return;
 
     var search = document.getElementById("gl-search");
+    var type = document.getElementById("gl-type");
     var brand = document.getElementById("gl-brand");
     var count = document.getElementById("gl-count");
     var clear = document.getElementById("gl-clear");
@@ -52,13 +53,15 @@
     function update() {
       var query = (search.value || "").trim().toLowerCase();
       var category = brand.value;
+      var kind = type.value;
       var shown = 0;
       cards.forEach(function (card) {
         var cat = card.getAttribute("data-category") || "";
         var name = (card.getAttribute("data-name") || "").toLowerCase();
         var textOK = !query || name.indexOf(query) !== -1;
         var brandOK = category === "all" || cat === category;
-        if (textOK && brandOK) shown += 1;
+        var typeOK = kind === "all" || card.getAttribute("data-type") === kind;
+        if (textOK && brandOK && typeOK) shown += 1;
       });
       count.textContent =
         shown.toLocaleString() + (shown === 1 ? " item" : " items");
@@ -76,13 +79,22 @@
       update();
     }
 
+    function applyType() {
+      var apply = window.mgGridTypes && window.mgGridTypes["gear-library-grid"];
+      if (apply) apply(type.value);
+      update();
+    }
+
     search.addEventListener("input", applyQuery);
     brand.addEventListener("change", applyBrand);
+    type.addEventListener("change", applyType);
     clear.addEventListener("click", function () {
       search.value = "";
       brand.value = "all";
+      type.value = "all";
       applyQuery();
       applyBrand();
+      applyType();
       search.focus();
     });
     top.addEventListener("click", function () {

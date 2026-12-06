@@ -525,6 +525,20 @@ body:has(#gear-library-grid) .md-content {
   text-align: right;
 }
 
+.md-typeset #gear-library-grid .mg-preowned-card__details {
+  margin-left: auto;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.md-typeset #gear-library-grid .mg-preowned-card:hover .mg-preowned-card__details {
+  color: var(--ab-text);
+}
+
 .md-typeset #gear-library-grid .mg-preowned-card__foot {
   display: flex;
   align-items: center;
@@ -821,6 +835,7 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   outline: 0;
 }
 
+.md-typeset .gl-toolbar__type,
 .md-typeset .gl-toolbar__brand {
   display: inline-flex;
   align-items: center;
@@ -834,6 +849,7 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   white-space: nowrap;
 }
 
+.md-typeset .gl-toolbar__type select,
 .md-typeset .gl-toolbar__brand select {
   height: 38px;
   margin: 0;
@@ -897,17 +913,38 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
     order: 1;
   }
 
+  .md-typeset .gl-toolbar__type,
   .md-typeset .gl-toolbar__brand {
-    flex: 1 1 auto;
+    flex: 1 1 calc(50% - 5px);
+    min-width: 0;
     order: 2;
   }
 
-  .md-typeset .gl-toolbar__count {
+  .md-typeset .gl-toolbar__brand {
     order: 3;
+  }
+
+  .md-typeset .gl-toolbar__type > span,
+  .md-typeset .gl-toolbar__brand > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .md-typeset .gl-toolbar__type select,
+  .md-typeset .gl-toolbar__brand select {
+    width: 100%;
+  }
+
+  .md-typeset .gl-toolbar__count {
+    order: 4;
     margin-left: auto;
   }
 
   .md-typeset .gl-toolbar__clear {
-    order: 4;
+    order: 5;
   }
 }
