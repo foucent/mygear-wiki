@@ -100,15 +100,10 @@ hide:
   <button type="button" class="mg-shop-pill" data-category="butterfly" aria-pressed="false">Butterfly</button>
   <button type="button" class="mg-shop-pill" data-category="dhs" aria-pressed="false">DHS</button>
   <button type="button" class="mg-shop-pill" data-category="stiga" aria-pressed="false">Stiga</button>
-  <button type="button" class="mg-shop-pill" data-category="nittaku" aria-pressed="false">Nittaku</button>
-  <button type="button" class="mg-shop-pill" data-category="darker" aria-pressed="false">Darker</button>
-  <button type="button" class="mg-shop-pill" data-category="donic" aria-pressed="false">Donic</button>
-  <button type="button" class="mg-shop-pill" data-category="joola" aria-pressed="false">Joola</button>
-  <button type="button" class="mg-shop-pill" data-category="tsp" aria-pressed="false">TSP</button>
   <button type="button" class="mg-shop-pill" data-category="victas" aria-pressed="false">Victas</button>
   <button type="button" class="mg-shop-pill" data-category="xiom" aria-pressed="false">Xiom</button>
-  <button type="button" class="mg-shop-pill" data-category="yasaka" aria-pressed="false">Yasaka</button>
-  <button type="button" class="mg-shop-pill" data-category="yinhe" aria-pressed="false">Yinhe</button>
+  <button type="button" class="mg-shop-pill" data-category="nittaku" aria-pressed="false">Nittaku</button>
+  <button type="button" class="mg-shop-pill" data-category="more" aria-pressed="false">More</button>
 </div>
 
 <div class="admonition tip">

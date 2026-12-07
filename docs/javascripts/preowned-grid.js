@@ -536,9 +536,16 @@
     var filterType = "all";
     var searchQuery = "";
 
+    // /pre-owned/ and /catalog/ follow /popular-gear/: only these brands keep
+    // a filter of their own; every other category joins "More".
+    var CORE_BRANDS = [
+      "butterfly", "dhs", "stiga", "tibhar", "victas", "xiom", "nittaku"
+    ];
+
     function shown(card) {
-      var catOK =
-        filterCat === "all" || card.getAttribute("data-category") === filterCat;
+      var category = card.getAttribute("data-category");
+      var group = CORE_BRANDS.indexOf(category) === -1 ? "more" : category;
+      var catOK = filterCat === "all" || group === filterCat;
       var typeOK =
         filterType === "all" || card.getAttribute("data-type") === filterType;
       var textOK =

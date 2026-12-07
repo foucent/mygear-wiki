@@ -21,14 +21,8 @@ hide:
     <button type="button" class="pg-pill" data-pg-brand="tibhar" aria-pressed="false">Tibhar</button>
     <button type="button" class="pg-pill" data-pg-brand="victas" aria-pressed="false">Victas</button>
     <button type="button" class="pg-pill" data-pg-brand="xiom" aria-pressed="false">Xiom</button>
-    <button type="button" class="pg-pill" data-pg-brand="joola" aria-pressed="false">Joola</button>
-    <button type="button" class="pg-pill" data-pg-brand="donic" aria-pressed="false">Donic</button>
     <button type="button" class="pg-pill" data-pg-brand="nittaku" aria-pressed="false">Nittaku</button>
-    <button type="button" class="pg-pill" data-pg-brand="yasaka" aria-pressed="false">Yasaka</button>
-    <button type="button" class="pg-pill" data-pg-brand="loki" aria-pressed="false">Loki</button>
-    <button type="button" class="pg-pill" data-pg-brand="double-fish" aria-pressed="false">Double Fish</button>
-    <button type="button" class="pg-pill" data-pg-brand="friendship" aria-pressed="false">Friendship</button>
-    <button type="button" class="pg-pill" data-pg-brand="gewo" aria-pressed="false">Gewo</button>
+    <button type="button" class="pg-pill" data-pg-brand="more" aria-pressed="false">More</button>
   </div>
 </div>
 

@@ -23,13 +23,21 @@
     );
     if (!cards.length) return;
 
-    // Brand names and totals come from the cards themselves, so the dropdown
-    // always matches what the page actually stocks.
+    // Only these brands get their own option; every other category joins
+    // "More", the same split /popular-gear/ and /pre-owned/ use.
+    var CORE_BRANDS = [
+      "butterfly", "dhs", "stiga", "tibhar", "victas", "xiom", "nittaku"
+    ];
     var labels = {};
     var totals = {};
+    var moreTotal = 0;
     cards.forEach(function (card) {
       var cat = card.getAttribute("data-category");
       if (!cat) return;
+      if (CORE_BRANDS.indexOf(cat) === -1) {
+        moreTotal += 1;
+        return;
+      }
       totals[cat] = (totals[cat] || 0) + 1;
       if (!labels[cat]) {
         var badge = card.querySelector(".mg-preowned-card__badge--brand");
@@ -50,6 +58,13 @@
         brand.appendChild(option);
       });
 
+    if (moreTotal) {
+      var moreOption = document.createElement("option");
+      moreOption.value = "more";
+      moreOption.textContent = "More (" + moreTotal + ")";
+      brand.appendChild(moreOption);
+    }
+
     function update() {
       var query = (search.value || "").trim().toLowerCase();
       var category = brand.value;
@@ -59,7 +74,8 @@
         var cat = card.getAttribute("data-category") || "";
         var name = (card.getAttribute("data-name") || "").toLowerCase();
         var textOK = !query || name.indexOf(query) !== -1;
-        var brandOK = category === "all" || cat === category;
+        var catGroup = CORE_BRANDS.indexOf(cat) === -1 ? "more" : cat;
+        var brandOK = category === "all" || catGroup === category;
         var typeOK = kind === "all" || card.getAttribute("data-type") === kind;
         if (textOK && brandOK && typeOK) shown += 1;
       });
