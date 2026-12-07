@@ -1,0 +1,222 @@
+/* /guide/ — the article and gear-review cards follow the mystyle 素材 shelf:
+   a wide four-column grid of vertical tiles with the cover on top. The gear
+   reviews are generated into #mg-guides-grid, which sits inside .mg-guide-list
+   and becomes display:contents so both runs share one grid. */
+
+body:has(.mg-guide-hub) {
+  background: #fafafa;
+}
+
+body:has(.mg-guide-hub) .md-main,
+body:has(.mg-guide-hub) .md-content {
+  background: #fafafa;
+}
+
+@media screen and (min-width: 1101px) {
+  .md-main__inner:has(.mg-guide-hub) .md-content > .md-content__inner:not([hidden]) {
+    max-width: min(1440px, 100% - 48px);
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+.md-typeset .mg-guide-list {
+  display: grid;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.md-typeset #mg-guides-grid {
+  display: contents;
+}
+
+.md-typeset .mg-guide-list .mg-card--row {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e4e4e7;
+  border-radius: 16px;
+  background: #fff;
+  text-align: left;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.md-typeset .mg-guide-list .mg-card--row:hover {
+  transform: translateY(-2px);
+  border-color: #d4d4d8;
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.08);
+}
+
+.md-typeset .mg-guide-list .mg-card__media {
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: #f4f4f5;
+}
+
+.md-typeset .mg-guide-list .mg-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  aspect-ratio: auto;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.md-typeset .mg-guide-list .mg-card--row:hover .mg-card__media img {
+  transform: scale(1.04);
+}
+
+.md-typeset .mg-guide-list .mg-card__copy {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: flex-start;
+  height: auto;
+  padding: 14.4px 16px 16px;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* The shop card's wrapping row gives these children a 100% flex basis for
+   the row axis; in a column that basis would be a height, so reset it. */
+.md-typeset .mg-guide-list .mg-card__title,
+.md-typeset .mg-guide-list .mg-card__meta,
+.md-typeset .mg-guide-list .mg-card__desc,
+.md-typeset .mg-guide-list .mg-card__more {
+  flex: 0 0 auto;
+}
+
+.md-typeset .mg-guide-list .mg-card__copy > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset .mg-guide-list .mg-card__title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.md-typeset .mg-guide-list .mg-card__title a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.md-typeset .mg-guide-list .mg-card__title a:hover,
+.md-typeset .mg-guide-list .mg-card__title a:focus {
+  color: #52525b !important;
+}
+
+.md-typeset .mg-guide-list .mg-card__meta {
+  margin: 0 0 8px;
+  color: #a1a1aa;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.md-typeset .mg-guide-list .mg-card__desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  margin: 0 0 12px;
+  color: #71717a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.md-typeset .mg-guide-list .mg-card__more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: auto 0 0;
+  padding: 0;
+}
+
+.md-typeset .mg-guide-list .mg-card__more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border: 0;
+  border-radius: 999px;
+  background: #18181b;
+  color: #fff !important;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-transform: none;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset .mg-guide-list .mg-card__more a::after {
+  content: "\2192";
+  font-size: 12px;
+  line-height: 1;
+}
+
+.md-typeset .mg-guide-list .mg-card__more a:hover,
+.md-typeset .mg-guide-list .mg-card__more a:focus {
+  background: #3f3f46;
+  color: #fff !important;
+}
+
+.md-typeset .mg-guide-list .mg-card__or {
+  margin: 0;
+  color: #71717a;
+  font-size: 13px;
+  font-style: normal;
+}
+
+@media screen and (max-width: 1200px) {
+  .md-typeset .mg-guide-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .md-typeset .mg-guide-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset .mg-guide-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

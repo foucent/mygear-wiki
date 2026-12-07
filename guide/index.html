@@ -59,6 +59,8 @@
     
       <link rel="stylesheet" href="../stylesheets/pre-owned-preview.css">
     
+      <link rel="stylesheet" href="../stylesheets/guide-cards.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -74,7 +76,9 @@
   
 
     
-    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><meta property="og:type" content="website">
   <meta property="og:site_name" content="MyGear.Top">
   <meta property="og:title" content="Table Tennis Guides, Blades, Rubbers & Technique | MyGear.Top">
   <meta property="og:description" content="Table tennis guides on MyGear.Top — choosing a blade, fiber construction, rubber hardness and boosting, plus gear reviews and rankings. Eighteen articles and twelve shop reviews.">
@@ -874,6 +878,10 @@
         </div>
       </article>
 
+      <!-- The gear reviews join the same grid, so the page reads as one
+           four-column shelf rather than two lists. -->
+      <div class="mg-card-grid" id="mg-guides-grid" markdown="0"></div>
+
     </div>
   </div>
 
@@ -896,8 +904,6 @@
      the no-JS list. It stays outside .mg-guide-hub so that wrapper keeps
      meaning "the eighteen articles". -->
 <section class="mg-guide-gear" id="popular-gear" markdown="0">
-
-  <div class="mg-card-grid" id="mg-guides-grid" markdown="0"></div>
 
   <div class="mg-guides" markdown="0">
 
@@ -943,54 +949,6 @@
   
 
 
-
-  <h2 id="__comments">Comments</h2>
-  <div id="cusdis_thread"
-    data-host="https://cusdis.com"
-    data-app-id="bbd996e9-3941-467f-91fd-c7324b94c523"
-    data-page-id="guide/index.md"
-    data-page-url="https://mygear.top/guide/"
-    data-page-title="Guides">
-  </div>
-  <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
-  <script>
-    /* Cusdis hosted embed often leaves iframe at ~150px; enforce usable height */
-    (function () {
-      var MIN = 448;
-      function apply() {
-        var iframe = document.querySelector("#cusdis_thread iframe");
-        if (!iframe) return;
-        var h = parseInt(iframe.style.height, 10);
-        if (!h || h < MIN) iframe.style.height = MIN + "px";
-      }
-      window.addEventListener("message", function (e) {
-        try {
-          var data = e.data;
-          if (typeof data === "string") {
-            try { data = JSON.parse(data); } catch (_) {}
-          }
-          var iframe = document.querySelector("#cusdis_thread iframe");
-          if (!iframe) return;
-          var next = null;
-          if (typeof data === "number") next = data;
-          else if (typeof data === "string" && /^\d+$/.test(data)) next = parseInt(data, 10);
-          else if (data && data.from === "cusdis" && data.data != null)
-            next = parseInt(data.data, 10);
-          if (next && next > MIN) iframe.style.height = next + "px";
-          else apply();
-        } catch (_) {
-          apply();
-        }
-      });
-      var root = document.getElementById("cusdis_thread");
-      if (root && window.MutationObserver) {
-        new MutationObserver(apply).observe(root, { childList: true, subtree: true });
-      }
-      [500, 1500, 3000, 6000].forEach(function (ms) {
-        setTimeout(apply, ms);
-      });
-    })();
-  </script>
 
                 
               </article>
