@@ -262,6 +262,10 @@ hide:
         </div>
       </article>
 
+      <!-- The gear reviews join the same grid, so the page reads as one
+           four-column shelf rather than two lists. -->
+      <div class="mg-card-grid" id="mg-guides-grid" markdown="0"></div>
+
     </div>
   </div>
 
@@ -284,8 +288,6 @@ hide:
      the no-JS list. It stays outside .mg-guide-hub so that wrapper keeps
      meaning "the eighteen articles". -->
 <section class="mg-guide-gear" id="popular-gear" markdown="0">
-
-  <div class="mg-card-grid" id="mg-guides-grid" markdown="0"></div>
 
   <div class="mg-guides" markdown="0">
 

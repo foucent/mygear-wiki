@@ -45,6 +45,12 @@
     `summary_large_image` is what tells it to show the picture at full width
     rather than as a thumbnail beside the text. -#}
 {% block extrahead %}
+  {%- if page.url == "guide/" %}
+  {#- The guide cards mirror the mystyle 素材 shelf, which sets them in Inter. -#}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  {%- endif %}
   {%- set og_title = (page.meta.title if page.meta and page.meta.title else (page.title | striptags ~ " - " ~ config.site_name if page.title and not page.is_homepage else config.site_name)) -%}
   {%- set og_desc = page.meta.description if page.meta and page.meta.description else config.site_description -%}
   <meta property="og:type" content="website">

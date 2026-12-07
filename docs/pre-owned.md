@@ -131,6 +131,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-07" data-category="butterfly">
+      <td><img src="/images/harimoto-alc-y-code-89g/01.thumb.webp" data-full-src="/images/harimoto-alc-y-code-89g/01.jpg" alt="Harimoto ALC | Y-code | 89g" loading="lazy" data-gallery="/images/harimoto-alc-y-code-89g/01.jpg,/images/harimoto-alc-y-code-89g/02.jpg,/images/harimoto-alc-y-code-89g/03.jpg,/images/harimoto-alc-y-code-89g/04.jpg,/images/harimoto-alc-y-code-89g/05.jpg,/images/harimoto-alc-y-code-89g/06.jpg,/images/harimoto-alc-y-code-89g/07.jpg"></td>
+      <td>Harimoto ALC | Y-code | 89g</td>
+      <td style="text-align:right">$90</td>
+    </tr>
+<tr data-added="2026-12-07" data-category="butterfly">
+      <td><img src="/images/harimoto-szlc-cn-w-code-90g/01.thumb.webp" data-full-src="/images/harimoto-szlc-cn-w-code-90g/01.jpg" alt="Harimoto SZLC | CN | W-code | 90g" loading="lazy" data-gallery="/images/harimoto-szlc-cn-w-code-90g/01.jpg,/images/harimoto-szlc-cn-w-code-90g/02.jpg,/images/harimoto-szlc-cn-w-code-90g/03.jpg,/images/harimoto-szlc-cn-w-code-90g/04.jpg,/images/harimoto-szlc-cn-w-code-90g/05.jpg,/images/harimoto-szlc-cn-w-code-90g/06.jpg,/images/harimoto-szlc-cn-w-code-90g/07.jpg,/images/harimoto-szlc-cn-w-code-90g/08.jpg"></td>
+      <td>Harimoto SZLC | CN | W-code | 90g</td>
+      <td style="text-align:right">$228</td>
+    </tr>
 <tr data-category="dhs">
       <td><img src="/images/w968-golden-slam-no-35-88g/01.thumb.webp" data-full-src="/images/w968-golden-slam-no-35-88g/01.webp" srcset="/images/w968-golden-slam-no-35-88g/01.thumb-240.webp 180w, /images/w968-golden-slam-no-35-88g/01.thumb-480.webp 360w, /images/w968-golden-slam-no-35-88g/01.thumb.webp 540w, /images/w968-golden-slam-no-35-88g/01.thumb-1000.webp 750w" sizes="(max-width: 759.98px) 46vw, 305px" alt="W968 Golden Slam | No.35 | 88g" loading="lazy" data-gallery="/images/w968-golden-slam-no-35-88g/01.webp,/images/w968-golden-slam-no-35-88g/02.webp,/images/w968-golden-slam-no-35-88g/03.webp,/images/w968-golden-slam-no-35-88g/04.jpg,/images/w968-golden-slam-no-35-88g/05.jpg,/images/w968-golden-slam-no-35-88g/06.webp,/images/w968-golden-slam-no-35-88g/07.webp"></td>
       <td>W968 Golden Slam | No.35 | 88g</td>

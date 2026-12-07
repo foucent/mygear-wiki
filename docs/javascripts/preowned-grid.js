@@ -270,7 +270,7 @@
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
       }
-      if (shelf && category) {
+      if (isLibrary && category) {
         var brandBadge = document.createElement("span");
         brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
         brandBadge.textContent = LIBRARY_BRANDS[category] ||

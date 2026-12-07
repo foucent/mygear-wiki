@@ -188,6 +188,8 @@ extra_css:
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
   - stylesheets/pre-owned-preview.css
+  # /guide/ follows the mystyle 素材 card grid.
+  - stylesheets/guide-cards.css
 
 extra_javascript:
   - javascripts/img-thumbs.js
