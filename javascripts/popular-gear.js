@@ -12,11 +12,21 @@
   var type = "all";
   var brand = "all";
 
+  // Only these brands get their own pill; everything else joins "More".
+  var CORE_BRANDS = [
+    "butterfly", "dhs", "stiga", "tibhar", "victas", "xiom", "nittaku"
+  ];
+
+  function brandOf(card) {
+    var category = card.getAttribute("data-category") || "";
+    return CORE_BRANDS.indexOf(category) !== -1 ? category : "more";
+  }
+
   function apply() {
     var shown = 0;
     cards.forEach(function (card) {
       var typeOK = type === "all" || card.getAttribute("data-type") === type;
-      var brandOK = brand === "all" || card.getAttribute("data-category") === brand;
+      var brandOK = brand === "all" || brandOf(card) === brand;
       var ok = typeOK && brandOK;
       card.hidden = !ok;
       if (ok) shown += 1;
