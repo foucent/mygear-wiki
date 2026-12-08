@@ -126,6 +126,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-09" data-category="dhs">
+      <td><img src="/images/dhs-w968-no-07-88-5g/01.thumb.webp" data-full-src="/images/dhs-w968-no-07-88-5g/01.jpg" alt="DHS W968 | No.07 | 88.5g" loading="lazy" data-gallery="/images/dhs-w968-no-07-88-5g/01.jpg,/images/dhs-w968-no-07-88-5g/02.jpg,/images/dhs-w968-no-07-88-5g/03.jpg,/images/dhs-w968-no-07-88-5g/04.jpg,/images/dhs-w968-no-07-88-5g/05.jpg,/images/dhs-w968-no-07-88-5g/06.jpg,/images/dhs-w968-no-07-88-5g/07.jpg,/images/dhs-w968-no-07-88-5g/08.jpg,/images/dhs-w968-no-07-88-5g/09.jpg"></td>
+      <td>DHS W968 | No.07 | 88.5g</td>
+      <td style="text-align:right">$239</td>
+    </tr>
+<tr data-added="2026-12-09" data-category="dhs">
+      <td><img src="/images/dhs-hurricane-ning-ding-ning-88g/01.thumb.webp" data-full-src="/images/dhs-hurricane-ning-ding-ning-88g/01.jpg" alt="DHS Hurricane Ning | Ding Ning Signature | 88g" loading="lazy" data-gallery="/images/dhs-hurricane-ning-ding-ning-88g/01.jpg,/images/dhs-hurricane-ning-ding-ning-88g/02.jpg,/images/dhs-hurricane-ning-ding-ning-88g/03.jpg,/images/dhs-hurricane-ning-ding-ning-88g/04.jpg,/images/dhs-hurricane-ning-ding-ning-88g/05.jpg,/images/dhs-hurricane-ning-ding-ning-88g/06.jpg,/images/dhs-hurricane-ning-ding-ning-88g/07.jpg,/images/dhs-hurricane-ning-ding-ning-88g/08.jpg"></td>
+      <td>DHS Hurricane Ning | Ding Ning Signature | 88g</td>
+      <td style="text-align:right">$77</td>
+    </tr>
 <tr data-added="2026-12-07" data-category="butterfly">
       <td><img src="/images/harimoto-alc-y-code-89g/01.thumb.webp" data-full-src="/images/harimoto-alc-y-code-89g/01.jpg" alt="Harimoto ALC | Y-code | 89g" loading="lazy" data-gallery="/images/harimoto-alc-y-code-89g/01.jpg,/images/harimoto-alc-y-code-89g/02.jpg,/images/harimoto-alc-y-code-89g/03.jpg,/images/harimoto-alc-y-code-89g/04.jpg,/images/harimoto-alc-y-code-89g/05.jpg,/images/harimoto-alc-y-code-89g/06.jpg,/images/harimoto-alc-y-code-89g/07.jpg"></td>
       <td>Harimoto ALC | Y-code | 89g</td>
