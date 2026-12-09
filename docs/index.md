@@ -237,6 +237,11 @@ hide:
     </div>
   </section>
 
+  <!-- 2026-12-09 (user: 「将 https://mygear.top/add-ons/ 的商品移至
+       https://mygear.top/catalog/，删除 add-ons目录」): /add-ons/ is gone,
+       and its cards are add-on rows in the Catalog. The fifth banner keeps its
+       label — the Catalog's Type filter still calls the category Add-ons — and
+       now opens /catalog/, where the Type dropdown narrows to them. -->
   <section class="mg-sb-features">
     <div class="mg-sb-inner">
       <div class="mg-sb-features__grid">
@@ -261,7 +266,7 @@ hide:
           </span>
           <span class="mg-sb-feature__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-        <a class="mg-sb-feature mg-sb-feature--addons" href="/add-ons/">
+        <a class="mg-sb-feature mg-sb-feature--addons" href="/catalog/">
           <span class="mg-sb-feature__text">
             <span class="mg-sb-feature__eyebrow">Catalogue</span>
             <span class="mg-sb-feature__title">Add-ons</span>

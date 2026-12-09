@@ -18,6 +18,7 @@ hide:
       <option value="all">All types</option>
       <option value="blade">Blades</option>
       <option value="rubber">Rubbers</option>
+      <option value="add-on">Add-ons</option>
     </select>
   </label>
   <label class="gl-toolbar__brand" for="gl-brand">
@@ -4629,6 +4630,71 @@ hide:
       <td><img src="/images/gear-library-tt11/tt11-39074-stiga-helix-lp.jpg" data-full-src="/images/gear-library-tt11/tt11-39074-stiga-helix-lp.jpg" alt="Stiga Helix LP" loading="lazy" decoding="async"></td>
       <td>Stiga Helix LP</td>
       <td style="text-align:right"></td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="dhs">
+      <td><img src="/images/add-ons/dhs-no-15-voc-free-glue.thumb.webp" data-full-src="/images/add-ons/dhs-no-15-voc-free-glue.jpg" alt="DHS No.15 VOC-Free Glue" loading="lazy" decoding="async"></td>
+      <td>DHS No.15 VOC-Free Glue</td>
+      <td style="text-align:right">$8</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="dhs">
+      <td><img src="/images/add-ons/dhs-blade-professional-lacquer.thumb.webp" data-full-src="/images/add-ons/dhs-blade-professional-lacquer.jpg" alt="DHS Blade Professional Lacquer" loading="lazy" decoding="async"></td>
+      <td>DHS Blade Professional Lacquer</td>
+      <td style="text-align:right">$10</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="haifu">
+      <td><img src="/images/add-ons/haifu-national-black-oil.thumb.webp" data-full-src="/images/add-ons/haifu-national-black-oil.jpg" alt="Haifu National Black Oil" loading="lazy" decoding="async"></td>
+      <td>Haifu National Black Oil</td>
+      <td style="text-align:right">$18</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="haifu">
+      <td><img src="/images/add-ons/haifu-sea-moon-booster.thumb.webp" data-full-src="/images/add-ons/haifu-sea-moon-booster.jpg" alt="Haifu Sea Moon Booster" loading="lazy" decoding="async"></td>
+      <td>Haifu Sea Moon Booster</td>
+      <td style="text-align:right">$8</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="dhs">
+      <td><img src="/images/add-ons/dhs-3-star-balls.thumb.webp" data-full-src="/images/add-ons/dhs-3-star-balls.jpg" alt="DHS 3-Star Balls" loading="lazy" decoding="async"></td>
+      <td>DHS 3-Star Balls</td>
+      <td style="text-align:right">$5</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="generic">
+      <td><img src="/images/add-ons/hard-case-for-racket.thumb.webp" data-full-src="/images/add-ons/hard-case-for-racket.jpg" alt="Hard Case for Racket" loading="lazy" decoding="async"></td>
+      <td>Hard Case for Racket</td>
+      <td style="text-align:right">$5</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="nittaku">
+      <td><img src="/images/add-ons/nittaku-cleaning-sponge.thumb.webp" data-full-src="/images/add-ons/nittaku-cleaning-sponge.webp" alt="Nittaku Cleaning Sponge" loading="lazy" decoding="async"></td>
+      <td>Nittaku Cleaning Sponge</td>
+      <td style="text-align:right">$1</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="generic">
+      <td><img src="/images/add-ons/rubber-protective-sleeve.thumb.webp" data-full-src="/images/add-ons/rubber-protective-sleeve.webp" alt="Rubber Protective Sleeve" loading="lazy" decoding="async"></td>
+      <td>Rubber Protective Sleeve</td>
+      <td style="text-align:right">$1</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="sdi">
+      <td><img src="/images/add-ons/sdi-3006c-rubber-cutter.thumb.webp" data-full-src="/images/add-ons/sdi-3006c-rubber-cutter.jpg" alt="SDI 3006C Rubber Cutter" loading="lazy" decoding="async"></td>
+      <td>SDI 3006C Rubber Cutter</td>
+      <td style="text-align:right">$5</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="butterfly">
+      <td><img src="/images/add-ons/butterfly-racket-case/01.thumb.webp" data-full-src="/images/add-ons/butterfly-racket-case/01.jpg" alt="Butterfly 2025 Racket Case" loading="lazy" decoding="async" data-gallery="/images/add-ons/butterfly-racket-case/01.jpg,/images/add-ons/butterfly-racket-case/02.jpg,/images/add-ons/butterfly-racket-case/03.jpg,/images/add-ons/butterfly-racket-case/04.jpg,/images/add-ons/butterfly-racket-case/05.jpg,/images/add-ons/butterfly-racket-case/06.jpg,/images/add-ons/butterfly-racket-case/07.jpg"></td>
+      <td>Butterfly 2025 Racket Case</td>
+      <td style="text-align:right">$30</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="butterfly">
+      <td><img src="/images/add-ons/butterfly-wristband/01.thumb.webp" data-full-src="/images/add-ons/butterfly-wristband/01.webp" alt="Butterfly Wristband" loading="lazy" decoding="async" data-gallery="/images/add-ons/butterfly-wristband/01.webp,/images/add-ons/butterfly-wristband/02.jpg,/images/add-ons/butterfly-wristband/03.jpg,/images/add-ons/butterfly-wristband/04.jpg,/images/add-ons/butterfly-wristband/05.jpg"></td>
+      <td>Butterfly Wristband</td>
+      <td style="text-align:right">$10</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="butterfly">
+      <td><img src="/images/add-ons/butterfly-2026-racket-bag/01.thumb.webp" data-full-src="/images/add-ons/butterfly-2026-racket-bag/01.jpg" alt="Butterfly 2026 Racket Bag" loading="lazy" decoding="async" data-gallery="/images/add-ons/butterfly-2026-racket-bag/01.jpg,/images/add-ons/butterfly-2026-racket-bag/02.jpg,/images/add-ons/butterfly-2026-racket-bag/03.jpg,/images/add-ons/butterfly-2026-racket-bag/04.jpg,/images/add-ons/butterfly-2026-racket-bag/05.jpg,/images/add-ons/butterfly-2026-racket-bag/06.jpg,/images/add-ons/butterfly-2026-racket-bag/07.jpg,/images/add-ons/butterfly-2026-racket-bag/08.jpg"></td>
+      <td>Butterfly 2026 Racket Bag</td>
+      <td style="text-align:right">$31</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-category="butterfly">
+      <td><img src="/images/add-ons/butterfly-2026-sports-towel/01.thumb.webp" data-full-src="/images/add-ons/butterfly-2026-sports-towel/01.webp" alt="Butterfly 2026 Sports Towel" loading="lazy" decoding="async" data-gallery="/images/add-ons/butterfly-2026-sports-towel/01.webp,/images/add-ons/butterfly-2026-sports-towel/02.webp,/images/add-ons/butterfly-2026-sports-towel/03.webp,/images/add-ons/butterfly-2026-sports-towel/04.webp"></td>
+      <td>Butterfly 2026 Sports Towel</td>
+      <td style="text-align:right">$6</td>
     </tr>
   </tbody>
 </table>

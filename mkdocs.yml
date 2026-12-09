@@ -66,11 +66,12 @@ plugins:
         # (「删除 http://127.0.0.1:8001/setups/」), and the three entries went
         # with it: this site lets a retired address 404 rather than rewrite it
         # to a page about something else.
-        # /add-ons/ closed 2026-11-04 (user: 「将 /add-ons/ 页的商品全都移至
-        # /gear/」), and the stub that stood here sent it to the home page. The
-        # address is a real page again since 2026-11-12 (user: 「将Popular
-        # add-ons的商品以 add-ons类目放置在 Pre-owned之后」), so the entry is
-        # gone — a stub at docs/add-ons/ would overwrite the page.
+        # /add-ons/ closed on 2026-12-09 (user: 「将
+        # https://mygear.top/add-ons/ 的商品移至 https://mygear.top/catalog/，
+        # 删除 add-ons目录」): its cards are Catalog rows now, and this stub
+        # keeps the old address landing on the shelf. (The address had also
+        # closed on 2026-11-04 and reopened on 2026-11-12 — see the nav.)
+        add-ons/index.md: catalog.md
         # /etc/ was the accessories page until 2026-11-09, when it became the
         # home page. The stub keeps every /etc/ link and bookmark landing on
         # the same shelf at /.
@@ -273,12 +274,15 @@ nav:
   - Pre-owned: pre-owned.md
   - Catalog: catalog.md
   # 2026-11-12 (user: 「将Popular add-ons的商品以 add-ons类目放置在 Pre-owned
-  # 之后」): the accessories are a catalogue of their own again, behind the nav
-  # entry that sits after Pre-owned. Its page is /add-ons/, rebuilt from the
-  # fourteen cards the home page's grey band carried; the `add-ons.md` redirect
-  # that pointed their old address at the home page came out the same day (see
+  # 之后」): the accessories were a catalogue of their own, behind a nav entry
+  # that sat after Pre-owned. Its page was /add-ons/, rebuilt from the fourteen
+  # cards the home page's grey band carried; the `add-ons.md` redirect that
+  # pointed their old address at the home page came out the same day (see
   # redirect_maps).
-  - Add-ons: add-ons/index.md
+  # 2026-12-09 (user: 「将 https://mygear.top/add-ons/ 的商品移至
+  # https://mygear.top/catalog/，删除 add-ons目录」): the page is deleted and
+  # its cards are Catalog rows under Type → Add-ons, so the nav entry left the
+  # row. /add-ons/ redirects to /catalog/ (see redirect_maps).
   # History of the item that used to stand here: 2026-11-09 (user: 「将现在的
   # Home页面改成配置页（英文），将ETC改为Home,并移到最前面」) made the old ETC
   # page the home page — ETC left the nav and /etc/ is a stub to / (see

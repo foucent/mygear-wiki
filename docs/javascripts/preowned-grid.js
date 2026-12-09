@@ -192,7 +192,9 @@
       "double-fish": "Double Fish", friendship: "Friendship", gewo: "Gewo",
       "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
       yinhe: "Yinhe", neottec: "Neottec", "sauer-troger": "Sauer & Tröger",
-      darker: "Darker", pimplepark: "PimplePark", tsp: "TSP"
+      darker: "Darker", pimplepark: "PimplePark", tsp: "TSP",
+      // The accessories moved off /add-ons/ into the Catalog on 2026-12-09.
+      haifu: "Haifu", sdi: "SDI", generic: "Generic"
     };
     var cartPrefix = wrap.hasAttribute("data-cart-prefix")
       ? wrap.getAttribute("data-cart-prefix")
@@ -215,9 +217,10 @@
       var img = cells[0].querySelector("img");
       var name = (cells[1].textContent || "").trim();
       var category = tr.getAttribute("data-category") || "";
-      // Rows copied from Popular Gear sell at a firm price and join the cart,
-      // unlike the rest of the library, whose prices are estimates and whose
-      // action is a WhatsApp buy request.
+      // Firm-priced stock — the rows copied from Popular Gear and the add-ons
+      // folded in from /add-ons/ — joins the cart, unlike the rest of the
+      // library, whose prices are estimates and whose action is a WhatsApp
+      // buy request.
       var fromPopular = tr.getAttribute("data-popular") === "1";
       var priceCell = cells[2];
       var sold = !!priceCell.querySelector("del");
