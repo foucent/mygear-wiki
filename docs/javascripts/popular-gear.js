@@ -22,6 +22,26 @@
     return CORE_BRANDS.indexOf(category) !== -1 ? category : "more";
   }
 
+  // A deep link starts on a Type: /popular-gear/?type=blade is what the home
+  // page's Blades banner opens (2026-12-09, user: 「点击 blades 之后，自动
+  // 跳转到 /popular-gear/ 页面并筛选出 blades」), instead of the draft
+  // /blades/ page. An unknown value leaves the shelf on All gear.
+  var typeButtons = Array.prototype.slice.call(
+    document.querySelectorAll("[data-pg-type]")
+  );
+  var wantedType = new URLSearchParams(window.location.search).get("type");
+  var wantedBtn = typeButtons.filter(function (b) {
+    return b.getAttribute("data-pg-type") === wantedType;
+  })[0];
+  if (wantedBtn) {
+    type = wantedType;
+    typeButtons.forEach(function (b) {
+      var on = b === wantedBtn;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
   function apply() {
     var shown = 0;
     cards.forEach(function (card) {

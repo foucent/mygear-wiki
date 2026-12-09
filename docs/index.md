@@ -237,22 +237,31 @@ hide:
     </div>
   </section>
 
+  <!-- 2026-12-09 (user: 「点击 blades 之后，自动跳转到
+       http://192.168.31.188:8011/popular-gear/ 页面并筛选出 blades」): the
+       Blades banner opens the Popular shelf with ?type=blade, and
+       popular-gear.js starts on that Type. Production used to redirect
+       /blades/ to /popular-gear/ without the filter; now the banner skips
+       the draft page altogether. -->
   <!-- 2026-12-09 (user: 「将 https://mygear.top/add-ons/ 的商品移至
        https://mygear.top/catalog/，删除 add-ons目录」): /add-ons/ is gone,
        and its cards are add-on rows in the Catalog. The fifth banner keeps its
        label — the Catalog's Type filter still calls the category Add-ons — and
-       now opens /catalog/, where the Type dropdown narrows to them. -->
+       opens /popular-gear/?type=add-on (2026-12-09 follow-up: 「rubbers 和
+       add-ons 也同样处理」), the same filtered shelf the Blades banner uses.
+       The five add-ons on that shelf are the marked ones; the full thirteen
+       stay in the Catalog. -->
   <section class="mg-sb-features">
     <div class="mg-sb-inner">
       <div class="mg-sb-features__grid">
-        <a class="mg-sb-feature mg-sb-feature--blades" href="/blades/">
+        <a class="mg-sb-feature mg-sb-feature--blades" href="/popular-gear/?type=blade">
           <span class="mg-sb-feature__text">
             <span class="mg-sb-feature__eyebrow">Catalogue</span>
             <span class="mg-sb-feature__title">Blades</span>
           </span>
           <span class="mg-sb-feature__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-        <a class="mg-sb-feature mg-sb-feature--rubbers" href="/rubbers/">
+        <a class="mg-sb-feature mg-sb-feature--rubbers" href="/popular-gear/?type=rubber">
           <span class="mg-sb-feature__text">
             <span class="mg-sb-feature__eyebrow">Catalogue</span>
             <span class="mg-sb-feature__title">Rubbers</span>
@@ -266,7 +275,7 @@ hide:
           </span>
           <span class="mg-sb-feature__go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-        <a class="mg-sb-feature mg-sb-feature--addons" href="/catalog/">
+        <a class="mg-sb-feature mg-sb-feature--addons" href="/popular-gear/?type=add-on">
           <span class="mg-sb-feature__text">
             <span class="mg-sb-feature__eyebrow">Catalogue</span>
             <span class="mg-sb-feature__title">Add-ons</span>
