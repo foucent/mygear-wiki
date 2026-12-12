@@ -110,4 +110,4 @@ Two older Tibhar blanks in one album: **Samsonov Alpha** and **Violin** (shakeha
 
 !!! tip "Related"
 
-    Live USD references: [Blades](../blades.md).
+    Live USD references: [Blades](../popular-gear.md).

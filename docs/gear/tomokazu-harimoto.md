@@ -42,11 +42,11 @@ The blade is Butterfly's **Harimoto Tomokazu Innerforce Super ALC**, his signatu
 
 On **both wings** he plays [ZYRE-03](zyre-03.md), Butterfly's newest flagship: a clean, non-tacky topsheet over a thick, firm sponge tuned hard, with the highest spin figure Butterfly lists for a rubber. The tacky side of the family is not in this setup at all — he loads serve and the opening loop with the sheet's own grip rather than with surface stickiness, and the sponge gives the pace back on a full swing. His forehand came up through Tenergy 80 and then Tenergy 05 before this, and his backhand through Tenergy 05FX and Tenergy 05, the same progression our [Tenergy before Dignics](../guide/why-tenergy-before-dignics.md) guide describes for the high-tension line.
 
-The rubbers are on the [Rubbers price table](../rubbers.md), and both blades are on the [Blades price table](../blades.md): the Harimoto Tomokazu Innerforce Super ALC at $168 and the [Harimoto Innerforce ALC](harimoto-innerforce-alc.md) at $130.
+The rubbers are on the [Rubbers price table](../popular-gear.md), and both blades are on the [Blades price table](../popular-gear.md): the Harimoto Tomokazu Innerforce Super ALC at $168 and the [Harimoto Innerforce ALC](harimoto-innerforce-alc.md) at $130.
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Outer vs Inner Fibre](../guide/outer-vs-inner-fiber.md) · [Why Play Tenergy Before Dignics?](../guide/why-tenergy-before-dignics.md) · [Butterfly blades gallery](butterfly.md)

@@ -30,4 +30,4 @@ updated: "2026-10-19"
 
 !!! tip "Related"
 
-    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../blades.md).
+    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../popular-gear.md).

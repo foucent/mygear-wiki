@@ -117,7 +117,7 @@ For players at a lower level, who often can't even penetrate their rubbers, the 
 
 ## Ordering
 
-For live USD pricing on the blades mentioned here, see the [Blades price list](../blades.md). We ship worldwide — see [How to Order](../order.md).
+For live USD pricing on the blades mentioned here, see the [Blades price list](../popular-gear.md). We ship worldwide — see [How to Order](../order.md).
 
 !!! tip "Related"
 

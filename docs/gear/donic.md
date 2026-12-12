@@ -14,7 +14,7 @@ updated: "2026-10-19"
 
 ### Zhang Jike Original Carbon
 
-Chinese players often call this **红张** (“Red Zhang”). Classic **outer 5+2** Viscaria-style build with hard face and fiber near the surface—fast near/mid-table offense, usually seen in **FL**. Polarizing feel: direct pop and pressure for compact, active strokes; less ideal if you want soft dwell. Live USD reference: [Blades](../blades.md).
+Chinese players often call this **红张** (“Red Zhang”). Classic **outer 5+2** Viscaria-style build with hard face and fiber near the surface—fast near/mid-table offense, usually seen in **FL**. Polarizing feel: direct pop and pressure for compact, active strokes; less ideal if you want soft dwell. Live USD reference: [Blades](../popular-gear.md).
 
 <div class="mg-gallery mg-gallery--gear-album" markdown="0">
 
@@ -62,4 +62,4 @@ Chinese players often call this **红张** (“Red Zhang”). Classic **outer 5+
 
 !!! tip "Related"
 
-    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Shop references: [Blades](../blades.md).
+    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Shop references: [Blades](../popular-gear.md).

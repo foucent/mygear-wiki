@@ -1,107 +1,191 @@
-"""Merge the blade, rubber and add-on card runs into the single Popular page.
+"""Render the Popular shelf from the Catalog's own product rows.
 
-The blades and rubbers stay authored in docs/blades.md and docs/rubbers.md —
-one source per product — and are copied here at build time. The add-ons live as
-Catalog rows; a row marked data-popular-gear="1" is turned into the same card
-recipe here (2026-12-09, user: 「将 SDI 3006C Rubber Cutter / Haifu Sea Moon
-Booster / DHS 3-Star Balls / Nittaku Cleaning Sponge / Haifu National Black Oil
-这几款产品也在 /popular-gear/ 页中同步展示」). The card recipe is the same
-.mg-preowned-card markup, so the existing shelf CSS, cart and lightbox all keep
-working. Each card gets a data-type for the page's type filter; the brand filter
-still reads data-category.
+The Catalog table is the single source of truth. A row is a product; a row
+carrying ``data-popular-gear="1"`` is also shown here. Nothing is authored
+twice, so a price or photo changed in catalog.md changes both pages.
+
+The blades and rubbers keep the order they had when they were hand-written
+cards in blades.md/rubbers.md (``data-popular-order``), so the fixed-seed
+shuffle still produces the same shelf as before the merge. The add-ons follow,
+as they did when they were folded in from /add-ons/.
 """
+
+from __future__ import annotations
 
 import html
 import random
 import re
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import catalog_model  # noqa: E402
+
 MARKER = "<!-- POPULAR_GEAR -->"
-CARD_RE = re.compile(r'<article class="mg-preowned-card[^"]*".*?</article>', re.S)
-OPEN_RE = re.compile(r'^<article class="([^"]*)"', re.S)
-ADDON_ROW_RE = re.compile(
-    r'<tr\b[^>]*\bdata-popular-gear="1"[^>]*>(.*?)</tr>', re.S
-)
-CELL_RE = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
-IMG_RE = re.compile(r"<img\b[^>]*>", re.S)
-TAG_RE = re.compile(r"<[^>]+>")
-CAT_RE = re.compile(r'\bdata-category="([^"]*)"')
+COUNT_RE = re.compile(r'(<strong id="popular-gear-count">)\d+(</strong>)')
+SIZES = "(max-width: 759.98px) 46vw, 305px"
+THUMBS = ((".thumb-480.webp", 480), (".thumb.webp", 720), (".thumb-1000.webp", 1000))
 
 
-def _addon_cards(root):
-    """Catalog rows marked data-popular-gear="1" as Popular-page cards."""
-    source = (root / "catalog.md").read_text(encoding="utf-8")
-    cards = []
-    for row in ADDON_ROW_RE.finditer(source):
-        head = row.group(0)[: row.group(0).find(">") + 1]
-        category = CAT_RE.search(head)
-        cells = CELL_RE.findall(row.group(1))
-        if len(cells) < 3:
-            continue
-        img = IMG_RE.search(cells[0])
-        name = TAG_RE.sub("", cells[1]).strip()
-        price = TAG_RE.sub("", cells[2]).strip()
-        if not (img and name and price):
-            continue
-        name_esc = html.escape(name, quote=True)
-        cards.append(
-            '  <article class="mg-preowned-card" role="listitem" '
-            'data-category="%s" data-type="add-on">\n'
-            '    <div class="mg-preowned-card__media">\n'
-            "      %s\n"
-            "    </div>\n"
-            '    <h3 class="mg-preowned-card__title">%s</h3>\n'
-            '    <p class="mg-preowned-card__price">%s</p>\n'
-            '    <button type="button" class="mg-cart-add mg-preowned-card__cart" '
-            'aria-label="Add %s to cart" data-name="%s" data-price="%s">'
-            '<span aria-hidden="true">+</span><span>Add to cart</span></button>\n'
-            "  </article>"
-            % (
-                html.escape(category.group(1) if category else "", quote=True),
-                img.group(0),
-                name_esc,
-                html.escape(price, quote=True),
-                name_esc,
-                name_esc,
-                html.escape(price.lstrip("$").strip(), quote=True),
-            )
+def on_config(config, **kwargs):
+    products = catalog_model.load(config["docs_dir"])
+    catalog_model.validate(products, config["docs_dir"])
+    return config
+
+
+def _exists(docs_dir: Path, path: str) -> bool:
+    if not path or path.startswith(("http://", "https://", "//")):
+        return False
+    return (docs_dir / path.lstrip("/")).is_file()
+
+
+def _stem(path: str) -> str:
+    base, dot, _ext = path.rpartition(".")
+    return base if dot else path
+
+
+def _image(product, docs_dir: Path) -> str:
+    """The card photo: 720px thumb when we have one, srcset from the rest."""
+    full = product.image_full
+    if not full:
+        return ""
+    attrs = {
+        "src": full,
+        "data-full-src": full,
+        "alt": product.name,
+        "loading": "lazy",
+        "decoding": "async",
+    }
+    bare = _stem(full) + ".thumb.webp"
+    if _exists(docs_dir, bare):
+        attrs["src"] = bare
+    candidates = []
+    for suffix, width in THUMBS:
+        path = _stem(full) + suffix
+        if _exists(docs_dir, path):
+            candidates.append((path, width))
+    if candidates:
+        attrs["srcset"] = ", ".join("%s %dw" % (path, width) for path, width in candidates)
+        attrs["sizes"] = SIZES
+    if product.img_attrs.get("data-options"):
+        attrs["data-options"] = product.img_attrs["data-options"]
+    if product.img_attrs.get("data-gallery"):
+        attrs["data-gallery"] = product.img_attrs["data-gallery"]
+
+    rendered = []
+    for key, value in attrs.items():
+        rendered.append('%s="%s"' % (key, html.escape(str(value), quote=True)))
+    return "<img %s>" % " ".join(rendered)
+
+
+def _shelf_card(product, docs_dir: Path) -> str:
+    category = html.escape(product.category, quote=True)
+    name = html.escape(product.name, quote=True)
+    price = html.escape(product.price_text, quote=True)
+    badge = "proxy" if product.badge == "proxy" else "stock"
+    badge_class = "mg-preowned-card__badge mg-preowned-card__badge--" + badge
+    badge_text = "Proxy buy" if badge == "proxy" else "In stock"
+    media_class = "mg-preowned-card__media"
+    if product.fit:
+        media_class += " mg-preowned-card__media--fit"
+    title = html.escape(product.name)
+    if product.href:
+        title = '<a href="%s">%s</a>' % (html.escape(product.href, quote=True), title)
+    return (
+        '  <article class="mg-preowned-card" role="listitem" '
+        'data-category="%s" data-type="%s">\n'
+        '    <div class="%s">\n'
+        '      <span class="%s">%s</span>\n'
+        "      %s\n"
+        "    </div>\n"
+        '    <h3 class="mg-preowned-card__title">%s</h3>\n'
+        '    <p class="mg-preowned-card__price">%s</p>\n'
+        '    <button type="button" class="mg-cart-add mg-preowned-card__cart" '
+        'aria-label="Add %s to cart" data-name="%s" data-price="%s">'
+        '<span aria-hidden="true">+</span><span>Add to cart</span></button>\n'
+        "  </article>"
+        % (
+            category,
+            product.type,
+            media_class,
+            badge_class,
+            badge_text,
+            _image(product, docs_dir),
+            title,
+            price,
+            name,
+            name,
+            product.price_value,
         )
-    return cards
+    )
+
+
+def _addon_card(product) -> str:
+    """The add-on card recipe the Catalog rows already carried."""
+    category = html.escape(product.category, quote=True)
+    name = html.escape(product.name, quote=True)
+    price = html.escape(product.price_text, quote=True)
+    return (
+        '  <article class="mg-preowned-card" role="listitem" '
+        'data-category="%s" data-type="add-on">\n'
+        '    <div class="mg-preowned-card__media">\n'
+        "      %s\n"
+        "    </div>\n"
+        '    <h3 class="mg-preowned-card__title">%s</h3>\n'
+        '    <p class="mg-preowned-card__price">%s</p>\n'
+        '    <button type="button" class="mg-cart-add mg-preowned-card__cart" '
+        'aria-label="Add %s to cart" data-name="%s" data-price="%s">'
+        '<span aria-hidden="true">+</span><span>Add to cart</span></button>\n'
+        "  </article>"
+        % (
+            category,
+            product.img_tag,
+            name,
+            price,
+            name,
+            name,
+            html.escape(product.price_text.lstrip("$").strip(), quote=True),
+        )
+    )
 
 
 def _cards(config):
-    root = Path(config["docs_dir"])
-    groups = {}
-    for name, kind in (("blades.md", "blade"), ("rubbers.md", "rubber")):
-        source = (root / name).read_text(encoding="utf-8")
-        cards = []
-        for card in CARD_RE.findall(source):
-            cards.append(OPEN_RE.sub(
-                lambda m: '<article class="%s" data-type="%s"' % (m.group(1), kind),
-                card,
-                count=1,
-            ))
-        groups[kind] = cards
+    docs_dir = Path(config["docs_dir"])
+    products = catalog_model.load(docs_dir)
+    blades = sorted(
+        (p for p in products if p.popular_gear and p.type == "blade"),
+        key=lambda p: p.popular_order,
+    )
+    rubbers = sorted(
+        (p for p in products if p.popular_gear and p.type == "rubber"),
+        key=lambda p: p.popular_order,
+    )
+    addons = [p for p in products if p.popular_gear and p.type == "add-on"]
 
     # Shuffle each run, then alternate blade/rubber so the first screen never
     # reads as "this page is only blades". A fixed seed keeps the order stable
-    # between builds while still mixing the two catalogues.
+    # between builds. The data-popular-order sort preserves the exact order the
+    # old card lists had, so this shuffle produces the same shelf as before.
     rng = random.Random(20261205)
-    rng.shuffle(groups["blade"])
-    rng.shuffle(groups["rubber"])
-    out = []
-    for i in range(max(len(groups["blade"]), len(groups["rubber"]))):
-        if i < len(groups["blade"]):
-            out.append(groups["blade"][i])
-        if i < len(groups["rubber"]):
-            out.append(groups["rubber"][i])
+    rng.shuffle(blades)
+    rng.shuffle(rubbers)
+    cards = []
+    for i in range(max(len(blades), len(rubbers))):
+        if i < len(blades):
+            cards.append(_shelf_card(blades[i], docs_dir))
+        if i < len(rubbers):
+            cards.append(_shelf_card(rubbers[i], docs_dir))
     # The add-ons follow the two catalogue runs; the Type pills are how a
     # buyer jumps straight to them.
-    out.extend(_addon_cards(root))
-    return out
+    cards.extend(_addon_card(p) for p in addons)
+    return cards
 
 
-def on_page_content(html, *, page, config, files):
-    if MARKER not in html:
-        return html
-    return html.replace(MARKER, "\n".join(_cards(config)))
+def on_page_content(html_text, *, page, config, files):
+    if MARKER not in html_text:
+        return html_text
+    cards = _cards(config)
+    html_text = html_text.replace(MARKER, "\n".join(cards))
+    return COUNT_RE.sub(
+        lambda m: m.group(1) + str(len(cards)) + m.group(2), html_text
+    )

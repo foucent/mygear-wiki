@@ -1,13 +1,13 @@
 """Inject schema.org JSON-LD into /gear/<slug>/ product and /guide/<slug>/ article pages.
 
 Each entry holds the facts already published on the matching page and in the
-price tables (docs/blades.md / docs/rubbers.md): product name, brand, primary
-product photo and list price in USD. Keep these tables in sync when a page or
-its price changes.
+Catalog (docs/catalog.md, the single source of truth for products): product
+name, brand, primary product photo and list price in USD. Keep this table in
+sync when a page or its price changes.
 
-The /blades/ listing page is the exception: it is not one product, so it is
-not in the tables above. It emits an ItemList read out of its own cards at
-build time — see the block below.
+The old /blades/ listing is now a redirect to /popular-gear/, so the ItemList
+block below no longer emits anything; it stays for the day a listing page of
+its own comes back.
 
 The rating bars on the pages are community samples, not reviews left on this
 site, so no AggregateRating is emitted by default — it could read as
@@ -108,7 +108,7 @@ ARTICLES = {
 # ItemList is read out of the page's own cards at build time. Every priced card
 # already carries the name and the price in its cart button and the badge that
 # says how it is bought, so the markup cannot drift from what the page says —
-# change a price in docs/blades.md and the JSON-LD changes with it. That is the
+# change a price in the catalog and the JSON-LD changes with it. That is the
 # point: a 41-row table kept by hand would be wrong the first time a price
 # moved.
 #

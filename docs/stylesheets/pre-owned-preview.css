@@ -412,7 +412,7 @@ body:has(#gear-library-grid) .md-content {
   display: flex;
   width: auto;
   margin: 0 0 1.25rem;
-  padding: 0;
+  padding: 16px 16px 10px;
   overflow: hidden;
   break-inside: avoid;
   border-radius: 16px;
@@ -420,7 +420,9 @@ body:has(#gear-library-grid) .md-content {
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card:hover {
-  transform: translateY(-2px);
+  border-color: var(--ab-line-soft);
+  box-shadow: 0 14px 26px -20px rgba(17, 24, 39, 0.45);
+  transform: none;
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__media {
@@ -428,7 +430,7 @@ body:has(#gear-library-grid) .md-content {
   margin: 0;
   aspect-ratio: 1 / 1;
   overflow: hidden;
-  border-radius: 0;
+  border-radius: 14px;
   background: var(--ab-panel-2);
 }
 
@@ -440,9 +442,9 @@ body:has(#gear-library-grid) .md-content {
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__badge--brand {
-  top: 12px;
-  left: 12px;
-  padding: 4px 12px;
+  top: 8px;
+  left: 8px;
+  padding: 4px 9px;
   border: 0;
   border-radius: 999px;
   background: rgba(24, 24, 27, 0.82);
@@ -451,18 +453,19 @@ body:has(#gear-library-grid) .md-content {
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__title {
-  flex: 0 0 auto;
-  min-height: 0;
-  margin: 14px 16px 0 !important;
+  flex: 1 1 auto;
+  min-height: 2.9em;
+  margin: 12px 0 0 !important;
   padding: 0;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.4;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__price {
-  margin: 0 !important;
-  font-size: 14px;
+  margin: 6px 0 0 !important;
+  color: var(--ab-text);
+  font-size: 18px;
   font-weight: 700;
 }
 
@@ -478,9 +481,10 @@ body:has(#gear-library-grid) .md-content {
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__price-value {
-  display: block;
-  font-size: 14px;
-  font-weight: 700;
+  display: inline;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
   line-height: 1.25;
 }
 
@@ -544,36 +548,41 @@ body:has(#gear-library-grid) .md-content {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin: auto 16px 0;
-  padding: 10px 0 14px;
-  border-top: 1px solid #f0f0f1;
+  margin: auto 0 0;
+  padding: 10px 0 0;
+  border-top: 0;
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__cart,
 .md-typeset #gear-library-grid .mg-preowned-card__buy {
-  display: inline-flex;
-  flex-direction: row;
+  display: flex;
+  flex-direction: row-reverse;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 8px;
   width: auto;
-  min-height: 0;
-  margin: 0;
-  padding: 8px 12px;
+  min-height: 32px;
+  margin: auto 0 0;
+  padding: 10px 0 0;
   border: 0;
-  border-radius: 8px;
-  background: #18181b;
+  border-radius: 0;
+  background: none;
   box-shadow: none;
-  color: #fff !important;
+  color: var(--ab-text) !important;
   font-family: var(--ab-sans);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: none;
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__cart:hover,
 .md-typeset #gear-library-grid .mg-preowned-card__buy:hover {
-  background: #3f3f46;
-  color: #fff !important;
+  border: 0;
+  background: none;
+  color: var(--ab-text) !important;
 }
 
 .md-typeset #gear-library-grid .mg-preowned-card__buy {
@@ -582,12 +591,34 @@ body:has(#gear-library-grid) .md-content {
 
 .md-typeset #gear-library-grid .mg-preowned-card__cart > span[aria-hidden="true"],
 .md-typeset #gear-library-grid .mg-preowned-card__buy > span[aria-hidden="true"] {
-  width: auto;
-  height: auto;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
   margin: 0;
+  border-radius: 50%;
+  background: var(--ab-text);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1;
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset #gear-library-grid .mg-preowned-card__cart:hover > span[aria-hidden="true"],
+.md-typeset #gear-library-grid .mg-preowned-card__buy:hover > span[aria-hidden="true"] {
+  background: var(--ab-red);
+}
+
+.md-typeset #gear-library-grid .mg-preowned-card__cart.mg-cart-add--done {
+  border: 0;
   background: none;
-  color: inherit;
-  font-size: 12px;
+  color: var(--ab-green) !important;
+}
+
+.md-typeset #gear-library-grid .mg-preowned-card__cart.mg-cart-add--done > span[aria-hidden="true"] {
+  background: var(--ab-green);
 }
 
 @media (max-width: 1100px) {

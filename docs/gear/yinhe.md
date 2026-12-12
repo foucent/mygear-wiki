@@ -40,5 +40,5 @@ Real-photo gallery of **Yinhe** table tennis blades. Browse models below; tap an
 
 !!! tip "Related"
 
-    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../blades.md).
+    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../popular-gear.md).
 

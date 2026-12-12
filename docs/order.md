@@ -10,7 +10,7 @@ description: "How to order table tennis gear from MyGear.Top — cart, WhatsApp 
 
 To provide solid pre-sales advice—and because of payment fees and technical costs—I currently only support ordering via **WhatsApp**. Send your item list and shipping address, confirm the quote, pay by Wise (or bank transfer).
 
-See also [FAQ & Shipping](FAQ.md), [Blades](blades.md) · [Rubbers](rubbers.md).
+See also [FAQ & Shipping](FAQ.md), [Blades](popular-gear.md) · [Rubbers](popular-gear.md).
 
 <div class="mg-cta mg-cta--compact" markdown="0">
   <p class="mg-cta__text">Send your item list + postal code for a final total.</p>

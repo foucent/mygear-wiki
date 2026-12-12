@@ -170,4 +170,4 @@ Early **gold-label** outer ALC signature for Chuang Chih-Yuan (**FL**).
 
 !!! tip "Related"
 
-    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../blades.md).
+    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../popular-gear.md).

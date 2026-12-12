@@ -53,4 +53,4 @@ About **6.2mm** thick with a low-density **ayous** face; per official data it is
 ![Yasaka Falck W7](../images/tt-kingdom-top-10-blades-2025/falck-w7.webp)
 
 !!! tip "Note"
-    All picks above are from **Table Tennis Kingdom's 2025 survey** (Japanese specialty shops + reader feedback). Rankings reflect the Japanese market — Chinese domestic results would likely differ. Prices and availability on MyGear.Top: [Blades](../blades.md) · [Pre-owned](../pre-owned.md).
+    All picks above are from **Table Tennis Kingdom's 2025 survey** (Japanese specialty shops + reader feedback). Rankings reflect the Japanese market — Chinese domestic results would likely differ. Prices and availability on MyGear.Top: [Blades](../popular-gear.md) · [Pre-owned](../pre-owned.md).

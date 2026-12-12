@@ -39,11 +39,11 @@ He is Europe's rare penholder, and he plays the reverse-backhand attacking game 
 
 The blade is his signature **Félix Lebrun Hyper Carbon**, with his name and Tibhar's mark on the face and the Felix print on the red-and-blue handle. Before it he played Tibhar's Hybrid AC Inside.
 
-On **both wings** he plays **Hybrid K3 Pro**, the newer version of the sheet he had before, Hybrid K3. The K3 family is Tibhar's hybrid — a grippy topsheet on a firm German-made sponge — and the Pro is the sheet on his racket now. Our [Rubbers price table](../rubbers.md) lists the Hybrid K3 at $49; the Pro is not on the table yet, so name it in the quote request.
+On **both wings** he plays **Hybrid K3 Pro**, the newer version of the sheet he had before, Hybrid K3. The K3 family is Tibhar's hybrid — a grippy topsheet on a firm German-made sponge — and the Pro is the sheet on his racket now. Our [Rubbers price table](../popular-gear.md) lists the Hybrid K3 at $49; the Pro is not on the table yet, so name it in the quote request.
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). The blade is not on the blades table either, so name it with the rubbers. We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). The blade is not on the blades table either, so name it with the rubbers. We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
-    [Xu Xin Blue Label vs Tibhar Felix](../guide/xu-xin-blue-label-vs-tibhar-felix.md) · [Tibhar gallery](tibhar.md) · [Rubbers price list](../rubbers.md)
+    [Xu Xin Blue Label vs Tibhar Felix](../guide/xu-xin-blue-label-vs-tibhar-felix.md) · [Tibhar gallery](tibhar.md) · [Rubbers price list](../popular-gear.md)

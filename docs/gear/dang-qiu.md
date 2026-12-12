@@ -42,7 +42,7 @@ He is the son of Qiu Jianxin, who has worked as Tomokazu Harimoto's private coac
 
 ## Ordering
 
-The rubbers are on the [Rubbers price table](../rubbers.md) at $73 a sheet in 2.1 mm red or black. The blade is the [Timo Boll ALC](timo-boll-alc.md) on the [Blades price list](../blades.md); ours is the flared handle, so name the penhold in the quote request and we will price it with the two sheets. See [How to Order](../order.md) for the rest.
+The rubbers are on the [Rubbers price table](../popular-gear.md) at $73 a sheet in 2.1 mm red or black. The blade is the [Timo Boll ALC](timo-boll-alc.md) on the [Blades price list](../popular-gear.md); ours is the flared handle, so name the penhold in the quote request and we will price it with the two sheets. See [How to Order](../order.md) for the rest.
 
 !!! tip "Related"
     [Butterfly Dignics 09C](dignics-09c.md) · [Dignics 09C vs 05 vs Tenergy 05](dignics-05.md) · [Butterfly blades gallery](butterfly.md)

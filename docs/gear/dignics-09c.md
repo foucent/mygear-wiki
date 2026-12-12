@@ -106,7 +106,7 @@ It depends on the stroke. Compared with a clean spin sheet such as Dignics 05, 0
 
 ## Ordering
 
-For the latest price on this rubber, see the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest price on this rubber, see the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Why Play Tenergy Before Dignics?](../guide/why-tenergy-before-dignics.md) · [Choosing Sponge Thickness vs Hardness](../guide/choosing-thickness-vs-hardness.md)

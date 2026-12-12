@@ -11,7 +11,8 @@ validation:
   nav:
     omitted_files: info
 hooks:
-  # Builds the merged Popular Gear page from the cards in blades.md/rubbers.md.
+  # Projects the Popular Gear shelf from the catalog rows flagged
+  # data-popular-gear="1"; catalog.md is the single source of truth.
   - hooks/popular_gear.py
   - hooks/product_schema.py
   # Gives every product card an id and its own search entry, so a search hit
@@ -225,8 +226,6 @@ extra_javascript:
 # Local `mkdocs serve` includes these; production `mkdocs build` / GitHub Pages omit them.
 draft_docs: |
   shop/pricing-and-sourcing.backup.md
-  blades.md
-  rubbers.md
 
 # Hot-reload overrides/ (template notes, header tweaks). docs/ is watched by default.
 watch:

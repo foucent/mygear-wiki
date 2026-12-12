@@ -107,7 +107,7 @@ It is the most demanding sheet in this family. Hit through the ball and it pays 
 
 ## Ordering
 
-For the latest price on this rubber, see the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest price on this rubber, see the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Choosing Sponge Thickness vs Hardness](../guide/choosing-thickness-vs-hardness.md) · [Why Play Tenergy Before Dignics?](../guide/why-tenergy-before-dignics.md)

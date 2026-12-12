@@ -34,15 +34,15 @@ updated: "2026-10-26"
 
 ## The setup
 
-The blade is a [Viscaria](viscaria.md), the gold-label one: the gold logo on the handle, and by the Chinese equipment write-ups his is a player special order of it rather than the market blade — the same outer-fibre construction, tuned for him. On the **forehand** he plays **Hurricane 3 Neo** — DHS's classic tacky topsheet on the factory-pre-tuned sponge, the sheet our [Rubbers price table](../rubbers.md) lists as Neo Hurricane 3. The tack lets a serve or a short push load without much forward motion, and the sponge pays it back when he commits; the sheet's sponge colour is a separate choice, which our [blue vs orange sponge](../guide/hurricane-blue-vs-orange-sponge.md) guide sets out.
+The blade is a [Viscaria](viscaria.md), the gold-label one: the gold logo on the handle, and by the Chinese equipment write-ups his is a player special order of it rather than the market blade — the same outer-fibre construction, tuned for him. On the **forehand** he plays **Hurricane 3 Neo** — DHS's classic tacky topsheet on the factory-pre-tuned sponge, the sheet our [Rubbers price table](../popular-gear.md) lists as Neo Hurricane 3. The tack lets a serve or a short push load without much forward motion, and the sponge pays it back when he commits; the sheet's sponge colour is a separate choice, which our [blue vs orange sponge](../guide/hurricane-blue-vs-orange-sponge.md) guide sets out.
 
 On the **backhand** he plays [Dignics 09C](dignics-09c.md), Butterfly's mildly tacky hybrid on the Spring Sponge X — the sheet that used to be thought of as a forehand-only choice, and which now turns up on the backhands of players who swing through from both sides.
 
-So the racket is now the mixed one that has become common at the top: the Chinese tacky forehand, the European hybrid on the backhand, rather than Hurricane on both sides. Both sheets are on the [Rubbers price table](../rubbers.md). The blade is the gold-label Viscaria, a rarer version than the market Viscaria on our [Blades price list](../blades.md) — name the gold label in the quote request if that is the one you want.
+So the racket is now the mixed one that has become common at the top: the Chinese tacky forehand, the European hybrid on the backhand, rather than Hurricane on both sides. Both sheets are on the [Rubbers price table](../popular-gear.md). The blade is the gold-label Viscaria, a rarer version than the market Viscaria on our [Blades price list](../popular-gear.md) — name the gold label in the quote request if that is the one you want.
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Butterfly Dignics 09C](dignics-09c.md) · [Blue vs Orange Sponge](../guide/hurricane-blue-vs-orange-sponge.md) · [DHS gallery](dhs.md)

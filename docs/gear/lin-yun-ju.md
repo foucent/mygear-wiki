@@ -39,11 +39,11 @@ He is a left-handed shakehand attacker, and the blade under it is Butterfly's **
 
 On the **forehand** he plays [ZYRE-03](zyre-03.md), a clean, non-tacky topsheet over a thick, hard sponge; before it, Tenergy 05 Hard. On the **backhand** he plays [Dignics 05](dignics-05.md), the non-tacky high-tension sheet of the Dignics line — and ZYRE-03 is what he had there before this, so the two sheets swapped sides rather than one simply replacing the other. The short version of that move: the newest, firmest sheet on the forehand, and the long-standing Dignics 05 back on the wing where he blocks and counters off the bounce.
 
-Both rubbers are on the [Rubbers price table](../rubbers.md), and the blade is on the [Blades price table](../blades.md) as the Viscaria Super ALC at $208.
+Both rubbers are on the [Rubbers price table](../popular-gear.md), and the blade is on the [Blades price table](../popular-gear.md) as the Viscaria Super ALC at $208.
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Butterfly Viscaria](viscaria.md) · [Butterfly ZYRE-03](zyre-03.md) · [Butterfly Dignics 05](dignics-05.md)

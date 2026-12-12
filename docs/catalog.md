@@ -58,427 +58,427 @@ hide:
     </tr>
   </thead>
   <tbody>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly">
-      <td><img src="/images/price-list/blades/fan-zhendong-alc.jpg" data-full-src="/images/price-list/blades/fan-zhendong-alc.jpg" alt="Fan Zhendong ALC" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="21">
+      <td><img src="/images/price-list/blades/fan-zhendong-alc.jpg" data-full-src="/images/price-list/blades/fan-zhendong-alc.jpg" alt="Fan Zhendong ALC" loading="lazy" decoding="async" data-gallery="/images/price-list/blades/fan-zhendong-alc.jpg,/images/butterfly-fan-zhendong-alc/01.jpg,/images/butterfly-fan-zhendong-alc/02.jpg,/images/butterfly-fan-zhendong-alc/03.webp,/images/butterfly-fan-zhendong-alc/04.webp"></td>
       <td>Fan Zhendong ALC</td>
       <td style="text-align:right">$159</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="6">
       <td><img src="/images/stock-blades/dhs-hurricane-king-wang-chuqin.jpg" data-full-src="/images/stock-blades/dhs-hurricane-king-wang-chuqin.jpg" alt="DHS Hurricane King (Wang Chuqin)" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane King (Wang Chuqin)</td>
       <td style="text-align:right">$112</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="24">
       <td><img src="/images/price-list/blades/zhang-jike-alc.jpg" data-full-src="/images/price-list/blades/zhang-jike-alc.jpg" alt="Zhang Jike ALC" loading="lazy" decoding="async"></td>
       <td>Zhang Jike ALC</td>
       <td style="text-align:right">$209</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly">
-      <td><img src="/images/butterfly-innerforce-layer-alc/01.webp" data-full-src="/images/butterfly-innerforce-layer-alc/01.webp" alt="Butterfly Innerforce Layer ALC" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="11">
+      <td><img src="/images/butterfly-innerforce-layer-alc/01.webp" data-full-src="/images/butterfly-innerforce-layer-alc/01.webp" alt="Butterfly Innerforce Layer ALC" loading="lazy" decoding="async" data-gallery="/images/butterfly-innerforce-layer-alc/01.webp,/images/butterfly-innerforce-layer-alc/02.webp,/images/butterfly-innerforce-layer-alc/03.webp,/images/butterfly-innerforce-layer-alc/04.webp"></td>
       <td>Butterfly Innerforce Layer ALC</td>
       <td style="text-align:right">$112</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="0">
       <td><img src="/images/stock-blades/dhs-official-w968no-10-40.jpg" data-full-src="/images/stock-blades/dhs-official-w968no-10-40.jpg" alt="DHS W968 | Official" loading="lazy" decoding="async"></td>
       <td>DHS W968 | Official</td>
       <td style="text-align:right">$352</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
-      <td><img src="/images/dhs-w968-golden-slam-fl/01.jpg" data-full-src="/images/dhs-w968-golden-slam-fl/01.jpg" alt="DHS W968 | Golden Slam" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="1">
+      <td><img src="/images/dhs-w968-golden-slam-fl/01.jpg" data-full-src="/images/dhs-w968-golden-slam-fl/01.jpg" alt="DHS W968 | Golden Slam" loading="lazy" decoding="async" data-gallery="/images/dhs-w968-golden-slam-fl/01.jpg,/images/dhs-w968-golden-slam-fl/02.jpg,/images/dhs-w968-golden-slam-fl/03.jpg,/images/dhs-w968-golden-slam-fl/04.jpg,/images/dhs-w968-golden-slam-fl/05.jpg,/images/dhs-w968-golden-slam-fl/06.jpg,/images/dhs-w968-golden-slam-fl/07.jpg"></td>
       <td>DHS W968 | Golden Slam</td>
       <td style="text-align:right">$399</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
-      <td><img src="/images/dhs-q968-hurricane-king-national/01.jpg" data-full-src="/images/dhs-q968-hurricane-king-national/01.jpg" alt="DHS Q968 | Hurricane King National" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="2" data-fit="1">
+      <td><img src="/images/dhs-q968-hurricane-king-national/01.jpg" data-full-src="/images/dhs-q968-hurricane-king-national/01.jpg" alt="DHS Q968 | Hurricane King National" loading="lazy" decoding="async" data-gallery="/images/dhs-q968-hurricane-king-national/01.jpg,/images/dhs-q968-hurricane-king-national/02.jpg,/images/dhs-q968-hurricane-king-national/03.jpg"></td>
       <td>DHS Q968 | Hurricane King National</td>
       <td style="text-align:right">$320</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
-      <td><img src="/images/dhs-s968-hurricane-sun-national/01.jpg" data-full-src="/images/dhs-s968-hurricane-sun-national/01.jpg" alt="DHS S968 | Hurricane Sun National" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="3" data-fit="1">
+      <td><img src="/images/dhs-s968-hurricane-sun-national/01.jpg" data-full-src="/images/dhs-s968-hurricane-sun-national/01.jpg" alt="DHS S968 | Hurricane Sun National" loading="lazy" decoding="async" data-gallery="/images/dhs-s968-hurricane-sun-national/01.jpg,/images/dhs-s968-hurricane-sun-national/02.jpg,/images/dhs-s968-hurricane-sun-national/03.jpg"></td>
       <td>DHS S968 | Hurricane Sun National</td>
       <td style="text-align:right">$296</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="4">
       <td><img src="/images/stock-blades/dhs-hurricane-long-5-series.webp" data-full-src="/images/stock-blades/dhs-hurricane-long-5-series.webp" alt="DHS Hurricane Long 5x" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5x</td>
       <td style="text-align:right">$112</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="5">
       <td><img src="/images/stock-blades/dhs-hurricane-sun.jpg" data-full-src="/images/stock-blades/dhs-hurricane-sun.jpg" alt="DHS Hurricane Sun" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Sun</td>
       <td style="text-align:right">$112</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="5-ply wood" data-style="Loop / Fast attack" data-summary="5-ply wood blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="5-ply wood" data-style="Loop / Fast attack" data-summary="5-ply wood blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="7">
       <td><img src="/images/price-list/blades/maze-advance.jpg" data-full-src="/images/price-list/blades/maze-advance.jpg" alt="Maze Advance" loading="lazy" decoding="async"></td>
       <td>Maze Advance</td>
       <td style="text-align:right">$69</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Rakza 7 · BH: Rakza X" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="yasaka">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Rakza 7 · BH: Rakza X" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="yasaka" data-popular-gear="1" data-badge="proxy" data-popular-order="8">
       <td><img src="/images/price-list/blades/yasaka-ma-lin-carbon.jpg" data-full-src="/images/price-list/blades/yasaka-ma-lin-carbon.jpg" alt="Yasaka Ma Lin Carbon" loading="lazy" decoding="async"></td>
       <td>Yasaka Ma Lin Carbon</td>
       <td style="text-align:right">$52</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Fastarc G-1 · BH: Fastarc C-1" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="nittaku">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Fastarc G-1 · BH: Fastarc C-1" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="nittaku" data-popular-gear="1" data-badge="proxy" data-popular-order="9">
       <td><img src="/images/price-list/blades/nittaku-acoustic-carbon-g-revision.webp" data-full-src="/images/price-list/blades/nittaku-acoustic-carbon-g-revision.webp" alt="Nittaku Acoustic Carbon G-Revision" loading="lazy" decoding="async"></td>
       <td>Nittaku Acoustic Carbon G-Revision</td>
       <td style="text-align:right">$102</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="10" data-fit="1">
       <td><img src="/images/price-list/blades/dhs-hurricane-long-5.webp" data-full-src="/images/price-list/blades/dhs-hurricane-long-5.webp" alt="DHS Hurricane Long 5" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5</td>
       <td style="text-align:right">$112</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Rozena" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="donic">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Rozena" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="donic" data-popular-gear="1" data-badge="proxy" data-popular-order="12">
       <td><img src="/images/price-list/blades/donic-zhang-jike-original-carbon.jpg" data-full-src="/images/price-list/blades/donic-zhang-jike-original-carbon.jpg" alt="Donic Zhang Jike Original Carbon" loading="lazy" decoding="async"></td>
       <td>Donic Zhang Jike Original Carbon</td>
       <td style="text-align:right">$129</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="13">
       <td><img src="/images/price-list/blades/harimoto-innerforce-alc.jpg" data-full-src="/images/price-list/blades/harimoto-innerforce-alc.jpg" alt="Harimoto Innerforce ALC" loading="lazy" decoding="async"></td>
       <td>Harimoto Innerforce ALC</td>
       <td style="text-align:right">$130</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="14">
       <td><img src="/images/price-list/blades/timo-boll-alc.jpg" data-full-src="/images/price-list/blades/timo-boll-alc.jpg" alt="Timo Boll ALC" loading="lazy" decoding="async"></td>
       <td>Timo Boll ALC</td>
       <td style="text-align:right">$133</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly">
-      <td><img src="/images/butterfly-viscaria/01.jpg" data-full-src="/images/butterfly-viscaria/01.jpg" alt="Viscaria" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="15">
+      <td><img src="/images/butterfly-viscaria/01.jpg" data-full-src="/images/butterfly-viscaria/01.jpg" alt="Viscaria" loading="lazy" decoding="async" data-gallery="/images/butterfly-viscaria/01.jpg,/images/butterfly-viscaria/02.jpg,/images/butterfly-viscaria/03.jpg,/images/butterfly-viscaria/04.jpg"></td>
       <td>Viscaria</td>
       <td style="text-align:right">$133</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="16">
       <td><img src="/images/price-list/blades/taksim-butterfly-king.jpg" data-full-src="/images/price-list/blades/taksim-butterfly-king.jpg" alt="Taksim (Butterfly King)" loading="lazy" decoding="async"></td>
       <td>Taksim (Butterfly King)</td>
       <td style="text-align:right">$134</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hybrid K2 · BH: 5Q" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="tibhar">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hybrid K2 · BH: 5Q" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="17">
       <td><img src="/images/price-list/blades/tibhar-felix-lebrun-hyper-carbon-inside.webp" data-full-src="/images/price-list/blades/tibhar-felix-lebrun-hyper-carbon-inside.webp" alt="Tibhar Felix Lebrun Hyper Carbon" loading="lazy" decoding="async"></td>
       <td>Tibhar Felix Lebrun Hyper Carbon</td>
       <td style="text-align:right">$139</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Fastarc G-1 · BH: Fastarc C-1" data-structure="5-ply wood" data-style="Loop / Fast attack" data-summary="5-ply wood blade built for loop / fast attack play." data-category="nittaku">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Fastarc G-1 · BH: Fastarc C-1" data-structure="5-ply wood" data-style="Loop / Fast attack" data-summary="5-ply wood blade built for loop / fast attack play." data-category="nittaku" data-popular-gear="1" data-badge="proxy" data-popular-order="18">
       <td><img src="/images/price-list/blades/nittaku-goriki.jpg" data-full-src="/images/price-list/blades/nittaku-goriki.jpg" alt="Nittaku Goriki" loading="lazy" decoding="async"></td>
       <td>Nittaku Goriki</td>
       <td style="text-align:right">$144</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="19">
       <td><img src="/images/price-list/blades/ovtcharov-innerforce-alc.jpg" data-full-src="/images/price-list/blades/ovtcharov-innerforce-alc.jpg" alt="Ovtcharov Innerforce ALC" loading="lazy" decoding="async"></td>
       <td>Ovtcharov Innerforce ALC</td>
       <td style="text-align:right">$149</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Vega China · BH: Vega Silver V" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="xiom">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Vega China · BH: Vega Silver V" data-structure="Carbon composite" data-style="Fast attack / Loop" data-summary="Carbon composite blade built for fast attack / loop play." data-category="xiom" data-popular-gear="1" data-badge="proxy" data-popular-order="20" data-fit="1">
       <td><img src="/images/price-list/blades/xiom-chrome-xaxi.webp" data-full-src="/images/price-list/blades/xiom-chrome-xaxi.webp" alt="Xiom Chrome XAXi" loading="lazy" decoding="async"></td>
       <td>Xiom Chrome XAXi</td>
       <td style="text-align:right">$152</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="All-round" data-summary="5+2 inner carbon blade built for all-round play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 inner carbon" data-style="All-round" data-summary="5+2 inner carbon blade built for all-round play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="22">
       <td><img src="/images/price-list/blades/harimoto-tomokazu-innerforce-super-alc.jpg" data-full-src="/images/price-list/blades/harimoto-tomokazu-innerforce-super-alc.jpg" alt="Harimoto Tomokazu Innerforce Super ALC" loading="lazy" decoding="async"></td>
       <td>Harimoto Tomokazu Innerforce Super ALC</td>
       <td style="text-align:right">$168</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Tenergy 05 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Loop / Fast attack" data-summary="5+2 outer carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="23">
       <td><img src="/images/price-list/blades/viscaria-super-alc.jpg" data-full-src="/images/price-list/blades/viscaria-super-alc.jpg" alt="Viscaria Super ALC" loading="lazy" decoding="async"></td>
       <td>Viscaria Super ALC</td>
       <td style="text-align:right">$208</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="25">
       <td><img src="/images/price-list/blades/franziska-innerforce-zlc.jpg" data-full-src="/images/price-list/blades/franziska-innerforce-zlc.jpg" alt="Butterfly Franziska Innerforce ZLC" loading="lazy" decoding="async"></td>
       <td>Butterfly Franziska Innerforce ZLC</td>
       <td style="text-align:right">$216</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="Carbon composite" data-style="Loop / Fast attack" data-summary="Carbon composite blade built for loop / fast attack play." data-category="stiga">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="Carbon composite" data-style="Loop / Fast attack" data-summary="Carbon composite blade built for loop / fast attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="26" data-fit="1">
       <td><img src="/images/price-list/blades/stiga-cybershape-carbon-cwt-truls.webp" data-full-src="/images/price-list/blades/stiga-cybershape-carbon-cwt-truls.webp" alt="Stiga Cybershape Carbon CWT Truls Edition" loading="lazy" decoding="async"></td>
       <td>Stiga Cybershape Carbon CWT Truls Edition</td>
       <td style="text-align:right">$232</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="stiga">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="27">
       <td><img src="/images/price-list/blades/stiga-dynasty-carbon.webp" data-full-src="/images/price-list/blades/stiga-dynasty-carbon.webp" alt="Stiga Dynasty Carbon" loading="lazy" decoding="async"></td>
       <td>Stiga Dynasty Carbon</td>
       <td style="text-align:right">$150</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="joola">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Rozena" data-structure="5+2 outer carbon" data-style="Fast attack / Loop" data-summary="5+2 outer carbon blade built for fast attack / loop play." data-category="joola" data-popular-gear="1" data-badge="proxy" data-popular-order="28">
       <td><img src="/images/price-list/blades/joola-hugo-calderano-ary-x.jpg" data-full-src="/images/price-list/blades/joola-hugo-calderano-ary-x.jpg" alt="Joola Hugo Calderano ARY-X" loading="lazy" decoding="async"></td>
       <td>Joola Hugo Calderano ARY-X</td>
       <td style="text-align:right">$188</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="joola">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="joola" data-popular-gear="1" data-badge="proxy" data-popular-order="29">
       <td><img src="/images/price-list/blades/joola-hugo-calderano-ary-c.jpg" data-full-src="/images/price-list/blades/joola-hugo-calderano-ary-c.jpg" alt="Joola Hugo Calderano ARY-C" loading="lazy" decoding="async"></td>
       <td>Joola Hugo Calderano ARY-C</td>
       <td style="text-align:right">$188</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="All-round" data-summary="5+2 inner carbon blade built for all-round play." data-category="victas">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Dignics 09C · BH: Tenergy 05" data-structure="5+2 inner carbon" data-style="All-round" data-summary="5+2 inner carbon blade built for all-round play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="30">
       <td><img src="/images/price-list/blades/victas-koki-niwa.jpg" data-full-src="/images/price-list/blades/victas-koki-niwa.jpg" alt="Victas Koki Niwa" loading="lazy" decoding="async"></td>
       <td>Victas Koki Niwa</td>
       <td style="text-align:right">$145</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5-ply wood" data-style="Fast attack / Loop" data-summary="5-ply wood blade built for fast attack / loop play." data-category="victas">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5-ply wood" data-style="Fast attack / Loop" data-summary="5-ply wood blade built for fast attack / loop play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="31">
       <td><img src="/images/price-list/blades/victas-koji-matsushita-offensive.jpg" data-full-src="/images/price-list/blades/victas-koji-matsushita-offensive.jpg" alt="Victas Koji Matsushita Offensive" loading="lazy" decoding="async"></td>
       <td>Victas Koji Matsushita Offensive</td>
       <td style="text-align:right">$92</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Tin Arc 5" data-structure="5+2 outer carbon" data-style="Defensive / Control" data-summary="5+2 outer carbon blade built for defensive / control play." data-category="dhs">
-      <td><img src="/images/price-list/blades/dhs-classic-08x.jpg" data-full-src="/images/price-list/blades/dhs-classic-08x.jpg" alt="DHS Classic 08X" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Tin Arc 5" data-structure="5+2 outer carbon" data-style="Defensive / Control" data-summary="5+2 outer carbon blade built for defensive / control play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="32">
+      <td><img src="/images/price-list/blades/dhs-classic-08x.jpg" data-full-src="/images/price-list/blades/dhs-classic-08x.jpg" alt="DHS Classic 08X" loading="lazy" decoding="async" data-gallery="/images/price-list/blades/dhs-classic-08x.jpg,/images/price-list/blades/dhs-classic-08x/01.jpg,/images/price-list/blades/dhs-classic-08x/02.jpg,/images/price-list/blades/dhs-classic-08x/03.jpg,/images/price-list/blades/dhs-classic-08x/04.jpg,/images/price-list/blades/dhs-classic-08x/05.jpg,/images/price-list/blades/dhs-classic-08x/06.jpg,/images/price-list/blades/dhs-classic-08x/07.jpg,/images/price-list/blades/dhs-classic-08x/08.jpg,/images/price-list/blades/dhs-classic-08x/09.jpg"></td>
       <td>DHS Classic 08X</td>
       <td style="text-align:right">$50</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Skyline 2 · BH: Hurricane 8" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs">
+<tr data-type="blade" data-popular="1" data-recommend="FH: Skyline 2 · BH: Hurricane 8" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="33">
       <td><img src="/images/price-list/blades/dhs-fang-bo-carbon.jpg" data-full-src="/images/price-list/blades/dhs-fang-bo-carbon.jpg" alt="DHS Fang Bo Carbon" loading="lazy" decoding="async"></td>
       <td>DHS Fang Bo Carbon</td>
       <td style="text-align:right">$99</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="loki">
-      <td><img src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" data-full-src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" alt="LOKI W81 Zhou Yu ALC Special Edition" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="loki" data-popular-gear="1" data-badge="proxy" data-popular-order="34" data-fit="1">
+      <td><img src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" data-full-src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" alt="LOKI W81 Zhou Yu ALC Special Edition" loading="lazy" decoding="async" data-gallery="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg,/images/loki-w81-zhou-yu-alc-special-edition/02.jpg,/images/loki-w81-zhou-yu-alc-special-edition/03.jpg,/images/loki-w81-zhou-yu-alc-special-edition/04.jpg,/images/loki-w81-zhou-yu-alc-special-edition/05.jpg,/images/loki-w81-zhou-yu-alc-special-edition/06.jpg,/images/loki-w81-zhou-yu-alc-special-edition/07.jpg,/images/loki-w81-zhou-yu-alc-special-edition/08.jpg,/images/loki-w81-zhou-yu-alc-special-edition/09.jpg,/images/loki-w81-zhou-yu-alc-special-edition/10.jpg"></td>
       <td>LOKI W81 Zhou Yu ALC Special Edition</td>
       <td style="text-align:right">$68</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="loki">
-      <td><img src="/images/loki-liang-jingkun-adc/01.jpg" data-full-src="/images/loki-liang-jingkun-adc/01.jpg" alt="LOKI Liang Jingkun ADC" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="loki" data-popular-gear="1" data-badge="proxy" data-popular-order="35">
+      <td><img src="/images/loki-liang-jingkun-adc/01.jpg" data-full-src="/images/loki-liang-jingkun-adc/01.jpg" alt="LOKI Liang Jingkun ADC" loading="lazy" decoding="async" data-gallery="/images/loki-liang-jingkun-adc/01.jpg,/images/loki-liang-jingkun-adc/02.jpg"></td>
       <td>LOKI Liang Jingkun ADC</td>
       <td style="text-align:right">$99</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="7-ply wood" data-style="Fast attack / Loop" data-summary="7-ply wood blade built for fast attack / loop play." data-category="butterfly">
-      <td><img src="/images/butterfly-sk7-classic/01.jpg" data-full-src="/images/butterfly-sk7-classic/01.jpg" alt="Butterfly SK7 Classic" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="7-ply wood" data-style="Fast attack / Loop" data-summary="7-ply wood blade built for fast attack / loop play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="36">
+      <td><img src="/images/butterfly-sk7-classic/01.jpg" data-full-src="/images/butterfly-sk7-classic/01.jpg" alt="Butterfly SK7 Classic" loading="lazy" decoding="async" data-gallery="/images/butterfly-sk7-classic/01.jpg,/images/butterfly-sk7-classic/02.jpg,/images/butterfly-sk7-classic/03.jpg,/images/butterfly-sk7-classic/04.jpg"></td>
       <td>Butterfly SK7 Classic</td>
       <td style="text-align:right">$62</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="5-ply wood" data-style="Defensive / Control" data-summary="5-ply wood blade built for defensive / control play." data-category="butterfly">
-      <td><img src="/images/butterfly-diode-pro/01.jpg" data-full-src="/images/butterfly-diode-pro/01.jpg" alt="Butterfly Diode Pro" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Rozena" data-structure="5-ply wood" data-style="Defensive / Control" data-summary="5-ply wood blade built for defensive / control play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="37">
+      <td><img src="/images/butterfly-diode-pro/01.jpg" data-full-src="/images/butterfly-diode-pro/01.jpg" alt="Butterfly Diode Pro" loading="lazy" decoding="async" data-gallery="/images/butterfly-diode-pro/01.jpg,/images/butterfly-diode-pro/02.jpg,/images/butterfly-diode-pro/03.jpg,/images/butterfly-diode-pro/04.jpg,/images/butterfly-diode-pro/05.jpg"></td>
       <td>Butterfly Diode Pro</td>
       <td style="text-align:right">$65</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="double-fish">
-      <td><img src="/images/double-fish-zhou-qihao-project-z/01.webp" data-full-src="/images/double-fish-zhou-qihao-project-z/01.webp" alt="Zhou Qihao Project Z" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 outer carbon" data-style="All-round" data-summary="5+2 outer carbon blade built for all-round play." data-category="double-fish" data-popular-gear="1" data-badge="proxy" data-popular-order="38">
+      <td><img src="/images/double-fish-zhou-qihao-project-z/01.webp" data-full-src="/images/double-fish-zhou-qihao-project-z/01.webp" alt="Zhou Qihao Project Z" loading="lazy" decoding="async" data-gallery="/images/double-fish-zhou-qihao-project-z/01.webp,/images/double-fish-zhou-qihao-project-z/02.jpg,/images/double-fish-zhou-qihao-project-z/03.jpg,/images/double-fish-zhou-qihao-project-z/04.webp"></td>
       <td>Zhou Qihao Project Z</td>
       <td style="text-align:right">$99</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="Carbon composite" data-style="All-round" data-summary="Carbon composite blade built for all-round play." data-category="stiga">
-      <td><img src="/images/stiga-luma-hybrid-carbon/01.jpg" data-full-src="/images/stiga-luma-hybrid-carbon/01.jpg" alt="Stiga Luma Hybrid Carbon (Wen Ruibo Edition)" loading="lazy" decoding="async"></td>
+<tr data-type="blade" data-popular="1" data-recommend="FH: Neo Hurricane 3 · BH: Focus III" data-structure="Carbon composite" data-style="All-round" data-summary="Carbon composite blade built for all-round play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="39">
+      <td><img src="/images/stiga-luma-hybrid-carbon/01.jpg" data-full-src="/images/stiga-luma-hybrid-carbon/01.jpg" alt="Stiga Luma Hybrid Carbon (Wen Ruibo Edition)" loading="lazy" decoding="async" data-gallery="/images/stiga-luma-hybrid-carbon/01.jpg,/images/stiga-luma-hybrid-carbon/02.jpg"></td>
       <td>Stiga Luma Hybrid Carbon (Wen Ruibo Edition)</td>
       <td style="text-align:right">$150</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="" data-summary="Inverted rubber for all-round play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="" data-summary="Inverted rubber for all-round play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="0" data-href="/gear/zyre-03/">
       <td><img src="/images/stock-rubbers/butterfly-zyre-03.webp" data-full-src="/images/stock-rubbers/butterfly-zyre-03.webp" alt="Butterfly ZYRE-03" loading="lazy" decoding="async" data-options="2.7 red, 2.5 red, 2.7 black, 2.5 black"></td>
       <td>Butterfly ZYRE-03</td>
       <td style="text-align:right">$88</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="1">
       <td><img src="/images/stock-rubbers/butterfly-dignics-09c/01.jpg" data-full-src="/images/stock-rubbers/butterfly-dignics-09c/01.jpg" alt="Butterfly Dignics 09C" loading="lazy" decoding="async" data-options="2.1 red, 2.1 black" data-gallery="/images/stock-rubbers/butterfly-dignics-09c/01.jpg,/images/stock-rubbers/butterfly-dignics-09c/02.jpg"></td>
       <td>Butterfly Dignics 09C</td>
       <td style="text-align:right">$73</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="2">
       <td><img src="/images/stock-rubbers/butterfly-tenergy-05/01.jpg" data-full-src="/images/stock-rubbers/butterfly-tenergy-05/01.jpg" alt="Butterfly Tenergy 05" loading="lazy" decoding="async" data-options="2.1 red, 2.1 black" data-gallery="/images/stock-rubbers/butterfly-tenergy-05/01.jpg,/images/stock-rubbers/butterfly-tenergy-05/02.jpg,/images/stock-rubbers/butterfly-tenergy-05/03.jpg"></td>
       <td>Butterfly Tenergy 05</td>
       <td style="text-align:right">$68</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="3">
       <td><img src="/images/stock-rubbers/butterfly-rozena.webp" data-full-src="/images/stock-rubbers/butterfly-rozena.webp" alt="Butterfly ROZENA" loading="lazy" decoding="async" data-options="2.1 red, 2.1 black"></td>
       <td>Butterfly ROZENA</td>
       <td style="text-align:right">$35</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="4">
       <td><img src="/images/stock-rubbers/butterfly-dignics-05.jpg" data-full-src="/images/stock-rubbers/butterfly-dignics-05.jpg" alt="Butterfly Dignics 05" loading="lazy" decoding="async" data-options="2.1 red, 2.1 black"></td>
       <td>Butterfly Dignics 05</td>
       <td style="text-align:right">$68</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="butterfly" data-popular-gear="1" data-badge="stock" data-popular-order="5">
       <td><img src="/images/price-list/rubbers/glayzer-09c.jpg" data-full-src="/images/price-list/rubbers/glayzer-09c.jpg" alt="GLAYZER 09C" loading="lazy" decoding="async" data-options="2.1 red, 2.1 black"></td>
       <td>GLAYZER 09C</td>
       <td style="text-align:right">$47</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="6">
       <td><img src="/images/stock-rubbers/neo-h3-national-blue/01.jpg" data-full-src="/images/stock-rubbers/neo-h3-national-blue/01.jpg" alt="Neo H3 National Blue" loading="lazy" decoding="async" data-options="2.1 40° black · hot, 2.1 39° black, 2.1 41° black, 2.1 42° black" data-gallery="/images/stock-rubbers/neo-h3-national-blue/01.jpg,/images/stock-rubbers/neo-h3-national-blue/02.jpg"></td>
       <td>Neo H3 National Blue</td>
       <td style="text-align:right">$50</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="7">
       <td><img src="/images/stock-rubbers/neo-hurricane-3-provincial-blue.webp" data-full-src="/images/stock-rubbers/neo-hurricane-3-provincial-blue.webp" alt="NEO Hurricane 3 Provincial Blue" loading="lazy" decoding="async" data-options="2.1 39° black, 2.1 40° black, 2.1 41° black, 2.15 39° black, 2.15 40° black"></td>
       <td>NEO Hurricane 3 Provincial Blue</td>
       <td style="text-align:right">$33</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="stock" data-popular-order="8">
       <td><img src="/images/stock-rubbers/stiga-mantra-m.webp" data-full-src="/images/stock-rubbers/stiga-mantra-m.webp" alt="Stiga Mantra M" loading="lazy" decoding="async" data-options="2.1 red · hot, 2.1 black"></td>
       <td>Stiga Mantra M</td>
       <td style="text-align:right">$30</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="9">
       <td><img src="/images/stock-rubbers/neo-hurricane-3.webp" data-full-src="/images/stock-rubbers/neo-hurricane-3.webp" alt="Neo Hurricane 3" loading="lazy" decoding="async" data-options="39° black · hot, 40° black, 40° red, 39° red"></td>
       <td>Neo Hurricane 3</td>
       <td style="text-align:right">$21</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="10">
       <td><img src="/images/featured-rubbers/dhs-hurricane-3-neo-provincial-40orange-sponge.webp" data-full-src="/images/featured-rubbers/dhs-hurricane-3-neo-provincial-40orange-sponge.webp" alt="Neo Hurricane 3 Provincial Orange" loading="lazy" decoding="async" data-options="2.1 38° black, 2.1 39° black, 2.1 40° black, 2.1 41° black, 2.1 38° red, 2.1 39° red, 2.1 40° red, 2.15 39° black, 2.15 39° red, 2.15 40° black, 2.15 40° red, 2.1 37° soft red, 2.2 40° black, 2.2 39° red, 2.2 40° red"></td>
       <td>Neo Hurricane 3 Provincial Orange</td>
       <td style="text-align:right">$28</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="donic">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="donic" data-popular-gear="1" data-badge="stock" data-popular-order="11">
       <td><img src="/images/featured-rubbers/donic-desto-f1/01.webp" data-full-src="/images/featured-rubbers/donic-desto-f1/01.webp" alt="DONIC Desto F1" loading="lazy" decoding="async" data-options="2.0 red, Max red, Max blue, 2.0 black, Max black, 2.0 blue" data-gallery="/images/featured-rubbers/donic-desto-f1/01.webp,/images/featured-rubbers/donic-desto-f1/02.webp"></td>
       <td>DONIC Desto F1</td>
       <td style="text-align:right">$27</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 55°" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 55°" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="12">
       <td><img src="/images/price-list/rubbers/stiga-dna-dragon-grip.webp" data-full-src="/images/price-list/rubbers/stiga-dna-dragon-grip.webp" alt="Stiga DNA Dragon Grip 55" loading="lazy" decoding="async" data-options="2.15 black, 2.15 red"></td>
       <td>Stiga DNA Dragon Grip 55</td>
       <td style="text-align:right">$28</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium 47.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium 47.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="13">
       <td><img src="/images/price-list/rubbers/stiga-dna-hybrid-m.jpg" data-full-src="/images/price-list/rubbers/stiga-dna-hybrid-m.jpg" alt="Stiga DNA Hybrid M" loading="lazy" decoding="async" data-options="2.1 black, 2.1 red"></td>
       <td>Stiga DNA Hybrid M</td>
       <td style="text-align:right">$38</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="14">
       <td><img src="/images/price-list/rubbers/stiga-dna-platinum-xh.jpg" data-full-src="/images/price-list/rubbers/stiga-dna-platinum-xh.jpg" alt="Stiga DNA Platinum XH" loading="lazy" decoding="async" data-options="2.1 black, 2.1 red"></td>
       <td>Stiga DNA Platinum XH</td>
       <td style="text-align:right">$38</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="gewo">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="gewo" data-popular-gear="1" data-badge="proxy" data-popular-order="15">
       <td><img src="/images/price-list/rubbers/gewo-proton-neo-450.jpg" data-full-src="/images/price-list/rubbers/gewo-proton-neo-450.jpg" alt="Gewo Proton Neo 450" loading="lazy" decoding="async" data-options="Max black, 2.0 black, Max red, 2.0 red"></td>
       <td>Gewo Proton Neo 450</td>
       <td style="text-align:right">$29</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="16">
       <td><img src="/images/price-list/rubbers/tibhar-k1-plus.jpg" data-full-src="/images/price-list/rubbers/tibhar-k1-plus.jpg" alt="Tibhar Hybrid K1 Plus" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Tibhar Hybrid K1 Plus</td>
       <td style="text-align:right">$27</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 40.5°" data-summary="Inverted rubber for loop / attack play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 40.5°" data-summary="Inverted rubber for loop / attack play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="17">
       <td><img src="/images/price-list/rubbers/tibhar-k2.jpg" data-full-src="/images/price-list/rubbers/tibhar-k2.jpg" alt="Tibhar Hybrid K2 Pro" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Tibhar Hybrid K2 Pro</td>
       <td style="text-align:right">$27</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Pips-out" data-style="Pips attack" data-recommend="Medium" data-summary="Pips-out rubber for pips attack play." data-category="victas">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Pips-out" data-style="Pips attack" data-recommend="Medium" data-summary="Pips-out rubber for pips attack play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="18">
       <td><img src="/images/price-list/rubbers/victas-v102.jpg" data-full-src="/images/price-list/rubbers/victas-v102.jpg" alt="Victas V&gt;102" loading="lazy" decoding="async" data-options="1.8 red, 2.0 red, Max red, 1.8 black, 2.0 black, Max black"></td>
       <td>Victas V&gt;102</td>
       <td style="text-align:right">$34</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Short pips" data-style="Pips attack" data-recommend="Medium" data-summary="Short pips rubber for pips attack play." data-category="victas">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Short pips" data-style="Pips attack" data-recommend="Medium" data-summary="Short pips rubber for pips attack play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="19">
       <td><img src="/images/price-list/rubbers/victas-spectol-s3.jpg" data-full-src="/images/price-list/rubbers/victas-spectol-s3.jpg" alt="Victas Spectol S3" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Victas Spectol S3</td>
       <td style="text-align:right">$34</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="victas">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="20">
       <td><img src="/images/price-list/rubbers/victas-v15-stiff.webp" data-full-src="/images/price-list/rubbers/victas-v15-stiff.webp" alt="Victas V&gt;15 Stiff" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Victas V&gt;15 Stiff</td>
       <td style="text-align:right">$38</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Control / Defence" data-recommend="Soft" data-summary="Inverted rubber for control / defence play." data-category="butterfly">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Control / Defence" data-recommend="Soft" data-summary="Inverted rubber for control / defence play." data-category="butterfly" data-popular-gear="1" data-badge="proxy" data-popular-order="21">
       <td><img src="/images/price-list/rubbers/flextra.jpg" data-full-src="/images/price-list/rubbers/flextra.jpg" alt="FLEXTRA" loading="lazy" decoding="async" data-options="1.9 red, 1.7 red, 1.7 black, 1.9 black"></td>
       <td>FLEXTRA</td>
       <td style="text-align:right">$25</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="22">
       <td><img src="/images/featured-rubbers/star-h3-national-malong.jpg" data-full-src="/images/featured-rubbers/star-h3-national-malong.jpg" alt="Hurricane 3 Star National" loading="lazy" decoding="async" data-options="Ma Long FH 2.1 42, Ma Long BH 2.1 37, Wang YiDi FH 40, Wang YiDi BH 2.1 37, Chen Meng FH 2.1 40, Chen Meng BH H8 2.1 37, SUN YingSha FH 41, SUN YingSha BH 37.5, Wang ChuQin FH 41.5, Wang ChuQin BH 38, Liang JingKun FH 42, Liang JingKun BH 38"></td>
       <td>Hurricane 3 Star National</td>
       <td style="text-align:right">$71</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="23">
       <td><img src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" data-full-src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" alt="Hurricane 3 National Blue Sponge" loading="lazy" decoding="async" data-options="2.2 39° black, 2.2 40° black, 2.2 41° black" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition-41.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-42-blue-sponge.jpg"></td>
       <td>Hurricane 3 National Blue Sponge</td>
       <td style="text-align:right">$45</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 41°" data-summary="Inverted rubber for loop / attack play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 41°" data-summary="Inverted rubber for loop / attack play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="24">
       <td><img src="/images/featured-rubbers/tibhar-evolution-mx-p.jpg" data-full-src="/images/featured-rubbers/tibhar-evolution-mx-p.jpg" alt="Tibhar Evolution MX-P" loading="lazy" decoding="async" data-options="Max black, Max red, 1.9-2.0 black, 1.9-2.0 red"></td>
       <td>Tibhar Evolution MX-P</td>
       <td style="text-align:right">$39</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack" data-recommend="Medium-hard 39.5°" data-summary="Inverted rubber for fast attack play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack" data-recommend="Medium-hard 39.5°" data-summary="Inverted rubber for fast attack play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="25">
       <td><img src="/images/featured-rubbers/tibhar-k3/01.jpg" data-full-src="/images/featured-rubbers/tibhar-k3/01.jpg" alt="Tibhar Hybrid K3" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red" data-gallery="/images/featured-rubbers/tibhar-k3/01.jpg,/images/featured-rubbers/tibhar-k3/02.jpg"></td>
       <td>Tibhar Hybrid K3</td>
       <td style="text-align:right">$49</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="xiom">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="xiom" data-popular-gear="1" data-badge="proxy" data-popular-order="26">
       <td><img src="/images/featured-rubbers/xiom-vega-asia.webp" data-full-src="/images/featured-rubbers/xiom-vega-asia.webp" alt="Xiom Vega Asia" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red"></td>
       <td>Xiom Vega Asia</td>
       <td style="text-align:right">$29</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="xiom">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="xiom" data-popular-gear="1" data-badge="proxy" data-popular-order="27">
       <td><img src="/images/featured-rubbers/xiom-vega-china.jpg" data-full-src="/images/featured-rubbers/xiom-vega-china.jpg" alt="XIOM Vega China" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red"></td>
       <td>XIOM Vega China</td>
       <td style="text-align:right">$30</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Soft 37–42°" data-summary="Inverted rubber for all-round play." data-category="yasaka">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Soft 37–42°" data-summary="Inverted rubber for all-round play." data-category="yasaka" data-popular-gear="1" data-badge="proxy" data-popular-order="28">
       <td><img src="/images/featured-rubbers/yasaka-rakza-7-soft.jpg" data-full-src="/images/featured-rubbers/yasaka-rakza-7-soft.jpg" alt="Yasaka Rakza 7 Soft" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Yasaka Rakza 7 Soft</td>
       <td style="text-align:right">$39</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="victas">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium-hard" data-summary="Inverted rubber for loop / attack play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="29">
       <td><img src="/images/featured-rubbers/victas-v-15-extra.jpg" data-full-src="/images/featured-rubbers/victas-v-15-extra.jpg" alt="Victas V &gt; 15 Extra" loading="lazy" decoding="async" data-options="Max black, Max red, Max blue"></td>
       <td>Victas V &gt; 15 Extra</td>
       <td style="text-align:right">$36</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 55°" data-summary="Inverted rubber for loop / attack play." data-category="donic">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 55°" data-summary="Inverted rubber for loop / attack play." data-category="donic" data-popular-gear="1" data-badge="proxy" data-popular-order="30">
       <td><img src="/images/featured-rubbers/donic-bluegrip-j1.webp" data-full-src="/images/featured-rubbers/donic-bluegrip-j1.webp" alt="Donic BlueGrip J1" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Donic BlueGrip J1</td>
       <td style="text-align:right">$46</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="donic">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="donic" data-popular-gear="1" data-badge="proxy" data-popular-order="31">
       <td><img src="/images/featured-rubbers/donic-bluegrip-j2.webp" data-full-src="/images/featured-rubbers/donic-bluegrip-j2.webp" alt="Donic BlueGrip J2" loading="lazy" decoding="async" data-options="Max black, Max red"></td>
       <td>Donic BlueGrip J2</td>
       <td style="text-align:right">$46</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="nittaku">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="nittaku" data-popular-gear="1" data-badge="proxy" data-popular-order="32">
       <td><img src="/images/featured-rubbers/nittaku-fastarc-g-1.jpg" data-full-src="/images/featured-rubbers/nittaku-fastarc-g-1.jpg" alt="Nittaku Fastarc G-1" loading="lazy" decoding="async" data-options="2.0 black, 2.0 red, Max black, Max red"></td>
       <td>Nittaku Fastarc G-1</td>
       <td style="text-align:right">$33</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Backhand control" data-recommend="Soft 39°" data-summary="Inverted rubber for backhand control play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Backhand control" data-recommend="Soft 39°" data-summary="Inverted rubber for backhand control play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="33">
       <td><img src="/images/featured-rubbers/tibhar-evolution-el-p.webp" data-full-src="/images/featured-rubbers/tibhar-evolution-el-p.webp" alt="Tibhar Evolution EL-P" loading="lazy" decoding="async" data-options="Max black, Max red, 1.9-2.0 black, 1.9-2.0 red"></td>
       <td>Tibhar Evolution EL-P</td>
       <td style="text-align:right">$36</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="donic">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="donic" data-popular-gear="1" data-badge="proxy" data-popular-order="34">
       <td><img src="/images/featured-rubbers/donic-bluestar-a1.jpg" data-full-src="/images/featured-rubbers/donic-bluestar-a1.jpg" alt="Donic BlueStar A1" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red"></td>
       <td>Donic BlueStar A1</td>
       <td style="text-align:right">$57</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="joola">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="joola" data-popular-gear="1" data-badge="proxy" data-popular-order="35">
       <td><img src="/images/featured-rubbers/joola-trinity-hc-charged.jpg" data-full-src="/images/featured-rubbers/joola-trinity-hc-charged.jpg" alt="Joola Trinity Hugo Calderano Charged" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red"></td>
       <td>Joola Trinity Hugo Calderano Charged</td>
       <td style="text-align:right">$62</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="xiom">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="All-round" data-recommend="Medium" data-summary="Inverted rubber for all-round play." data-category="xiom" data-popular-gear="1" data-badge="proxy" data-popular-order="36">
       <td><img src="/images/featured-rubbers/xiom-vega-intro.jpg" data-full-src="/images/featured-rubbers/xiom-vega-intro.jpg" alt="Xiom Vega Intro" loading="lazy" decoding="async" data-options="1.5 red, 1.5 black, 1.8 red, 1.8 black, 2.0 red, 2.0 black, Max black, Max red"></td>
       <td>Xiom Vega Intro</td>
       <td style="text-align:right">$29</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="joola">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Medium" data-summary="Inverted rubber for loop / attack play." data-category="joola" data-popular-gear="1" data-badge="proxy" data-popular-order="37">
       <td><img src="/images/featured-rubbers/joola-trinity-hc-dynamic.jpg" data-full-src="/images/featured-rubbers/joola-trinity-hc-dynamic.jpg" alt="Joola Trinity Hugo Calderano Dynamic" loading="lazy" decoding="async" data-options="2.0 red, 2.0 black, Max black, Max red"></td>
       <td>Joola Trinity Hugo Calderano Dynamic</td>
       <td style="text-align:right">$62</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Pips-out" data-style="Fast attack" data-recommend="Medium" data-summary="Pips-out rubber for fast attack play." data-category="friendship">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Pips-out" data-style="Fast attack" data-recommend="Medium" data-summary="Pips-out rubber for fast attack play." data-category="friendship" data-popular-gear="1" data-badge="proxy" data-popular-order="38">
       <td><img src="/images/stock-rubbers/friendship-ritc-802-40.jpg" data-full-src="/images/stock-rubbers/friendship-ritc-802-40.jpg" alt="Friendship RITC 802-40" loading="lazy" decoding="async" data-options="2.2 red, 2.0 red, 1.8 red, 1.5 red, 2.2 black, 2.0 black, 1.8 black, 1.5 black"></td>
       <td>Friendship RITC 802-40</td>
       <td style="text-align:right">$19</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="39">
       <td><img src="/images/stock-rubbers/stiga-helix-platinum-xh.jpg" data-full-src="/images/stock-rubbers/stiga-helix-platinum-xh.jpg" alt="Stiga Helix Platinum XH" loading="lazy" decoding="async" data-options="2.2 red, 2.2 black"></td>
       <td>Stiga Helix Platinum XH</td>
       <td style="text-align:right">$65</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack / Loop" data-recommend="Medium 40°" data-summary="Inverted rubber for fast attack / loop play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack / Loop" data-recommend="Medium 40°" data-summary="Inverted rubber for fast attack / loop play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="40">
       <td><img src="/images/stock-rubbers/dhs-hurricane-provincial-8-80.jpg" data-full-src="/images/stock-rubbers/dhs-hurricane-provincial-8-80.jpg" alt="DHS Hurricane Provincial 8-80" loading="lazy" decoding="async" data-options="2.1 38° red, 2.1 38° black, 2.1 37° red, 2.1 37° black"></td>
       <td>DHS Hurricane Provincial 8-80</td>
       <td style="text-align:right">$42</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 39°" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 39°" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="41">
       <td><img src="/images/stock-rubbers/dhs-hurricane-8/01.jpg" data-full-src="/images/stock-rubbers/dhs-hurricane-8/01.jpg" alt="DHS Hurricane 8" loading="lazy" decoding="async" data-options="2.15 hard black, 2.15 hard red, 2.2 hard black, 2.2 hard red, 2.15 mid-hard black, 2.15 mid-hard red, 2.2 mid-hard black, 2.2 mid-hard red, 2.15 soft black, 2.15 soft red, 2.2 soft red, 2.1 8-80 37° black, 2.1 8-80 37° red, 2.1 8-80 38° black, 2.1 8-80 38° red" data-gallery="/images/stock-rubbers/dhs-hurricane-8/01.jpg,/images/stock-rubbers/dhs-hurricane-8/02.jpg"></td>
       <td>DHS Hurricane 8</td>
       <td style="text-align:right">$26</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack" data-recommend="Hard 40°" data-summary="Inverted rubber for fast attack play." data-category="tibhar">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Fast attack" data-recommend="Hard 40°" data-summary="Inverted rubber for fast attack play." data-category="tibhar" data-popular-gear="1" data-badge="proxy" data-popular-order="42">
       <td><img src="/images/stock-rubbers/tibhar-hybrid-k3-pro.jpg" data-full-src="/images/stock-rubbers/tibhar-hybrid-k3-pro.jpg" alt="Tibhar Hybrid K3 Pro" loading="lazy" decoding="async" data-options="2.0 black, 2.0 red, Max black, Max red"></td>
       <td>Tibhar Hybrid K3 Pro</td>
       <td style="text-align:right">$59</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Long pips" data-style="Defensive / Control" data-recommend="Soft" data-summary="Long pips rubber for defensive / control play." data-category="victas">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Long pips" data-style="Defensive / Control" data-recommend="Soft" data-summary="Long pips rubber for defensive / control play." data-category="victas" data-popular-gear="1" data-badge="proxy" data-popular-order="43">
       <td><img src="/images/stock-rubbers/victas-curl-p1v/01.jpg" data-full-src="/images/stock-rubbers/victas-curl-p1v/01.jpg" alt="Victas Curl P1V" loading="lazy" decoding="async" data-options="1.5 black, 1.5 red, 1.0 black, 1.0 red, 0.5 black, 0.5 red, Ox black, Ox red" data-gallery="/images/stock-rubbers/victas-curl-p1v/01.jpg,/images/stock-rubbers/victas-curl-p1v/02.jpg"></td>
       <td>Victas Curl P1V</td>
       <td style="text-align:right">$27</td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga">
+<tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard 52.5°" data-summary="Inverted rubber for loop / attack play." data-category="stiga" data-popular-gear="1" data-badge="proxy" data-popular-order="44">
       <td><img src="/images/stock-rubbers/stiga-dna-hybrid-xh.jpg" data-full-src="/images/stock-rubbers/stiga-dna-hybrid-xh.jpg" alt="Stiga DNA Hybrid XH" loading="lazy" decoding="async" data-options="2.2 red, 2.2 black"></td>
       <td>Stiga DNA Hybrid XH</td>
       <td style="text-align:right">$38</td>
@@ -3926,11 +3926,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-cloud-fog-3-ox.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-cloud-fog-3-ox.jpg" alt="DHS Cloud &amp; Fog 3 OX" loading="lazy" decoding="async"></td>
-      <td>DHS Cloud &amp; Fog 3 OX</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-vs-402-double-extra.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-vs-402-double-extra.jpg" alt="Victas VS &gt; 402 Double Extra" loading="lazy" decoding="async"></td>
       <td>Victas VS &gt; 402 Double Extra</td>
@@ -4087,11 +4083,7 @@ hide:
       <td>Friendship RITC 755 OX</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-8-soft.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-8-soft.jpg" alt="DHS Hurricane 8 Soft" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 8 Soft</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-moon.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-moon.jpg" alt="Yinhe Moon" loading="lazy" decoding="async"></td>
@@ -4297,11 +4289,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-soft.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-soft.jpg" alt="DHS Hurricane 3 Soft 37&#x27;" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Soft 37'</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="stiga">
       <td><img src="/images/gear-library-tt11/tt11-stiga-mantra-pro-xh.jpg" data-full-src="/images/gear-library-tt11/tt11-stiga-mantra-pro-xh.jpg" alt="Stiga Mantra Pro XH" loading="lazy" decoding="async"></td>
       <td>Stiga Mantra Pro XH</td>
@@ -4329,11 +4317,7 @@ hide:
       <td>Victas Ventus Regular α</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-hard.jpg" alt="DHS Hurricane 3 Hard" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Hard</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 38&#x27;">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-green-38.jpg" alt="DHS Hurricane 9 green" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 green</td>
@@ -4345,11 +4329,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="double-fish">
-      <td><img src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix-2-37.jpg" data-full-src="/images/gear-library-tt11/tt11-double-fish-volant-phoenix-2-37.jpg" alt="Double Fish Volant-Phoenix-2 37&#x27;" loading="lazy" decoding="async"></td>
-      <td>Double Fish Volant-Phoenix-2 37'</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-speedy-spin.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-speedy-spin.jpg" alt="Tibhar Speedy Spin" loading="lazy" decoding="async"></td>
       <td>Tibhar Speedy Spin</td>
@@ -4439,11 +4419,7 @@ hide:
       <td>Gewo Iconixx Hybrid HXT Pro 48.0</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="friendship">
-      <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-taichi-37-39.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-taichi-37-39.jpg" alt="Friendship 729 Battle Taichi 37/39 Soft" loading="lazy" decoding="async"></td>
-      <td>Friendship 729 Battle Taichi 37/39 Soft</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-quantum-x-pro-soft-pink.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-quantum-x-pro-soft-pink.jpg" alt="Tibhar Quantum X PRO Soft pink" loading="lazy" decoding="async"></td>

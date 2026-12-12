@@ -97,7 +97,7 @@ For rubbers, the Hurricane family pairing is the classic one — a tacky sheet l
 
 ## Ordering
 
-For the latest price on this blade, see the [Blades price list](../blades.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest price on this blade, see the [Blades price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Outer vs Inner Fibre](../guide/outer-vs-inner-fiber.md) · [How to Choose a Blade: All-Wood, Outer & Inner Fibre](../guide/choosing-blade-structure.md) · [DHS blades gallery](dhs.md)

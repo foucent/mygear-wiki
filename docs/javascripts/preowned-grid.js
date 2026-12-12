@@ -235,6 +235,10 @@
         if (tr.getAttribute("data-ask-price") === "1") price = 0;
         else return;
       }
+      // A row with a real price is sold like Popular Gear: price and an
+      // Add to cart button. data-ask-price rows land at 0 and keep the
+      // "View details" cue instead (2026-12-12).
+      var priced = price > 0;
       var daysAdded = daysSinceAdded(tr.getAttribute("data-added"));
       var isNew = daysAdded !== null && daysAdded < 3;
 
@@ -273,12 +277,23 @@
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
       }
-      if (isLibrary && category) {
-        var brandBadge = document.createElement("span");
-        brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
-        brandBadge.textContent = LIBRARY_BRANDS[category] ||
-          category.replace(/-/g, " ").replace(/\w/g, function (c) { return c.toUpperCase(); });
-        media.appendChild(brandBadge);
+      if (isLibrary) {
+        // Priced rows carry the same badge as their Popular card; the rest of
+        // the catalogue keeps the brand badge that says who made it.
+        var badgeKind = tr.getAttribute("data-badge");
+        if (badgeKind === "stock" || badgeKind === "proxy") {
+          var stockBadge = document.createElement("span");
+          stockBadge.className =
+            "mg-preowned-card__badge mg-preowned-card__badge--" + badgeKind;
+          stockBadge.textContent = badgeKind === "proxy" ? "Proxy buy" : "In stock";
+          media.appendChild(stockBadge);
+        } else if (category) {
+          var brandBadge = document.createElement("span");
+          brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
+          brandBadge.textContent = LIBRARY_BRANDS[category] ||
+            category.replace(/-/g, " ").replace(/\w/g, function (c) { return c.toUpperCase(); });
+          media.appendChild(brandBadge);
+        }
       }
       if (sold) {
         var oos = document.createElement("span");
@@ -358,7 +373,7 @@
         cta.rel = "noopener noreferrer";
         cta.textContent = "Ask about this one";
       } else if (isLibrary) {
-        if (fromPopular) {
+        if (priced) {
           cta = document.createElement("button");
           cta.type = "button";
           cta.className = "mg-cart-add mg-preowned-card__cart";
@@ -392,29 +407,35 @@
       card.appendChild(media);
       card.appendChild(title);
       if (isLibrary) {
-        // The tile is the way into the detail view, so it no longer carries
-        // the action button. The button stays in the DOM, hidden, because the
-        // quick view clicks it to add / ask; the modal owns the visible CTA.
+        // Priced rows wear the Popular shelf's foot: a price line and a
+        // visible Add to cart. Only an unpriced row keeps the detail-view cue,
+        // and its ask link stays hidden because the quick view clicks it.
+        // Sold / reserved cards keep the foot they had.
         if (reserved) {
           var libraryNote = document.createElement("p");
           libraryNote.className = "mg-preowned-card__reserve-note";
           libraryNote.textContent = "Reserved for " + reservedFor;
           card.appendChild(libraryNote);
         }
-        var foot = document.createElement("div");
-        foot.className = "mg-preowned-card__foot";
-        if (fromPopular || sold) foot.appendChild(priceEl);
         if (sold || reserved) {
+          var foot = document.createElement("div");
+          foot.className = "mg-preowned-card__foot";
+          if (fromPopular || sold) foot.appendChild(priceEl);
           foot.appendChild(cta);
+          card.appendChild(foot);
+        } else if (priced) {
+          card.classList.add("mg-preowned-card--priced");
+          card.appendChild(priceEl);
+          card.appendChild(cta);
         } else {
+          var foot = document.createElement("div");
+          foot.className = "mg-preowned-card__foot";
           // The only visible cue that the tile opens a detail view.
           var details = document.createElement("span");
           details.className = "mg-preowned-card__details";
           details.textContent = "View details →";
           foot.appendChild(details);
-        }
-        card.appendChild(foot);
-        if (!sold && !reserved) {
+          card.appendChild(foot);
           cta.style.display = "none";
           card.appendChild(cta);
         }

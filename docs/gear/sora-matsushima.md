@@ -43,11 +43,11 @@ The blade is Butterfly's **Fan Zhendong ALC**, the outer-ALC signature model: Ar
 
 On the **forehand** he plays [Dignics 09C](dignics-09c.md), the mildly tacky hybrid in Butterfly's Dignics line — enough surface grip to load serve and opening loop from short contact, with the sponge's high tension behind it on a full swing. On the **backhand** he plays [ZYRE-03](zyre-03.md), Butterfly's newest flagship: a clean, non-tacky topsheet over a thick, firm sponge tuned hard, with the highest spin figure Butterfly lists for a rubber.
 
-The pairing puts the two different faces of the family on the two wings — tack on the forehand for the first ball, a clean, fast sheet on the backhand for the counter and the block. Both rubbers are on the [Rubbers price table](../rubbers.md); the blade is on the [Blades price table](../blades.md).
+The pairing puts the two different faces of the family on the two wings — tack on the forehand for the first ball, a clean, fast sheet on the backhand for the counter and the block. Both rubbers are on the [Rubbers price table](../popular-gear.md); the blade is on the [Blades price table](../popular-gear.md).
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Outer vs Inner Fibre](../guide/outer-vs-inner-fiber.md) · [Why Play Tenergy Before Dignics?](../guide/why-tenergy-before-dignics.md) · [Butterfly blades gallery](butterfly.md)

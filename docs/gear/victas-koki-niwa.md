@@ -77,7 +77,7 @@ If you are comparing the Koki Niwa with a stiff outer composite such as the [Vis
 
 ## Ordering
 
-For the latest price on this blade, see the [Blades price list](../blades.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest price on this blade, see the [Blades price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [How to Choose a Blade: All-Wood, Outer & Inner Fibre](../guide/choosing-blade-structure.md) · [Blade Feel Fundamentals](../guide/blade-feel-fundamentals.md) · [Victas blades gallery](victas.md)

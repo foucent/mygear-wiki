@@ -41,11 +41,11 @@ On the **forehand** he plays [ZYRE-03](zyre-03.md): Butterfly's clean, non-tacky
 
 On the **backhand** he plays [Dignics 09C](dignics-09c.md), the tacky high-tension sheet with the harder sponge. It closes a long line of his own — Tenergy 80, then Tenergy 64, then Tenergy 05, then Dignics 05 — the progression our [Tenergy before Dignics](../guide/why-tenergy-before-dignics.md) guide walks through.
 
-The blade is on the [Blades price table](../blades.md) at $216, and the rubbers are on the [Rubbers price table](../rubbers.md).
+The blade is on the [Blades price table](../popular-gear.md) at $216, and the rubbers are on the [Rubbers price table](../popular-gear.md).
 
 ## Ordering
 
-For the latest prices see the [Blades price list](../blades.md) and the [Rubbers price list](../rubbers.md). We offer worldwide shipping — see [How to Order](../order.md).
+For the latest prices see the [Blades price list](../popular-gear.md) and the [Rubbers price list](../popular-gear.md). We offer worldwide shipping — see [How to Order](../order.md).
 
 !!! tip "Related"
     [Butterfly ZYRE-03](zyre-03.md) · [Butterfly Dignics 09C](dignics-09c.md) · [Outer vs Inner Fibre](../guide/outer-vs-inner-fiber.md) · [Butterfly blades gallery](butterfly.md)

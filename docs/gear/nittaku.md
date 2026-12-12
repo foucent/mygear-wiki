@@ -46,4 +46,4 @@ updated: "2026-10-19"
 
 !!! tip "Related"
 
-    Live USD references: [Blades](../blades.md).
+    Live USD references: [Blades](../popular-gear.md).

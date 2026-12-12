@@ -850,4 +850,4 @@ hide:
 </div>
 
 !!! tip "Related"
-    Checkout: [How to Order](order.md). New-gear USD references: [Blades](blades.md) · [Rubbers](rubbers.md). Policies: [FAQ & Shipping](FAQ.md).
+    Checkout: [How to Order](order.md). New-gear USD references: [Blades](popular-gear.md) · [Rubbers](popular-gear.md). Policies: [FAQ & Shipping](FAQ.md).

@@ -125,7 +125,7 @@ The sponge doesn't do much better over the long run. It is relatively short-live
 
 ## Ordering
 
-For live USD pricing on the rubbers mentioned here, see the [Rubbers price list](../rubbers.md). We ship worldwide — see [How to Order](../order.md).
+For live USD pricing on the rubbers mentioned here, see the [Rubbers price list](../popular-gear.md). We ship worldwide — see [How to Order](../order.md).
 
 !!! tip "Related"
 

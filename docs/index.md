@@ -99,8 +99,7 @@ hide:
      carrying the answers. The sourcing steps moved off the card (they still
      live on /order/, linked in the aside).
      docs/javascripts/racket-advisor.js is the questions, the rules and the
-     prices; its numbers mirror docs/blades.md and docs/rubbers.md and must
-     move when they do.
+     prices; its numbers mirror docs/catalog.md and must move when they do.
 
      The same day, second turn (user: 「将这部分去掉，将下面这部分替代它的
      位置」): the hero itself went — headline, meta line, the link box, Get
