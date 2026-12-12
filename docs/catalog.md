@@ -374,7 +374,7 @@ hide:
       <td style="text-align:right">$71</td>
     </tr>
 <tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs">
-      <td><img src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" data-full-src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" alt="Hurricane 3 National Blue Sponge" loading="lazy" decoding="async" data-options="2.2 39° black, 2.2 40° black, 2.2 41° black"></td>
+      <td><img src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" data-full-src="/images/featured-rubbers/hurricane-3-national-blue-orange.jpg" alt="Hurricane 3 National Blue Sponge" loading="lazy" decoding="async" data-options="2.2 39° black, 2.2 40° black, 2.2 41° black" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition-41.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-42-blue-sponge.jpg"></td>
       <td>Hurricane 3 National Blue Sponge</td>
       <td style="text-align:right">$45</td>
     </tr>
@@ -3222,10 +3222,10 @@ hide:
       <td>Donic Coppa E1</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="friendship">
+<tr data-type="rubber" data-popular="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" alt="Friendship 729 Battle II National" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II National</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$19</td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-spinpips-d1.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-spinpips-d1.jpg" alt="Victas Spinpips D1" loading="lazy" decoding="async"></td>
@@ -3330,11 +3330,6 @@ hide:
       <td>Joola Rhyzen ICE</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="stiga">
-      <td><img src="/images/gear-library-tt11/tt11-stiga-dna-dragon-grip.jpg" data-full-src="/images/gear-library-tt11/tt11-stiga-dna-dragon-grip.jpg" alt="Stiga DNA Dragon Grip" loading="lazy" decoding="async"></td>
-      <td>Stiga DNA Dragon Grip</td>
-      <td style="text-align:right"></td>
-    </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-acuda-s1turbo.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-acuda-s1turbo.jpg" alt="Donic Acuda S1 Turbo" loading="lazy" decoding="async"></td>
       <td>Donic Acuda S1 Turbo</td>
@@ -3388,10 +3383,10 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="friendship">
+<tr data-type="rubber" data-popular="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" alt="Friendship 729 Battle II Provincial" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II Provincial</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$13</td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii.jpg" alt="Friendship 729 Battle II" loading="lazy" decoding="async"></td>
@@ -3409,12 +3404,6 @@ hide:
       <td>DHS Hurricane 3 Neo 41.5' Wang Chuqin FH black</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-39-blue-sponge.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-39-blue-sponge.jpg" data-options="39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition-41.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-42-blue-sponge.jpg" alt="DHS Hurricane 3 National blue sponge" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 National blue sponge</td>
-      <td style="text-align:right"></td>
-    </tr>
-
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-bluegrip-s1.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-bluegrip-s1.jpg" alt="Donic BlueGrip S1" loading="lazy" decoding="async"></td>
       <td>Donic BlueGrip S1</td>
@@ -4144,11 +4133,6 @@ hide:
 <tr data-type="rubber" data-ask-price="1" data-category="gewo">
       <td><img src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-50-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-50-hard.jpg" alt="Gewo Nexxus EL Pro 50 Hard" loading="lazy" decoding="async"></td>
       <td>Gewo Nexxus EL Pro 50 Hard</td>
-      <td style="text-align:right"></td>
-    </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="victas">
-      <td><img src="/images/gear-library-tt11/tt11-victas-v-15-stiff.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-v-15-stiff.jpg" alt="Victas V &gt; 15 Stiff" loading="lazy" decoding="async"></td>
-      <td>Victas V &gt; 15 Stiff</td>
       <td style="text-align:right"></td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="yinhe">
