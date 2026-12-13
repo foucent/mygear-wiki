@@ -369,7 +369,7 @@ hide:
       <td style="text-align:right">$25</td>
     </tr>
 <tr data-type="rubber" data-popular="1" data-spec-labels="Type|Play style|Hardness" data-structure="Inverted" data-style="Loop / Attack" data-recommend="Hard" data-summary="Inverted rubber for loop / attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="22">
-      <td><img src="/images/featured-rubbers/star-h3-national-malong.jpg" data-full-src="/images/featured-rubbers/star-h3-national-malong.jpg" alt="Hurricane 3 Star National" loading="lazy" decoding="async" data-options="Ma Long FH 2.1 42, Ma Long BH 2.1 37, Wang YiDi FH 40, Wang YiDi BH 2.1 37, Chen Meng FH 2.1 40, Chen Meng BH H8 2.1 37, SUN YingSha FH 41, SUN YingSha BH 37.5, Wang ChuQin FH 41.5, Wang ChuQin BH 38, Liang JingKun FH 42, Liang JingKun BH 38"></td>
+      <td><img src="/images/featured-rubbers/star-h3-national-malong.jpg" data-full-src="/images/featured-rubbers/star-h3-national-malong.jpg" alt="Hurricane 3 Star National" loading="lazy" decoding="async" data-options="Ma Long FH 2.1 42, Ma Long BH 2.1 37, Wang YiDi FH 40, Wang YiDi BH 2.1 37, Chen Meng FH 2.1 40, Chen Meng BH H8 2.1 37, SUN YingSha FH 41, SUN YingSha BH 37.5, Wang ChuQin FH 41.5, Wang ChuQin BH 38, Liang JingKun FH 42, Liang JingKun BH 38" data-gallery="/images/featured-rubbers/star-h3-national-malong.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-42-ma-long-forehand-black.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-37-ma-long-backhand-red.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-5-wang-chuqin-fh-black.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-38-wang-chuqin-bh-red.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-forehand-black.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-backhand-red.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-forehand-black.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-backhand-red.jpg"></td>
       <td>Hurricane 3 Star National</td>
       <td style="text-align:right">$71</td>
     </tr>
@@ -2638,11 +2638,7 @@ hide:
       <td>Xiom Vega Europe</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo.jpg" alt="DHS Hurricane 3 Neo" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="yasaka">
       <td><img src="/images/gear-library-tt11/tt11-yasaka-rakza-z.jpg" data-full-src="/images/gear-library-tt11/tt11-yasaka-rakza-z.jpg" alt="Yasaka Rakza Z" loading="lazy" decoding="async"></td>
       <td>Yasaka Rakza Z</td>
@@ -2980,11 +2976,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-39-blue-sponge.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-39-blue-sponge.jpg" data-options="39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-41-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-42-blue-sponge.jpg" alt="DHS Hurricane 3 Neo National (blue sponge)" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo National (blue sponge)</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-fx.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-fx.jpg" alt="Friendship 729" loading="lazy" decoding="async"></td>
       <td>Friendship 729</td>
@@ -3073,11 +3065,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-42-ma-long-forehand-black.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-42-ma-long-forehand-black.jpg" alt="DHS Hurricane 3 Neo 42&#x27; Ma Long Forehand black" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 42' Ma Long Forehand black</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="xiom">
       <td><img src="/images/gear-library-tt11/tt11-xiom-jekyll-hyde-z52-5.jpg" data-full-src="/images/gear-library-tt11/tt11-xiom-jekyll-hyde-z52-5.jpg" alt="Xiom Jekyll &amp; Hyde Z52.5" loading="lazy" decoding="async"></td>
       <td>Xiom Jekyll &amp; Hyde Z52.5</td>
@@ -3181,11 +3169,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-37-ma-long-backhand-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-37-ma-long-backhand-red.jpg" alt="DHS Hurricane 3 Neo 37&#x27; Ma Long Backhand red" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 37' Ma Long Backhand red</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="nittaku">
       <td><img src="/images/gear-library-tt11/tt11-nittaku-specialist-x.jpg" data-full-src="/images/gear-library-tt11/tt11-nittaku-specialist-x.jpg" alt="Nittaku Specialist X" loading="lazy" decoding="async"></td>
       <td>Nittaku Specialist X</td>
@@ -3196,11 +3180,7 @@ hide:
       <td>Victas V &gt; 20 Extra</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 39&#x27;, 40&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-37.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-37.jpg" data-options="37&#x27;, 39&#x27;, 40&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-37.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-39.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial.jpg" alt="DHS Hurricane 3 Neo Provincial" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo Provincial</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-38462-victas-xegna-spin.jpg" data-full-src="/images/gear-library-tt11/tt11-38462-victas-xegna-spin.jpg" alt="Victas Xegna Spin" loading="lazy" decoding="async"></td>
       <td>Victas Xegna Spin</td>
@@ -3252,11 +3232,7 @@ hide:
       <td>Joola Trinity Intense</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-soft.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-soft.jpg" alt="DHS Hurricane 3 Neo 37 Soft" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 37 Soft</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-aurus-select.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-aurus-select.jpg" alt="Tibhar Aurus Select" loading="lazy" decoding="async"></td>
       <td>Tibhar Aurus Select</td>
@@ -3399,11 +3375,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-5-wang-chuqin-fh-black.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-5-wang-chuqin-fh-black.jpg" alt="DHS Hurricane 3 Neo 41.5&#x27; Wang Chuqin FH black" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 41.5' Wang Chuqin FH black</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-bluegrip-s1.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-bluegrip-s1.jpg" alt="Donic BlueGrip S1" loading="lazy" decoding="async"></td>
       <td>Donic BlueGrip S1</td>
@@ -3458,11 +3430,7 @@ hide:
       <td>Gewo Inventus XT Pro 47.5</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-38-wang-chuqin-bh-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-38-wang-chuqin-bh-red.jpg" alt="DHS Hurricane 3 Neo 38&#x27; Wang Chuqin BH red" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 38' Wang Chuqin BH red</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-pf4-50.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-pf4-50.jpg" alt="DHS PF4-50" loading="lazy" decoding="async"></td>
@@ -3592,11 +3560,7 @@ hide:
       <td>Victas Curl P2V</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 39&#x27;, 40&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-37.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-37.jpg" data-options="37&#x27;, 39&#x27;, 40&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-37.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national-39.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-national.jpg" alt="DHS Hurricane 3 Neo National" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo National</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-38651-yinhe-qing-pro.jpg" data-full-src="/images/gear-library-tt11/tt11-38651-yinhe-qing-pro.jpg" alt="Yinhe Qing Pro" loading="lazy" decoding="async"></td>
       <td>Yinhe Qing Pro</td>
@@ -3689,11 +3653,7 @@ hide:
       <td>Xiom Vega Euro DF</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="38&#x27;, 39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-38-blue-sponge.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-38-blue-sponge.jpg" data-options="38&#x27;, 39&#x27;, 40&#x27;, 41&#x27;, 42&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-38-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-provincial-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-41-blue-sponge.jpg,/images/gear-library-tt11/tt11-38690-dhs-hurricane-3-neo-provincial-42-blue-sponge.jpg" alt="DHS Hurricane 3 Neo Provincial (blue sponge)" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo Provincial (blue sponge)</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-spinpips-d2.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-spinpips-d2.jpg" alt="Victas Spinpips D2" loading="lazy" decoding="async"></td>
       <td>Victas Spinpips D2</td>
@@ -3711,11 +3671,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="39&#x27;, 40&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition.jpg" data-options="39&#x27;, 40&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-national-edition-40.jpg" alt="DHS Hurricane 3 National" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 National</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="xiom">
       <td><img src="/images/gear-library-tt11/tt11-xiom-musa-i.jpg" data-full-src="/images/gear-library-tt11/tt11-xiom-musa-i.jpg" alt="Xiom Musa I" loading="lazy" decoding="async"></td>
@@ -4038,11 +3994,7 @@ hide:
       <td>Double Fish Volant-Phoenix-2 35'</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-hard.jpg" alt="DHS Hurricane 3 Neo Hard" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo Hard</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="stiga">
       <td><img src="/images/gear-library-tt11/tt11-stiga-dna-dragon-power-52-5.jpg" data-full-src="/images/gear-library-tt11/tt11-stiga-dna-dragon-power-52-5.jpg" alt="Stiga DNA Dragon Power 52.5" loading="lazy" decoding="async"></td>
       <td>Stiga DNA Dragon Power 52.5</td>
@@ -4247,11 +4199,7 @@ hide:
       <td>Yasaka Original Extra HG</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-forehand-black.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-forehand-black.jpg" alt="DHS Hurricane 3 Neo 41.0&#x27;Sun Yungsha Forehand black" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 41.0'Sun Yungsha Forehand black</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="yasaka">
       <td><img src="/images/gear-library-tt11/tt11-yasaka-phantom-0011.jpg" data-full-src="/images/gear-library-tt11/tt11-yasaka-phantom-0011.jpg" alt="Yasaka Phantom 0011" loading="lazy" decoding="async"></td>
       <td>Yasaka Phantom 0011</td>
@@ -4356,17 +4304,9 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-forehand-black.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-forehand-black.jpg" alt="DHS Hurricane 3 Neo Liang Jingkun Forehand black" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo Liang Jingkun Forehand black</td>
-      <td style="text-align:right"></td>
-    </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-backhand-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-41-0-sun-yungsha-backhand-red.jpg" alt="DHS Hurricane 3 Neo 37.5&#x27;Sun Yungsha Backhand red" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo 37.5'Sun Yungsha Backhand red</td>
-      <td style="text-align:right"></td>
-    </tr>
+
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="friendship">
       <td><img src="/images/gear-library-tt11/tt11-friendship-ritc-729-cross.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-ritc-729-cross.jpg" alt="Friendship RITC 729 Cross" loading="lazy" decoding="async"></td>
@@ -4453,11 +4393,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-backhand-red.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-neo-liang-jingkun-backhand-red.jpg" alt="DHS Hurricane 3 Neo Liang Jingkun Backhand red" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Neo Liang Jingkun Backhand red</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-rapid.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-rapid.jpg" alt="Tibhar Rapid" loading="lazy" decoding="async"></td>
