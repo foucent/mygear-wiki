@@ -441,17 +441,6 @@ body:has(#gear-library-grid) .md-content {
   object-fit: cover;
 }
 
-.md-typeset #gear-library-grid .mg-preowned-card__badge--brand {
-  top: 8px;
-  left: 8px;
-  padding: 4px 9px;
-  border: 0;
-  border-radius: 999px;
-  background: rgba(24, 24, 27, 0.82);
-  color: #fff;
-  font-size: 11px;
-}
-
 .md-typeset #gear-library-grid .mg-preowned-card__title {
   flex: 1 1 auto;
   min-height: 2.9em;
@@ -709,17 +698,6 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-.md-typeset #pre-owned-grid.mg-preowned-grid--shelf .mg-preowned-card__badge--brand {
-  top: 12px;
-  left: 12px;
-  padding: 4px 12px;
-  border: 0;
-  border-radius: 999px;
-  background: rgba(24, 24, 27, 0.82);
-  color: #fff;
-  font-size: 11px;
 }
 
 .md-typeset #pre-owned-grid.mg-preowned-grid--shelf .mg-preowned-card__new,

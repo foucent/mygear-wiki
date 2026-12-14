@@ -28,6 +28,10 @@
     var CORE_BRANDS = [
       "butterfly", "dhs", "stiga", "tibhar", "victas", "xiom", "nittaku"
     ];
+    var BRAND_LABELS = {
+      butterfly: "Butterfly", dhs: "DHS", stiga: "Stiga",
+      tibhar: "Tibhar", victas: "Victas", xiom: "Xiom", nittaku: "Nittaku"
+    };
     var labels = {};
     var totals = {};
     var moreTotal = 0;
@@ -40,12 +44,9 @@
       }
       totals[cat] = (totals[cat] || 0) + 1;
       if (!labels[cat]) {
-        var badge = card.querySelector(".mg-preowned-card__badge--brand");
-        labels[cat] = badge
-          ? badge.textContent.trim()
-          : cat.replace(/-/g, " ").replace(/\b\w/g, function (c) {
-              return c.toUpperCase();
-            });
+        labels[cat] = BRAND_LABELS[cat] || cat.replace(/-/g, " ").replace(/\b\w/g, function (c) {
+          return c.toUpperCase();
+        });
       }
     });
 

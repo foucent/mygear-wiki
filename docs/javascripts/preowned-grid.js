@@ -185,17 +185,6 @@
     var shelf = wrap.getAttribute("data-shelf") === "1";
     var gridId = wrap.getAttribute("data-grid-id") || "pre-owned-grid";
     var isLibrary = gridId === "gear-library-grid";
-    var LIBRARY_BRANDS = {
-      butterfly: "Butterfly", dhs: "DHS", stiga: "Stiga", tibhar: "Tibhar",
-      donic: "Donic", victas: "Victas", xiom: "Xiom", joola: "Joola",
-      nittaku: "Nittaku", yasaka: "Yasaka", loki: "Loki",
-      "double-fish": "Double Fish", friendship: "Friendship", gewo: "Gewo",
-      "dr-neubauer": "Dr. Neubauer", spinlord: "Spinlord",
-      yinhe: "Yinhe", neottec: "Neottec", "sauer-troger": "Sauer & Tröger",
-      darker: "Darker", pimplepark: "PimplePark", tsp: "TSP",
-      // The accessories moved off /add-ons/ into the Catalog on 2026-12-09.
-      haifu: "Haifu", sdi: "SDI", generic: "Generic"
-    };
     var cartPrefix = wrap.hasAttribute("data-cart-prefix")
       ? wrap.getAttribute("data-cart-prefix")
       : "Pre-owned · ";
@@ -278,8 +267,9 @@
         media.appendChild(img);
       }
       if (isLibrary) {
-        // Priced rows carry the same badge as their Popular card; the rest of
-        // the catalogue keeps the brand badge that says who made it.
+        // Priced rows carry the same status badge as their Popular card.
+        // Catalogue rows show no brand badge at all (2026-12-14): the brand
+        // filter above already answers "who made it".
         var badgeKind = tr.getAttribute("data-badge");
         if (badgeKind === "stock" || badgeKind === "proxy") {
           var stockBadge = document.createElement("span");
@@ -287,12 +277,6 @@
             "mg-preowned-card__badge mg-preowned-card__badge--" + badgeKind;
           stockBadge.textContent = badgeKind === "proxy" ? "Proxy buy" : "In stock";
           media.appendChild(stockBadge);
-        } else if (category) {
-          var brandBadge = document.createElement("span");
-          brandBadge.className = "mg-preowned-card__badge mg-preowned-card__badge--brand";
-          brandBadge.textContent = LIBRARY_BRANDS[category] ||
-            category.replace(/-/g, " ").replace(/\w/g, function (c) { return c.toUpperCase(); });
-          media.appendChild(brandBadge);
         }
       }
       if (sold) {
