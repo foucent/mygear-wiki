@@ -189,7 +189,7 @@ extra_css:
   - stylesheets/home-superbuy.css
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
-  - stylesheets/pre-owned-preview.css
+  - stylesheets/pre-owned-preview.css?v=20261214
   # /guide/ follows the mystyle 素材 card grid.
   - stylesheets/guide-cards.css
 
@@ -197,7 +197,7 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js
+  - javascripts/preowned-grid.js?v=20261214
   # The pre-order form on /pre-owned/; a no-op on any page without it.
   - javascripts/used-preorder.js
   - javascripts/gallery-lightbox.js
@@ -216,7 +216,7 @@ extra_javascript:
   - javascripts/shop-pills.js
   - javascripts/popular-gear.js
   # Sticky search + brand filter for the long Gear Library shelf.
-  - javascripts/gear-library-toolbar.js
+  - javascripts/gear-library-toolbar.js?v=20261214
   # home-sb.js is no longer loaded: its link box, chips and shelf went with
   # the hero on 2026-11-13 (the file stays for the day the box comes back).
   # The home page's racket advisor: five questions, a setup from the shop's
