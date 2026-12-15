@@ -1,0 +1,401 @@
+/* /order/ — follows acebase.cc/first-order/: a warm cream hero band,
+   Playfair Display headings over Inter body copy, the zinc palette, and
+   white hairline cards. Loaded last so it wins over the older square
+   mg-cta / mg-glance / mg-steps rules in extra.css. */
+
+body:has(.mg-order-hero) {
+  background: #fafafa;
+  color: #18181b;
+}
+
+body:has(.mg-order-hero) .md-main,
+body:has(.mg-order-hero) .md-content {
+  background-color: #fafafa;
+}
+
+body:has(.mg-order-hero) .md-main {
+  background-image: linear-gradient(180deg, #f6f3ec 0%, #fafafa 560px);
+  background-repeat: no-repeat;
+}
+
+body:has(.mg-order-hero) .md-main__inner .md-content > .md-content__inner {
+  max-width: 900px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
+
+body:has(.mg-order-hero) .md-typeset {
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* —— Hero band ——————————————————————————————————————————————— */
+.md-typeset .mg-order-hero {
+  margin: 0;
+  padding: 64px 0 56px;
+}
+
+.md-typeset .mg-order-hero__eyebrow {
+  margin: 0 0 12px;
+  color: #a1a1aa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-order-hero__title {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 0 !important;
+  color: #18181b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+}
+
+.md-typeset .mg-order-hero__lead {
+  margin: 20px 0 0;
+  max-width: 42rem;
+  color: #71717a;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.md-typeset .mg-order-hero__lead strong {
+  color: #18181b;
+  font-weight: 600;
+}
+
+.md-typeset .mg-order-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 28px;
+  padding: 14px 24px;
+  border: 0;
+  border-radius: 12px;
+  background: #18181b !important;
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset .mg-order-hero__btn:hover,
+.md-typeset .mg-order-hero__btn:focus {
+  background: #3f3f46 !important;
+  color: #fff !important;
+}
+
+.md-typeset .mg-order-hero__btn span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.md-typeset .mg-order-hero__note {
+  margin: 16px 0 0;
+  color: #71717a;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.md-typeset .mg-order-hero__note a {
+  color: #3f3f46;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* —— Sections ——————————————————————————————————————————————— */
+body:has(.mg-order-hero) .md-typeset h2 {
+  margin: 56px 0 0;
+  padding: 0;
+  border: 0;
+  color: #18181b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+body:has(.mg-order-hero) .md-typeset hr {
+  display: none;
+}
+
+body:has(.mg-order-hero) .md-typeset > p {
+  margin: 16px 0 0;
+  color: #71717a;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+body:has(.mg-order-hero) .md-typeset > p strong {
+  color: #18181b;
+  font-weight: 600;
+}
+
+body:has(.mg-order-hero) .md-typeset > p a {
+  color: #3f3f46;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* —— At a glance cards ——————————————————————————————————————— */
+body:has(.mg-order-hero) .md-typeset .mg-glance {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-glance__item {
+  padding: 20px;
+  border: 1px solid #e4e4e7;
+  border-radius: 16px;
+  background: #fff;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-glance__item--warn {
+  border-color: #e4e4e7;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-glance__label {
+  margin: 0 0 8px;
+  color: #a1a1aa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-glance__value {
+  color: #52525b;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-glance__value strong {
+  color: #18181b;
+  font-weight: 600;
+}
+
+/* —— Purchase steps: flat numbered list —————————————————————— */
+body:has(.mg-order-hero) .md-typeset .mg-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin: 28px 0 0;
+  counter-reset: mg-step;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 52px;
+  border: 0;
+  background: none;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step h3 {
+  display: block;
+  margin: 0 0 8px;
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step h3::before {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #18181b;
+  color: #fff;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  content: counter(mg-step);
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step p {
+  margin: 8px 0;
+  color: #52525b;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step p strong {
+  color: #18181b;
+  font-weight: 600;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step ul,
+body:has(.mg-order-hero) .md-typeset .mg-step ol {
+  margin: 8px 0;
+  padding-left: 20px;
+  color: #52525b;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step li {
+  margin: 4px 0;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step a {
+  color: #18181b;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .highlight {
+  margin: 12px 0 14px;
+  border-radius: 12px;
+  background: #18181b !important;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .highlight pre {
+  margin: 0 !important;
+  padding: 14px 16px !important;
+  background: transparent !important;
+  color: #f4f4f5 !important;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .highlight code {
+  background: transparent !important;
+  color: #f4f4f5 !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .highlight .md-clipboard {
+  color: #a1a1aa !important;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .md-clipboard:hover {
+  color: #fff !important;
+}
+
+/* Material admonitions become quiet white hairline cards. */
+body:has(.mg-order-hero) .md-typeset .mg-step .admonition {
+  margin: 14px 0 4px;
+  padding: 14px 16px;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: none;
+  color: #52525b;
+  font-size: 13px;
+  --md-admonition-icon-color: #71717a;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .admonition-title {
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  background: none !important;
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .admonition-title::before {
+  display: none;
+}
+
+body:has(.mg-order-hero) .md-typeset .mg-step .admonition p {
+  margin: 0;
+  color: #71717a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* —— Related note ——————————————————————————————————————————— */
+body:has(.mg-order-hero) .md-typeset .admonition.mg-page-note {
+  margin: 56px 0 0;
+  padding: 24px 0 0;
+  border: 0 !important;
+  border-top: 1px solid #e4e4e7 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body:has(.mg-order-hero) .md-typeset .admonition.mg-page-note > .admonition-title {
+  margin: 0 0 8px;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  color: #a1a1aa !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+body:has(.mg-order-hero) .md-typeset .admonition.mg-page-note > .admonition-title::before {
+  display: none !important;
+}
+
+body:has(.mg-order-hero) .md-typeset .admonition.mg-page-note > p {
+  margin: 0 !important;
+  color: #71717a !important;
+  font-size: 12px !important;
+  line-height: 1.6;
+}
+
+body:has(.mg-order-hero) .md-typeset .admonition.mg-page-note a {
+  color: #3f3f46;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .md-typeset .mg-order-hero {
+    padding: 44px 0 40px;
+  }
+
+  .md-typeset .mg-order-hero__lead {
+    font-size: 15px;
+  }
+
+  body:has(.mg-order-hero) .md-typeset .mg-glance {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body:has(.mg-order-hero) .md-typeset .mg-step {
+    padding-left: 44px;
+  }
+
+  body:has(.mg-order-hero) .md-typeset .mg-step h3::before {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+}
