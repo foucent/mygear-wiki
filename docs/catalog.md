@@ -800,10 +800,10 @@ hide:
       <td>DHS Bo 2X Carbon</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" alt="DHS 6-Gold Hurricane Long 5 W968S" loading="lazy" decoding="async"></td>
       <td>DHS 6-Gold Hurricane Long 5 W968S</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$398</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-ovtcharov-true-carbon.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-ovtcharov-true-carbon.jpg" alt="Donic Original True Carbon" loading="lazy" decoding="async"></td>
@@ -2480,10 +2480,10 @@ hide:
       <td>Yinhe Pro-01</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" alt="DHS Hurricane King ACB" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane King ACB</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$92</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-v-14-pro.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-v-14-pro.jpg" alt="Yinhe V-14 PRO" loading="lazy" decoding="async"></td>
