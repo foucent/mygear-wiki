@@ -1,0 +1,136 @@
+/* /updates/ — follows /guide/'s palette and card recipe: #fafafa canvas,
+   Inter, white cards on #e4e4e7 hairlines with a 16px radius. The changelog
+   table is rendered as a grid of cards, one entry per card. */
+
+body:has(.mg-updates-log) {
+  background: #fafafa;
+}
+
+body:has(.mg-updates-log) .md-main,
+body:has(.mg-updates-log) .md-content {
+  background: #fafafa;
+}
+
+@media screen and (min-width: 1101px) {
+  .md-main__inner:has(.mg-updates-log) .md-content > .md-content__inner:not([hidden]) {
+    max-width: min(1440px, 100% - 48px);
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+body:has(.mg-updates-log) .md-typeset {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* The nav already says Updates, and /guide/ starts straight at its cards. */
+body:has(.mg-updates-log) .md-typeset h2#updates {
+  display: none;
+}
+
+body:has(.mg-updates-log) .md-typeset hr {
+  margin: 36px 0 24px;
+  border: 0;
+  border-top: 1px solid #e4e4e7;
+  background: none;
+}
+
+body:has(.mg-updates-log) .md-typeset h2#reviews {
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  color: #18181b;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.md-typeset .mg-updates-log {
+  margin: 0;
+}
+
+.md-typeset .mg-updates-log table {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: none;
+}
+
+.md-typeset .mg-updates-log thead {
+  display: none;
+}
+
+.md-typeset .mg-updates-log tbody {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.md-typeset .mg-updates-log tbody tr {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid #e4e4e7;
+  border-radius: 16px;
+  background: #fff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.md-typeset .mg-updates-log tbody tr:hover {
+  transform: translateY(-2px);
+  border-color: #d4d4d8;
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.08);
+}
+
+.md-typeset .mg-updates-log tbody td {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
+.md-typeset .mg-updates-log tbody td:first-child strong {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f4f4f5;
+  color: #71717a;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.md-typeset .mg-updates-log tbody td:last-child {
+  color: #71717a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.md-typeset .mg-updates-log tbody td:last-child strong {
+  color: #18181b;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 1200px) {
+  .md-typeset .mg-updates-log tbody {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .md-typeset .mg-updates-log tbody {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
