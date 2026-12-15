@@ -192,6 +192,8 @@ extra_css:
   - stylesheets/pre-owned-preview.css?v=20261214
   # /guide/ follows the mystyle 素材 card grid.
   - stylesheets/guide-cards.css
+  # /updates/ follows the /guide/ palette, type and card recipe.
+  - stylesheets/updates-page.css
 
 extra_javascript:
   - javascripts/img-thumbs.js

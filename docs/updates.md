@@ -12,8 +12,11 @@ hide:
 
 ## Updates
 
+<div class="mg-updates-log" markdown="1">
+
 | Date | Update |
 | --- | --- |
+| **2026-12-15** | **Added:** local bank accounts in **Europe** and the **United States**. If you cannot use a **Wise** transfer, you can now send **EUR** or **USD** directly from your local banking app. |
 | **2026-11-27** | **Added:** **Trustpilot** — the review link now sits at the top of every page and above the footer. If you have ordered from me before, please take a moment to leave a review and tell me what you would like improved — your feedback shapes the stock and the service. |
 | **2026-11-07** | **Added:** the **VIP Rewards** page — a member points system. Message me on **WhatsApp** to register your member details, and send any suggestions you have. |
 | **2026-11-04** | **Merged:** the Gear page moved onto the homepage. **Added:** an **ETC** category for accessories — glue, boosters, balls, racket cases, bags and care kits — and a **Home** link in the menu. |
@@ -58,6 +61,8 @@ hide:
 | **2026-03-06** | Rubber prices up avg **$1** (FX). |
 | **2026-03-01** | Rubber prices up avg **$1** (FX). |
 | **2026-03-01** | Updates started. |
+
+</div>
 
 ---
 
