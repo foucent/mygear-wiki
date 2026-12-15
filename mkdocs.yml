@@ -194,6 +194,10 @@ extra_css:
   - stylesheets/guide-cards.css
   # /updates/ follows the /guide/ palette, type and card recipe.
   - stylesheets/updates-page.css
+  # /order/ follows acebase.cc/first-order/: cream hero, serif headings.
+  - stylesheets/order-page.css
+  # /FAQ/ follows the same cream hero, serif headings and hairline cards.
+  - stylesheets/faq-page.css
 
 extra_javascript:
   - javascripts/img-thumbs.js

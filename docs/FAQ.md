@@ -6,9 +6,13 @@ source_title: "FAQ"
 imported: 2026-07-14
 description: "FAQ and shipping for MyGear.Top table tennis shop — ordering, payments, shipping rates for Europe and North America, and delivery."
 ---
-# FAQ & Shipping
-
-Quick answers for ordering, payment, shipping, and authenticity. Step-by-step checkout: [How to Order](order.md).
+<section class="mg-faq-hero">
+  <p class="mg-faq-hero__eyebrow">FAQ &amp; shipping</p>
+  <h1 class="mg-faq-hero__title">Everything you need to know before you order.</h1>
+  <p class="mg-faq-hero__lead">Quick answers for ordering, payment, shipping, and authenticity. Step-by-step checkout: <a href="/order/">How to Order</a>.</p>
+  <a class="mg-faq-hero__btn" href="https://wa.me/8618627156285">Ask on WhatsApp <span aria-hidden="true">&rarr;</span></a>
+  <p class="mg-faq-hero__note">Ready to order? Follow the step-by-step <a href="/order/">How to Order</a> guide.</p>
+</section>
 
 ---
 

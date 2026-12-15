@@ -6,16 +6,13 @@ source_title: "How to Order (WhatsApp purchase guide)"
 imported: 2026-07-19
 description: "How to order table tennis gear from MyGear.Top — cart, WhatsApp quote, and shipping basics."
 ---
-# How to Order
-
-To provide solid pre-sales advice—and because of payment fees and technical costs—I currently only support ordering via **WhatsApp**. Send your item list and shipping address, confirm the quote, pay by Wise (or bank transfer).
-
-See also [FAQ & Shipping](FAQ.md), [Blades](popular-gear.md) · [Rubbers](popular-gear.md).
-
-<div class="mg-cta mg-cta--compact" markdown="0">
-  <p class="mg-cta__text">Send your item list + postal code for a final total.</p>
-  <a class="mg-cta__btn" href="https://wa.me/8618627156285?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order.%20My%20items%20and%20postal%20code%3A%0D%0A%0D%0A">Start order on WhatsApp</a>
-</div>
+<section class="mg-order-hero">
+  <p class="mg-order-hero__eyebrow">How to order</p>
+  <h1 class="mg-order-hero__title">Table tennis gear, ordered in one chat.</h1>
+  <p class="mg-order-hero__lead">To provide solid pre-sales advice—and because of payment fees and technical costs—I currently only support ordering via <strong>WhatsApp</strong>. Send your item list and shipping address, confirm the quote, pay by Wise (or bank transfer).</p>
+  <a class="mg-order-hero__btn" href="https://wa.me/8618627156285?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order.%20My%20items%20and%20postal%20code%3A%0D%0A%0D%0A">Start order on WhatsApp <span aria-hidden="true">&rarr;</span></a>
+  <p class="mg-order-hero__note">Send your item list + postal code for a final total. See also <a href="/FAQ/">FAQ &amp; Shipping</a>, <a href="/popular-gear/">Blades</a> · <a href="/popular-gear/">Rubbers</a>.</p>
+</section>
 
 ---
 
