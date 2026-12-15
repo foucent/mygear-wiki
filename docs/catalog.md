@@ -800,7 +800,7 @@ hide:
       <td>DHS Bo 2X Carbon</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-popular="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
       <td><img src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" alt="DHS 6-Gold Hurricane Long 5 W968S" loading="lazy" decoding="async"></td>
       <td>DHS 6-Gold Hurricane Long 5 W968S</td>
       <td style="text-align:right">$398</td>
@@ -2480,7 +2480,7 @@ hide:
       <td>Yinhe Pro-01</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-popular="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" alt="DHS Hurricane King ACB" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane King ACB</td>
       <td style="text-align:right">$92</td>
@@ -3207,7 +3207,7 @@ hide:
       <td>Donic Coppa E1</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-category="friendship">
+<tr data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" alt="Friendship 729 Battle II National" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II National</td>
       <td style="text-align:right">$19</td>
@@ -3364,7 +3364,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-popular="1" data-category="friendship">
+<tr data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" alt="Friendship 729 Battle II Provincial" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II Provincial</td>
       <td style="text-align:right">$13</td>

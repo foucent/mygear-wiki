@@ -189,7 +189,7 @@ extra_css:
   - stylesheets/home-superbuy.css
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
-  - stylesheets/pre-owned-preview.css?v=20261214
+  - stylesheets/pre-owned-preview.css?v=20261216
   # /guide/ follows the mystyle 素材 card grid.
   - stylesheets/guide-cards.css
   # /updates/ follows the /guide/ palette, type and card recipe.
@@ -203,7 +203,7 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js?v=20261214
+  - javascripts/preowned-grid.js?v=20261216
   # The pre-order form on /pre-owned/; a no-op on any page without it.
   - javascripts/used-preorder.js
   - javascripts/gallery-lightbox.js

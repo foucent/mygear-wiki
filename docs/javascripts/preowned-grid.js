@@ -1,5 +1,8 @@
 (function () {
   var WA_NUMBER = "8618627156285";
+  // A row carrying data-price-updated stays in the front run with a badge for
+  // this many days.
+  var PRICE_UPDATED_DAYS = 14;
 
   function $(sel, root) {
     return (root || document).querySelector(sel);
@@ -195,6 +198,7 @@
 
     var available = 0;
     var total = 0;
+    var updatedItems = [];
     var newItems = [];
     var featuredItems = [];
     var oldItems = [];
@@ -230,6 +234,9 @@
       var priced = price > 0;
       var daysAdded = daysSinceAdded(tr.getAttribute("data-added"));
       var isNew = daysAdded !== null && daysAdded < 3;
+      var priceUpdatedDays = daysSinceAdded(tr.getAttribute("data-price-updated"));
+      var priceUpdated =
+        priceUpdatedDays !== null && priceUpdatedDays < PRICE_UPDATED_DAYS;
 
       total += 1;
       // A held blade is spoken for, so it is not counted as available stock.
@@ -298,6 +305,13 @@
         newBadge.className = "mg-preowned-card__new";
         newBadge.textContent = "NEW";
         media.appendChild(newBadge);
+      }
+      if (priceUpdated && !sold) {
+        var updatedBadge = document.createElement("span");
+        updatedBadge.className =
+          "mg-preowned-card__badge mg-preowned-card__badge--updated";
+        updatedBadge.textContent = "Price updated";
+        media.appendChild(updatedBadge);
       }
 
       var title = document.createElement("h3");
@@ -450,12 +464,18 @@
         card.appendChild(cta);
       }
       if (sold) soldCards.push(card);
+      else if (priceUpdated)
+        updatedItems.push({ card: card, name: name, days: priceUpdatedDays });
       else if (isNew)
         newItems.push({ card: card, name: name, days: daysAdded });
       else if (isFeatured(name)) featuredItems.push({ card: card, name: name });
       else oldItems.push({ card: card, name: name });
     });
 
+    updatedItems.sort(function (a, b) {
+      if (a.days !== b.days) return a.days - b.days;
+      return nameCompare(a.name, b.name);
+    });
     newItems.sort(function (a, b) {
       if (a.days !== b.days) return a.days - b.days;
       return nameCompare(a.name, b.name);
@@ -468,6 +488,9 @@
     });
 
     var allCards = [];
+    updatedItems.forEach(function (item) {
+      allCards.push(item.card);
+    });
     newItems.forEach(function (item) {
       allCards.push(item.card);
     });
@@ -489,7 +512,7 @@
     // /pre-owned/sold/ now, where every card is sold, and a rule built there
     // would sit over the whole grid as a header rather than between anything.
     var availableCount =
-      newItems.length + featuredItems.length + oldItems.length;
+      updatedItems.length + newItems.length + featuredItems.length + oldItems.length;
     var divider = null;
     if (soldCards.length && availableCount) {
       divider = document.createElement("div");
