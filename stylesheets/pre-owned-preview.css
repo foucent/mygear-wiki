@@ -957,3 +957,16 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
     order: 5;
   }
 }
+
+/* A recently price-updated card: badge at top-right so it never collides
+   with the stock/proxy badge or NEW at top-left. */
+.md-typeset .mg-preowned-card__badge--updated {
+  left: auto;
+  right: 8px;
+  background: #18181b;
+}
+
+.md-typeset .mg-preowned-grid--shelf .mg-preowned-card__badge--updated {
+  left: auto;
+  right: 8px;
+}
