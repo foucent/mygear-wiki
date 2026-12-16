@@ -198,6 +198,8 @@ extra_css:
   - stylesheets/order-page.css
   # /FAQ/ follows the same cream hero, serif headings and hairline cards.
   - stylesheets/faq-page.css
+  # /vip/ follows the same cream hero, serif headings and hairline cards.
+  - stylesheets/vip-page.css
 
 extra_javascript:
   - javascripts/img-thumbs.js

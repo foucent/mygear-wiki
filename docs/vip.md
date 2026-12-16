@@ -6,14 +6,17 @@ hide:
   - toc
 ---
 
-# 🏓 MyGear VIP Rewards (Beta)
-
-Welcome to the **MyGear.Top** Member Club! Every order earns you points, which
-can be redeemed for gear, vouchers, and gifts.
+<section class="mg-vip-hero">
+  <p class="mg-vip-hero__eyebrow">VIP rewards</p>
+  <h1 class="mg-vip-hero__title">Every order earns points. Redeem them for gear.</h1>
+  <p class="mg-vip-hero__lead">Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which can be redeemed for gear, vouchers, and gifts.</p>
+  <a class="mg-vip-hero__btn" href="#quick-points-balance-lookup">Check my points <span aria-hidden="true">&rarr;</span></a>
+  <p class="mg-vip-hero__note">New here? Register on <a href="https://wa.me/8618627156285">WhatsApp</a> with the phone number you order with.</p>
+</section>
 
 ---
 
-## 🔍 Quick Points Balance Lookup
+## Quick Points Balance Lookup
 
 <div class="mg-vip" markdown="0">
   <form class="mg-vip__form" id="vip-form" novalidate>
@@ -28,7 +31,7 @@ can be redeemed for gear, vouchers, and gifts.
 
 ---
 
-## 🎁 How to Earn Points
+## How to Earn Points
 
 | Activity | Points Earned |
 | :--- | :--- |
@@ -38,7 +41,7 @@ can be redeemed for gear, vouchers, and gifts.
 
 ---
 
-## 🎁 Rewards to Redeem
+## Rewards to Redeem
 
 <!-- One card, one reward (2026-11-09: 「将这款商品添加到 /vip/，用于积分兑换，需要
      460 积分」). The card borrows the shop's .mg-preowned-card so a reward reads

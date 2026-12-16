@@ -45,15 +45,15 @@
     `summary_large_image` is what tells it to show the picture at full width
     rather than as a thumbnail beside the text. -#}
 {% block extrahead %}
-  {%- if page.url in ["guide/", "updates/", "order/", "FAQ/"] %}
+  {%- if page.url in ["guide/", "updates/", "order/", "FAQ/", "vip/"] %}
   {#- The guide cards mirror the mystyle 素材 shelf, which sets them in Inter;
-      Updates follows the guide, and Order / FAQ follow acebase.cc/first-order/
-      in Inter + Playfair Display. -#}
+      Updates follows the guide, and Order / FAQ / VIP follow
+      acebase.cc/first-order/ in Inter + Playfair Display. -#}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   {%- endif %}
-  {%- if page.url in ["order/", "FAQ/"] %}
+  {%- if page.url in ["order/", "FAQ/", "vip/"] %}
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   {%- endif %}
   {%- set og_title = (page.meta.title if page.meta and page.meta.title else (page.title | striptags ~ " - " ~ config.site_name if page.title and not page.is_homepage else config.site_name)) -%}
