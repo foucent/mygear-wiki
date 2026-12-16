@@ -89,8 +89,8 @@ hide:
       <td style="text-align:right">$352</td>
     </tr>
 <tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="stock" data-popular-order="1">
-      <td><img src="/images/dhs-w968-golden-slam-fl/01.jpg" data-full-src="/images/dhs-w968-golden-slam-fl/01.jpg" alt="DHS W968 | Golden Slam" loading="lazy" decoding="async" data-gallery="/images/dhs-w968-golden-slam-fl/01.jpg,/images/dhs-w968-golden-slam-fl/02.jpg,/images/dhs-w968-golden-slam-fl/03.jpg,/images/dhs-w968-golden-slam-fl/04.jpg,/images/dhs-w968-golden-slam-fl/05.jpg,/images/dhs-w968-golden-slam-fl/06.jpg,/images/dhs-w968-golden-slam-fl/07.jpg"></td>
-      <td>DHS W968 | Golden Slam</td>
+      <td><img src="/images/dhs-w968-golden-slam-fl/01.jpg" data-full-src="/images/dhs-w968-golden-slam-fl/01.jpg" alt="DHS W968 | Golden Slam (No.17+)" loading="lazy" decoding="async" data-gallery="/images/dhs-w968-golden-slam-fl/01.jpg,/images/dhs-w968-golden-slam-fl/02.jpg,/images/dhs-w968-golden-slam-fl/03.jpg,/images/dhs-w968-golden-slam-fl/04.jpg,/images/dhs-w968-golden-slam-fl/05.jpg,/images/dhs-w968-golden-slam-fl/06.jpg,/images/dhs-w968-golden-slam-fl/07.jpg"></td>
+      <td>DHS W968 | Golden Slam (No.17+)</td>
       <td style="text-align:right">$399</td>
     </tr>
 <tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 Provincial · BH: Hurricane 8-80" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="2" data-fit="1">
@@ -3037,11 +3037,7 @@ hide:
       <td>Joola Dynaryz AGR</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-g666.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-g666.jpg" alt="DHS G666" loading="lazy" decoding="async"></td>
-      <td>DHS G666</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="joola">
       <td><img src="/images/gear-library-tt11/tt11-joola-dynaryz-inferno.jpg" data-full-src="/images/gear-library-tt11/tt11-joola-dynaryz-inferno.jpg" alt="Joola Dynaryz Inferno" loading="lazy" decoding="async"></td>
       <td>Joola Dynaryz Inferno</td>
@@ -3545,11 +3541,7 @@ hide:
       <td>Donic Coppa E2</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-g888.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-g888.jpg" alt="DHS G888" loading="lazy" decoding="async"></td>
-      <td>DHS G888</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-skyline-3-neo.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-skyline-3-neo.jpg" alt="DHS Skyline 3 Neo" loading="lazy" decoding="async"></td>
       <td>DHS Skyline 3 Neo</td>
@@ -3571,11 +3563,7 @@ hide:
       <td>Yinhe Qing Pro</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-c8.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-c8.jpg" alt="DHS C8" loading="lazy" decoding="async"></td>
-      <td>DHS C8</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="nittaku">
       <td><img src="/images/gear-library-tt11/tt11-nittaku-hurricane-pro-3.jpg" data-full-src="/images/gear-library-tt11/tt11-nittaku-hurricane-pro-3.jpg" alt="Nittaku Hurricane Pro 3" loading="lazy" decoding="async"></td>
       <td>Nittaku Hurricane Pro 3</td>
@@ -3818,11 +3806,7 @@ hide:
       <td>Xiom Omega V Asia</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-g555.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-g555.jpg" alt="DHS G555" loading="lazy" decoding="async"></td>
-      <td>DHS G555</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-triple-extra.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-triple-extra.jpg" alt="Victas Triple Extra" loading="lazy" decoding="async"></td>
@@ -3881,11 +3865,7 @@ hide:
       <td>Victas VO &gt; 103</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-c7.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-c7.jpg" alt="DHS C7" loading="lazy" decoding="async"></td>
-      <td>DHS C7</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
@@ -4146,11 +4126,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-cloud-fog-3.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-cloud-fog-3.jpg" alt="DHS Cloud &amp; Fog 3" loading="lazy" decoding="async"></td>
-      <td>DHS Cloud &amp; Fog 3</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-mercury-venus-iii.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-mercury-venus-iii.jpg" alt="Yinhe Venus III" loading="lazy" decoding="async"></td>
@@ -4221,11 +4197,7 @@ hide:
       <td>DHS Hurricane 3 Provincial</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-6512.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-6512.jpg" alt="DHS 6512" loading="lazy" decoding="async"></td>
-      <td>DHS 6512</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-baracuda-big-slam.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-baracuda-big-slam.jpg" alt="Donic Baracuda Big Slam" loading="lazy" decoding="async"></td>
       <td>Donic Baracuda Big Slam</td>
@@ -4303,11 +4275,7 @@ hide:
       <td>Friendship RITC 802-40 OX</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-c8-ox.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-c8-ox.jpg" alt="DHS C8 OX" loading="lazy" decoding="async"></td>
-      <td>DHS C8 OX</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 
 
@@ -4387,11 +4355,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-c7-ox.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-c7-ox.jpg" alt="DHS C7 OX" loading="lazy" decoding="async"></td>
-      <td>DHS C7 OX</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="double-fish">
       <td><img src="/images/gear-library-tt11/tt11-double-fish-polestar-s-40.jpg" data-full-src="/images/gear-library-tt11/tt11-double-fish-polestar-s-40.jpg" alt="Double Fish Polestar S 40&#x27;" loading="lazy" decoding="async"></td>
       <td>Double Fish Polestar S 40'</td>
@@ -4464,11 +4428,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-651.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-651.jpg" alt="DHS 651" loading="lazy" decoding="async"></td>
-      <td>DHS 651</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-ellen-def.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-ellen-def.jpg" alt="Tibhar Ellen Def" loading="lazy" decoding="async"></td>
       <td>Tibhar Ellen Def</td>
