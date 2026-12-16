@@ -67,6 +67,8 @@
     
       <link rel="stylesheet" href="../stylesheets/faq-page.css">
     
+      <link rel="stylesheet" href="../stylesheets/vip-page.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -82,7 +84,10 @@
   
 
     
-    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet"><meta property="og:type" content="website">
   <meta property="og:site_name" content="MyGear.Top">
   <meta property="og:title" content="VIP Rewards, Points Balance & Perks | MyGear.Top">
   <meta property="og:description" content="MyGear.Top VIP rewards — every order earns points, check your balance by phone number, and trade points for edge tape, vouchers and gifts.">
@@ -108,7 +113,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mygear-vip-rewards-beta" class="md-skip">
+        <a href="#quick-points-balance-lookup" class="md-skip">
           Skip to content
         </a>
       
@@ -418,8 +423,6 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -466,8 +469,6 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -479,7 +480,7 @@
   <a href="#quick-points-balance-lookup" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔍 Quick Points Balance Lookup
+        Quick Points Balance Lookup
       
     </span>
   </a>
@@ -490,7 +491,7 @@
   <a href="#how-to-earn-points" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎁 How to Earn Points
+        How to Earn Points
       
     </span>
   </a>
@@ -501,7 +502,7 @@
   <a href="#rewards-to-redeem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎁 Rewards to Redeem
+        Rewards to Redeem
       
     </span>
   </a>
@@ -651,8 +652,6 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -664,7 +663,7 @@
   <a href="#quick-points-balance-lookup" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🔍 Quick Points Balance Lookup
+        Quick Points Balance Lookup
       
     </span>
   </a>
@@ -675,7 +674,7 @@
   <a href="#how-to-earn-points" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎁 How to Earn Points
+        How to Earn Points
       
     </span>
   </a>
@@ -686,7 +685,7 @@
   <a href="#rewards-to-redeem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🎁 Rewards to Redeem
+        Rewards to Redeem
       
     </span>
   </a>
@@ -715,11 +714,16 @@
 
 
 
-<h1 id="mygear-vip-rewards-beta">🏓 MyGear VIP Rewards (Beta)</h1>
-<p>Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which
-can be redeemed for gear, vouchers, and gifts.</p>
+<section class="mg-vip-hero">
+  <p class="mg-vip-hero__eyebrow">VIP rewards</p>
+  <h1 class="mg-vip-hero__title">Every order earns points. Redeem them for gear.</h1>
+  <p class="mg-vip-hero__lead">Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which can be redeemed for gear, vouchers, and gifts.</p>
+  <a class="mg-vip-hero__btn" href="#quick-points-balance-lookup">Check my points <span aria-hidden="true">&rarr;</span></a>
+  <p class="mg-vip-hero__note">New here? Register on <a href="https://wa.me/8618627156285">WhatsApp</a> with the phone number you order with.</p>
+</section>
+
 <hr />
-<h2 id="quick-points-balance-lookup">🔍 Quick Points Balance Lookup</h2>
+<h2 id="quick-points-balance-lookup">Quick Points Balance Lookup</h2>
 <div class="mg-vip" markdown="0">
   <form class="mg-vip__form" id="vip-form" novalidate>
     <label class="mg-vip__label" for="vip-phone">Enter the member phone number you used when ordering</label>
@@ -732,7 +736,7 @@ can be redeemed for gear, vouchers, and gifts.</p>
 </div>
 
 <hr />
-<h2 id="how-to-earn-points">🎁 How to Earn Points</h2>
+<h2 id="how-to-earn-points">How to Earn Points</h2>
 <table>
 <thead>
 <tr>
@@ -756,7 +760,7 @@ can be redeemed for gear, vouchers, and gifts.</p>
 </tbody>
 </table>
 <hr />
-<h2 id="rewards-to-redeem">🎁 Rewards to Redeem</h2>
+<h2 id="rewards-to-redeem">Rewards to Redeem</h2>
 <!-- One card, one reward (2026-11-09: 「将这款商品添加到 /vip/，用于积分兑换，需要
      460 积分」). The card borrows the shop's .mg-preowned-card so a reward reads
      as a product, but its action is not a cart button — it opens WhatsApp with
