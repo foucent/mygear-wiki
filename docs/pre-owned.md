@@ -126,6 +126,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-17" data-category="dhs">
+      <td><img src="/images/dhs-w968-ma-long-numbered-90g/01.thumb.webp" data-full-src="/images/dhs-w968-ma-long-numbered-90g/01.jpg" alt="DHS W968 | Ma Long Numbered | 6mm | 90g" loading="lazy" data-gallery="/images/dhs-w968-ma-long-numbered-90g/01.jpg,/images/dhs-w968-ma-long-numbered-90g/02.jpg,/images/dhs-w968-ma-long-numbered-90g/03.jpg,/images/dhs-w968-ma-long-numbered-90g/04.jpg,/images/dhs-w968-ma-long-numbered-90g/05.jpg,/images/dhs-w968-ma-long-numbered-90g/06.jpg,/images/dhs-w968-ma-long-numbered-90g/07.jpg"></td>
+      <td>DHS W968 | Ma Long Numbered | 6mm | 90g</td>
+      <td style="text-align:right">$150</td>
+    </tr>
+<tr data-added="2026-12-17" data-category="butterfly">
+      <td><img src="/images/boll-spirit-cn-w-code/01.thumb.webp" data-full-src="/images/boll-spirit-cn-w-code/01.jpg" alt="Boll Spirit | CN | W-Code" loading="lazy" data-gallery="/images/boll-spirit-cn-w-code/01.jpg,/images/boll-spirit-cn-w-code/02.jpg,/images/boll-spirit-cn-w-code/03.jpg,/images/boll-spirit-cn-w-code/04.jpg,/images/boll-spirit-cn-w-code/05.jpg,/images/boll-spirit-cn-w-code/06.jpg,/images/boll-spirit-cn-w-code/07.jpg"></td>
+      <td>Boll Spirit | CN | W-Code</td>
+      <td style="text-align:right">$108</td>
+    </tr>
 <tr data-added="2026-12-14" data-category="butterfly">
       <td><img src="/images/viscaria-cn-m-code/01.thumb.webp" data-full-src="/images/viscaria-cn-m-code/01.jpg" alt="Viscaria | CN | M-code" loading="lazy" data-gallery="/images/viscaria-cn-m-code/01.jpg,/images/viscaria-cn-m-code/02.jpg,/images/viscaria-cn-m-code/03.jpg,/images/viscaria-cn-m-code/04.jpg,/images/viscaria-cn-m-code/05.jpg,/images/viscaria-cn-m-code/06.jpg"></td>
       <td>Viscaria | CN | M-code</td>
@@ -686,11 +696,6 @@ hide:
       <td>W968 Golden Slam | No.17 | 88g</td>
       <td style="text-align:right">$283</td>
     </tr>
-<tr data-added="2026-11-04" data-category="butterfly">
-      <td><img src="/images/harimoto-salc-k-code-86g/01.thumb.webp" data-full-src="/images/harimoto-salc-k-code-86g/01.jpg" srcset="/images/harimoto-salc-k-code-86g/01.thumb-240.webp 180w, /images/harimoto-salc-k-code-86g/01.thumb-480.webp 360w, /images/harimoto-salc-k-code-86g/01.thumb.webp 540w, /images/harimoto-salc-k-code-86g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SALC | K-Code | JP | 86g" loading="lazy" data-gallery="/images/harimoto-salc-k-code-86g/01.jpg,/images/harimoto-salc-k-code-86g/02.jpg,/images/harimoto-salc-k-code-86g/03.jpg,/images/harimoto-salc-k-code-86g/04.jpg,/images/harimoto-salc-k-code-86g/05.jpg,/images/harimoto-salc-k-code-86g/06.jpg,/images/harimoto-salc-k-code-86g/07.jpg"></td>
-      <td>Harimoto SALC | K-Code | JP | 86g</td>
-      <td style="text-align:right">$122</td>
-    </tr>
 <tr data-added="2026-11-06" data-category="butterfly">
       <td><img src="/images/fan-zd-salc-y-code-cn-87g/01.thumb.webp" data-full-src="/images/fan-zd-salc-y-code-cn-87g/01.jpg" srcset="/images/fan-zd-salc-y-code-cn-87g/01.thumb-240.webp 180w, /images/fan-zd-salc-y-code-cn-87g/01.thumb-480.webp 360w, /images/fan-zd-salc-y-code-cn-87g/01.thumb.webp 540w, /images/fan-zd-salc-y-code-cn-87g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | Y-Code | CN | 87g" loading="lazy" data-gallery="/images/fan-zd-salc-y-code-cn-87g/01.jpg,/images/fan-zd-salc-y-code-cn-87g/02.jpg,/images/fan-zd-salc-y-code-cn-87g/03.jpg,/images/fan-zd-salc-y-code-cn-87g/04.jpg,/images/fan-zd-salc-y-code-cn-87g/05.jpg,/images/fan-zd-salc-y-code-cn-87g/06.jpg,/images/fan-zd-salc-y-code-cn-87g/07.jpg"></td>
       <td>Fan ZD SALC | Y-Code | CN | 87g</td>
@@ -837,7 +842,11 @@ hide:
       <td>Fan ZD ALC | X-Code | JP | CS | 85g</td>
       <td style="text-align:right"><del>$115</del></td>
     </tr>
-
+<tr data-category="butterfly">
+      <td><img src="/images/harimoto-salc-k-code-86g/01.thumb.webp" data-full-src="/images/harimoto-salc-k-code-86g/01.jpg" srcset="/images/harimoto-salc-k-code-86g/01.thumb-240.webp 180w, /images/harimoto-salc-k-code-86g/01.thumb-480.webp 360w, /images/harimoto-salc-k-code-86g/01.thumb.webp 540w, /images/harimoto-salc-k-code-86g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SALC | K-Code | JP | 86g" loading="lazy" data-gallery="/images/harimoto-salc-k-code-86g/01.jpg,/images/harimoto-salc-k-code-86g/02.jpg,/images/harimoto-salc-k-code-86g/03.jpg,/images/harimoto-salc-k-code-86g/04.jpg,/images/harimoto-salc-k-code-86g/05.jpg,/images/harimoto-salc-k-code-86g/06.jpg,/images/harimoto-salc-k-code-86g/07.jpg"></td>
+      <td>Harimoto SALC | K-Code | JP | 86g</td>
+      <td style="text-align:right"><del>$122</del></td>
+    </tr>
 
 </tbody>
 </table>
