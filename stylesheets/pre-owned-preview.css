@@ -970,3 +970,115 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   left: auto;
   right: 8px;
 }
+
+/* Price history: a small History chip beside the price opens a popover. */
+.mg-preview__foot {
+  position: relative;
+}
+
+.mg-preview__price-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mg-preview__history-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border: 1px solid var(--ab-line-soft);
+  border-radius: 999px;
+  background: #fafafa;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.mg-preview__history-btn[hidden] {
+  display: none;
+}
+
+.mg-preview__history-btn:hover,
+.mg-preview__history-btn[aria-expanded="true"] {
+  border-color: #18181b;
+  background: #18181b;
+  color: #fff;
+}
+
+.mg-preview__history {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  z-index: 5;
+  width: min(300px, calc(100vw - 80px));
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--ab-line-soft);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(24, 24, 27, 0.14);
+}
+
+.mg-preview__history[hidden] {
+  display: none;
+}
+
+.mg-preview__history-title {
+  margin: 0 0 8px;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.mg-preview__history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mg-preview__history-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--ab-text-muted);
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.mg-preview__history-date {
+  flex: 0 0 auto;
+  min-width: 96px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-preview__history-price {
+  color: var(--ab-text);
+  font-weight: 700;
+}
+
+.mg-preview__history-tag {
+  margin-left: auto;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--ab-text);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
