@@ -497,11 +497,6 @@ hide:
       <td style="text-align:right">$110</td>
     </tr>
 <tr data-category="nittaku">
-      <td><img src="/images/nittaku-basaltec-inner-cs-87g/01.thumb.webp" data-full-src="/images/nittaku-basaltec-inner-cs-87g/01.jpg" srcset="/images/nittaku-basaltec-inner-cs-87g/01.thumb-240.webp 180w, /images/nittaku-basaltec-inner-cs-87g/01.thumb-480.webp 360w, /images/nittaku-basaltec-inner-cs-87g/01.thumb.webp 540w, /images/nittaku-basaltec-inner-cs-87g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Nittaku Basaltec Inner | CS | 87g" loading="lazy" data-gallery="/images/nittaku-basaltec-inner-cs-87g/01.jpg,/images/nittaku-basaltec-inner-cs-87g/02.jpg,/images/nittaku-basaltec-inner-cs-87g/03.jpg,/images/nittaku-basaltec-inner-cs-87g/04.jpg,/images/nittaku-basaltec-inner-cs-87g/05.jpg,/images/nittaku-basaltec-inner-cs-87g/06.jpg"></td>
-      <td>Nittaku Basaltec Inner | CS | 87g</td>
-      <td style="text-align:right">$70</td>
-    </tr>
-<tr data-category="nittaku">
       <td><img src="/images/nittaku-tornado-king-power-85g/01.thumb.webp" data-full-src="/images/nittaku-tornado-king-power-85g/01.webp" srcset="/images/nittaku-tornado-king-power-85g/01.thumb-240.webp 180w, /images/nittaku-tornado-king-power-85g/01.thumb-480.webp 360w, /images/nittaku-tornado-king-power-85g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Nittaku Tornado King Power | 85g" loading="lazy" data-gallery="/images/nittaku-tornado-king-power-85g/01.webp,/images/nittaku-tornado-king-power-85g/02.jpg,/images/nittaku-tornado-king-power-85g/03.jpg,/images/nittaku-tornado-king-power-85g/04.jpg,/images/nittaku-tornado-king-power-85g/05.jpg,/images/nittaku-tornado-king-power-85g/06.jpg,/images/nittaku-tornado-king-power-85g/07.webp"></td>
       <td>Nittaku Tornado King Power | 85g</td>
       <td style="text-align:right">$92</td>
