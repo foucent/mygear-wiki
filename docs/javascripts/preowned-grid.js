@@ -266,6 +266,9 @@
       if (tr.getAttribute("data-type")) {
         card.setAttribute("data-type", tr.getAttribute("data-type"));
       }
+      if (tr.getAttribute("data-price-history")) {
+        card.setAttribute("data-price-history", tr.getAttribute("data-price-history"));
+      }
 
       var media = document.createElement("div");
       media.className = "mg-preowned-card__media";

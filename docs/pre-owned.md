@@ -127,8 +127,8 @@ hide:
   </thead>
   <tbody>
 <tr data-added="2026-12-17" data-category="dhs">
-      <td><img src="/images/dhs-w968-ma-long-numbered-90g/01.thumb.webp" data-full-src="/images/dhs-w968-ma-long-numbered-90g/01.jpg" alt="DHS W968 | Ma Long Numbered | 6mm | 90g" loading="lazy" data-gallery="/images/dhs-w968-ma-long-numbered-90g/01.jpg,/images/dhs-w968-ma-long-numbered-90g/02.jpg,/images/dhs-w968-ma-long-numbered-90g/03.jpg,/images/dhs-w968-ma-long-numbered-90g/04.jpg,/images/dhs-w968-ma-long-numbered-90g/05.jpg,/images/dhs-w968-ma-long-numbered-90g/06.jpg,/images/dhs-w968-ma-long-numbered-90g/07.jpg"></td>
-      <td>DHS W968 | Ma Long Numbered | 6mm | 90g</td>
+      <td><img src="/images/dhs-w968-ma-long-numbered-90g/01.thumb.webp" data-full-src="/images/dhs-w968-ma-long-numbered-90g/01.jpg" alt="DHS W968 | No.17 | 6mm | 90g" loading="lazy" data-gallery="/images/dhs-w968-ma-long-numbered-90g/01.jpg,/images/dhs-w968-ma-long-numbered-90g/02.jpg,/images/dhs-w968-ma-long-numbered-90g/03.jpg,/images/dhs-w968-ma-long-numbered-90g/04.jpg,/images/dhs-w968-ma-long-numbered-90g/05.jpg,/images/dhs-w968-ma-long-numbered-90g/06.jpg,/images/dhs-w968-ma-long-numbered-90g/07.jpg"></td>
+      <td>DHS W968 | No.17 | 6mm | 90g</td>
       <td style="text-align:right">$150</td>
     </tr>
 <tr data-added="2026-12-17" data-category="butterfly">

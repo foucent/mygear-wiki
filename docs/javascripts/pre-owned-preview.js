@@ -15,6 +15,8 @@
   var tagsEl = null;
   var descEl = null;
   var linesEl = null;
+  var historyEl = null;
+  var historyBtn = null;
   var priceRow = null;
   var priceLabel = null;
   var priceEl = null;
@@ -61,7 +63,15 @@
       '      <label>Option <select></select></label>' +
       "    </div>" +
       '    <div class="mg-preview__foot">' +
-      '      <div class="mg-preview__price"><span>Price</span><strong></strong></div>' +
+      '      <div class="mg-preview__price"><span>Price</span>' +
+      '        <div class="mg-preview__price-end"><strong></strong>' +
+      '          <button type="button" class="mg-preview__history-btn" aria-label="Show price history" aria-expanded="false" hidden>' +
+      '            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7" stroke-linecap="round"/><path d="M3 4v4h4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8v4l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+      '            History' +
+      '          </button>' +
+      '        </div>' +
+      '      </div>' +
+      '      <div class="mg-preview__history" hidden></div>' +
       '      <div class="mg-preview__actions">' +
       '        <button type="button" class="mg-preview__cart"><span>Add to cart</span><span aria-hidden="true">+</span></button>' +
       '        <a class="mg-preview__wa" href="https://wa.me/8618627156285" target="_blank" rel="noopener" aria-label="Contact on WhatsApp">' +
@@ -83,6 +93,8 @@
     tagsEl = root.querySelector(".mg-preview__tags");
     descEl = root.querySelector(".mg-preview__desc");
     linesEl = root.querySelector(".mg-preview__lines");
+    historyEl = root.querySelector(".mg-preview__history");
+    historyBtn = root.querySelector(".mg-preview__history-btn");
     priceRow = root.querySelector(".mg-preview__price");
     priceLabel = priceRow.querySelector("span");
     priceEl = root.querySelector(".mg-preview__price strong");
@@ -96,6 +108,18 @@
 
     root.addEventListener("click", function (e) {
       if (e.target.closest("[data-mg-preview-close]")) close();
+      if (
+        !e.target.closest(".mg-preview__price-end") &&
+        !e.target.closest(".mg-preview__history")
+      ) {
+        historyEl.hidden = true;
+        historyBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    historyBtn.addEventListener("click", function () {
+      var open = historyEl.hidden;
+      historyEl.hidden = !open;
+      historyBtn.setAttribute("aria-expanded", open ? "true" : "false");
     });
     prevBtn.addEventListener("click", function () { show(index - 1); });
     nextBtn.addEventListener("click", function () { show(index + 1); });
@@ -204,6 +228,57 @@
     linesEl.hidden = !linesEl.children.length;
   }
 
+  // data-price-history on a card: "YYYY-MM-DD=$39;Before YYYY-MM-DD=Price on request".
+  // Entries are shown newest first, with the first marked Current.
+  function renderPriceHistory(card) {
+    var raw = card.getAttribute("data-price-history") || "";
+    var entries = raw
+      .split(";")
+      .map(function (entry) {
+        var split = entry.indexOf("=");
+        if (split === -1) return null;
+        var date = entry.slice(0, split).trim();
+        var price = entry.slice(split + 1).trim();
+        if (!date || !price) return null;
+        return { date: date, price: price };
+      })
+      .filter(Boolean);
+    historyEl.innerHTML = "";
+    historyEl.hidden = true;
+    historyBtn.setAttribute("aria-expanded", "false");
+    if (!entries.length) {
+      historyBtn.hidden = true;
+      return;
+    }
+    historyBtn.hidden = false;
+    var title = document.createElement("p");
+    title.className = "mg-preview__history-title";
+    title.textContent = "Price history";
+    var list = document.createElement("ul");
+    list.className = "mg-preview__history-list";
+    entries.forEach(function (entry, i) {
+      var item = document.createElement("li");
+      item.className = "mg-preview__history-item";
+      var date = document.createElement("span");
+      date.className = "mg-preview__history-date";
+      date.textContent = entry.date;
+      var price = document.createElement("strong");
+      price.className = "mg-preview__history-price";
+      price.textContent = entry.price;
+      item.appendChild(date);
+      item.appendChild(price);
+      if (i === 0) {
+        var tag = document.createElement("span");
+        tag.className = "mg-preview__history-tag";
+        tag.textContent = "Current";
+        item.appendChild(tag);
+      }
+      list.appendChild(item);
+    });
+    historyEl.appendChild(title);
+    historyEl.appendChild(list);
+  }
+
   // Cards whose image carries data-options get a picker from price-cart.js.
   // The modal mirrors that picker so the variant chosen there is the one the
   // card's add button will use.
@@ -273,6 +348,7 @@
     tagsEl.hidden = false;
     linesEl.hidden = true;
     linesEl.innerHTML = "";
+    renderPriceHistory(card);
     cartBtn.classList.remove("is-added");
 
     if (isPlayer) {
@@ -365,6 +441,8 @@
   function close() {
     if (!root || root.hidden) return;
     root.hidden = true;
+    historyEl.hidden = true;
+    historyBtn.setAttribute("aria-expanded", "false");
     document.body.classList.remove("mg-preview-open");
     imgEl.removeAttribute("src");
     items = [];

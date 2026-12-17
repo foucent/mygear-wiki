@@ -228,11 +228,7 @@ hide:
       <td>DHS Classic 08X</td>
       <td style="text-align:right">$50</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-recommend="FH: Skyline 2 · BH: Hurricane 8" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="dhs" data-popular-gear="1" data-badge="proxy" data-popular-order="33">
-      <td><img src="/images/price-list/blades/dhs-fang-bo-carbon.jpg" data-full-src="/images/price-list/blades/dhs-fang-bo-carbon.jpg" alt="DHS Fang Bo Carbon" loading="lazy" decoding="async"></td>
-      <td>DHS Fang Bo Carbon</td>
-      <td style="text-align:right">$99</td>
-    </tr>
+
 <tr data-type="blade" data-popular="1" data-recommend="FH: Hurricane 3 · BH: Focus III" data-structure="5+2 inner carbon" data-style="Loop / Fast attack" data-summary="5+2 inner carbon blade built for loop / fast attack play." data-category="loki" data-popular-gear="1" data-badge="proxy" data-popular-order="34" data-fit="1">
       <td><img src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" data-full-src="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg" alt="LOKI W81 Zhou Yu ALC Special Edition" loading="lazy" decoding="async" data-gallery="/images/loki-w81-zhou-yu-alc-special-edition/01.jpg,/images/loki-w81-zhou-yu-alc-special-edition/02.jpg,/images/loki-w81-zhou-yu-alc-special-edition/03.jpg,/images/loki-w81-zhou-yu-alc-special-edition/04.jpg,/images/loki-w81-zhou-yu-alc-special-edition/05.jpg,/images/loki-w81-zhou-yu-alc-special-edition/06.jpg,/images/loki-w81-zhou-yu-alc-special-edition/07.jpg,/images/loki-w81-zhou-yu-alc-special-edition/08.jpg,/images/loki-w81-zhou-yu-alc-special-edition/09.jpg,/images/loki-w81-zhou-yu-alc-special-edition/10.jpg"></td>
       <td>LOKI W81 Zhou Yu ALC Special Edition</td>
@@ -795,10 +791,10 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs" data-price-history="2026-12-17=$39;Before 2026-12-17=Price on request">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon-b2x.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon-b2x.jpg" alt="DHS Bo 2X Carbon" loading="lazy" decoding="async"></td>
       <td>DHS Bo 2X Carbon</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$39</td>
     </tr>
 <tr data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
       <td><img src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" alt="DHS 6-Gold Hurricane Long 5 W968S" loading="lazy" decoding="async"></td>
@@ -2495,10 +2491,10 @@ hide:
       <td>Yinhe Pro-05</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon.jpg" alt="DHS Bo Carbon" loading="lazy" decoding="async"></td>
       <td>DHS Bo Carbon</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$38</td>
     </tr>
 
 <tr data-type="blade" data-ask-price="1" data-category="nittaku">
@@ -2526,10 +2522,10 @@ hide:
       <td>Donic Appelgren Dotec Control</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-all-wood.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-all-wood.jpg" alt="DHS Bo All-Wood" loading="lazy" decoding="async"></td>
       <td>DHS Bo All-Wood</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$30</td>
     </tr>
 
 <tr data-type="blade" data-ask-price="1" data-category="yinhe">
@@ -2934,11 +2930,7 @@ hide:
       <td>Yasaka Rakza X</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 38&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-8-80-37.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-8-80-37.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-8-80-37.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-8-80-38.jpg" alt="DHS Hurricane 8-80" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 8-80</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
       <td><img src="/images/gear-library-tt11/tt11-tibhar-evolution-fx-p.jpg" data-full-src="/images/gear-library-tt11/tt11-tibhar-evolution-fx-p.jpg" alt="Tibhar Evolution FX-P" loading="lazy" decoding="async"></td>
       <td>Tibhar Evolution FX-P</td>
@@ -2970,11 +2962,7 @@ hide:
       <td>Victas Spinpips D3</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3.jpg" alt="DHS Hurricane 3" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-bluestorm-pro.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-bluestorm-pro.jpg" alt="Donic Bluestorm Pro" loading="lazy" decoding="async"></td>
       <td>Donic Bluestorm Pro</td>
@@ -3275,11 +3263,7 @@ hide:
       <td>Gewo Nexxus EL Pro 45 Super Select</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-8-mid-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-8-mid-hard.jpg" alt="DHS Hurricane 8 Mid-Hard" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 8 Mid-Hard</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-v-11-extra.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-v-11-extra.jpg" alt="Victas V &gt; 11 Extra" loading="lazy" decoding="async"></td>
@@ -3581,11 +3565,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-8-hard.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-8-hard.jpg" alt="DHS Hurricane 8 Hard" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 8 Hard</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="joola">
       <td><img src="/images/gear-library-tt11/tt11-joola-rhyzen-cmd.jpg" data-full-src="/images/gear-library-tt11/tt11-joola-rhyzen-cmd.jpg" alt="Joola Rhyzen CMD" loading="lazy" decoding="async"></td>
       <td>Joola Rhyzen CMD</td>
@@ -3717,11 +3697,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="35&#x27;, 37&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-50-soft.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-50-soft.jpg" data-options="35&#x27;, 37&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-50-soft.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-50.jpg" alt="DHS Hurricane 3-50" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3-50</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="gewo">
       <td><img src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-48.jpg" data-full-src="/images/gear-library-tt11/tt11-gewo-nexxus-el-pro-48.jpg" alt="Gewo Nexxus EL Pro 48" loading="lazy" decoding="async"></td>
       <td>Gewo Nexxus EL Pro 48</td>
@@ -4097,15 +4073,11 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-2-neo.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-2-neo.jpg" alt="DHS Hurricane 2 Neo" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 2 Neo</td>
-      <td style="text-align:right"></td>
-    </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="38&#x27;, 39&#x27;">
+
+<tr data-type="rubber"  data-category="dhs" data-options="38&#x27;, 39&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg" data-options="38&#x27;, 39&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-blue.jpg" alt="DHS Hurricane 9 blue" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 blue</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$20</td>
     </tr>
 
 <tr data-type="rubber" data-ask-price="1" data-category="tibhar">
@@ -4120,11 +4092,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-2.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-2.jpg" alt="DHS Hurricane 2" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 2</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 
 
@@ -4170,10 +4138,10 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs">
+<tr data-type="rubber"  data-category="dhs" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-pink.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-pink.jpg" alt="DHS Hurricane 9 pink 38&#x27;" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 pink 38'</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$20</td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="yasaka">
       <td><img src="/images/gear-library-tt11/tt11-yasaka-original-xhg.jpg" data-full-src="/images/gear-library-tt11/tt11-yasaka-original-xhg.jpg" alt="Yasaka Original Extra HG" loading="lazy" decoding="async"></td>
@@ -4192,22 +4160,14 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="38&#x27;, 39&#x27;, 40&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-38.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-38.jpg" data-options="38&#x27;, 39&#x27;, 40&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-38.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-39-degrees.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-40-degrees.jpg" alt="DHS Hurricane 3 Provincial" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Provincial</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-baracuda-big-slam.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-baracuda-big-slam.jpg" alt="Donic Baracuda Big Slam" loading="lazy" decoding="async"></td>
       <td>Donic Baracuda Big Slam</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="39&#x27;, 40&#x27;, 41&#x27;">
-      <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-39-blue-sponge.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-39-blue-sponge.jpg" data-options="39&#x27;, 40&#x27;, 41&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-39-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-40-blue-sponge.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-3-provincial-41-blue-sponge-1.jpg" alt="DHS Hurricane 3 Provincial blue sponge" loading="lazy" decoding="async"></td>
-      <td>DHS Hurricane 3 Provincial blue sponge</td>
-      <td style="text-align:right"></td>
-    </tr>
+
 <tr data-type="rubber" data-ask-price="1" data-category="donic">
       <td><img src="/images/gear-library-tt11/tt11-donic-akkadi-taichi.jpg" data-full-src="/images/gear-library-tt11/tt11-donic-akkadi-taichi.jpg" alt="Donic Akkadi Taichi" loading="lazy" decoding="async"></td>
       <td>Donic Akkadi Taichi</td>
@@ -4243,10 +4203,10 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 38&#x27;">
+<tr data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-green-38.jpg" alt="DHS Hurricane 9 green" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 green</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$20</td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-victas-vj-07-stiff.jpg" data-full-src="/images/gear-library-tt11/tt11-victas-vj-07-stiff.jpg" alt="Victas VJ &gt; 07 Stiff" loading="lazy" decoding="async"></td>
@@ -4287,10 +4247,10 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-ask-price="1" data-category="dhs" data-options="37&#x27;, 38&#x27;">
+<tr data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-violet-38.jpg" alt="DHS Hurricane 9 violet" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 violet</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$20</td>
     </tr>
 <tr data-type="rubber" data-ask-price="1" data-category="yinhe">
       <td><img src="/images/gear-library-tt11/tt11-yinhe-super-kim-ox.jpg" data-full-src="/images/gear-library-tt11/tt11-yinhe-super-kim-ox.jpg" alt="Yinhe Super Kim OX" loading="lazy" decoding="async"></td>
