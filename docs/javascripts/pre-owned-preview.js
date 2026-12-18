@@ -374,13 +374,14 @@
           ? " mg-preview__badge--proxy"
           : "");
       var badgeText = badge ? badge.textContent.trim() : "";
-      descEl.textContent = isPopularGear
+      var customDesc = (card.getAttribute("data-description") || "").trim();
+      descEl.textContent = customDesc || (isPopularGear
         ? (badgeText === "Proxy buy"
             ? "Proxy buy item. If you have any questions or would like more details, please contact me on WhatsApp."
             : "In stock. If you have any questions or would like more details, please contact me on WhatsApp.")
         : isLibrary
         ? "If you have any questions or would like more details, please contact me on WhatsApp."
-        : "This is a pre-owned item. If you have any questions or would like more details, please contact me on WhatsApp.";
+        : "This is a pre-owned item. If you have any questions or would like more details, please contact me on WhatsApp.");
       var parts = name.split("|").map(function (s) { return s.trim(); }).filter(Boolean);
       var tagName = isPopularGear
         ? (badge ? badge.textContent.trim() : "In stock")

@@ -205,12 +205,12 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js?v=20261217
+  - javascripts/preowned-grid.js?v=20261218
   # The pre-order form on /pre-owned/; a no-op on any page without it.
   - javascripts/used-preorder.js
   - javascripts/gallery-lightbox.js
   # Card click on /pre-owned/ opens the two-column quick view.
-  - javascripts/pre-owned-preview.js?v=20261217
+  - javascripts/pre-owned-preview.js?v=20261218
   - javascripts/photo-wall.js
   - javascripts/hero-slides.js
   - javascripts/unit-copy.js

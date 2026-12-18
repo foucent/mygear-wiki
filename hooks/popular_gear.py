@@ -91,9 +91,14 @@ def _shelf_card(product, docs_dir: Path) -> str:
     title = html.escape(product.name)
     if product.href:
         title = '<a href="%s">%s</a>' % (html.escape(product.href, quote=True), title)
+    desc_attr = ""
+    if product.attrs.get("data-description"):
+        desc_attr = ' data-description="%s"' % html.escape(
+            product.attrs["data-description"], quote=True
+        )
     return (
         '  <article class="mg-preowned-card" role="listitem" '
-        'data-category="%s" data-type="%s">\n'
+        'data-category="%s" data-type="%s"%s>\n'
         '    <div class="%s">\n'
         '      <span class="%s">%s</span>\n'
         "      %s\n"
@@ -107,6 +112,7 @@ def _shelf_card(product, docs_dir: Path) -> str:
         % (
             category,
             product.type,
+            desc_attr,
             media_class,
             badge_class,
             badge_text,
