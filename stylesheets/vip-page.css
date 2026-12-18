@@ -496,3 +496,158 @@ body:has(.mg-vip-hero) .md-typeset .mg-cta__btn:hover {
     flex-basis: 8rem;
   }
 }
+
+/* —— Account balance + history ————————————————————————————— */
+body:has(.mg-vip-hero) .md-typeset .mg-vip__balance {
+  margin: 18px 0 0;
+  padding: 16px 18px;
+  border: 1px solid #e4e4e7;
+  border-radius: 14px;
+  background: #fafafa;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__balance-label {
+  margin: 0 0 6px;
+  color: #a1a1aa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__balance-value {
+  margin: 0;
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__balance-updated {
+  margin: 6px 0 0;
+  color: #a1a1aa;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__balance-hint {
+  margin: 12px 0 0;
+  color: #71717a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-empty {
+  margin: 12px 0 0;
+  color: #a1a1aa;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 6px 12px;
+  border: 1px solid #e4e4e7;
+  border-radius: 999px;
+  background: #fff;
+  color: #18181b;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-toggle::after {
+  content: "\25BE";
+  font-size: 10px;
+  line-height: 1;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-toggle[aria-expanded="true"]::after {
+  content: "\25B4";
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-toggle:hover {
+  border-color: #18181b;
+  background: #f4f4f5;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-list[hidden] {
+  display: none;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  background: #fff;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-main {
+  min-width: 0;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-type {
+  color: #18181b;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-date {
+  color: #a1a1aa;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-note {
+  margin: 4px 0 0;
+  color: #71717a;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-amount {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-amount--in {
+  color: #116b33;
+}
+
+body:has(.mg-vip-hero) .md-typeset .mg-vip__history-amount--out {
+  color: #c02434;
+}
