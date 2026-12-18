@@ -33,6 +33,11 @@ description: "FAQ and shipping for MyGear.Top table tennis shop — ordering, pa
       <p class="mg-faq__a">Send your location or postal code via WhatsApp. You'll get a total that includes <strong>product + shipping</strong>. Full steps: <a href="/order/">How to Order</a>.</p>
     </div>
 
+    <div class="mg-faq__item">
+      <h4 class="mg-faq__q">Can I contact you by email?</h4>
+      <p class="mg-faq__a">Yes — email me at <span data-mg-email data-user="support" data-domain="mygear.top"></span>. I usually reply within <strong>24 hours</strong>; for order questions, please include your <strong>order number</strong>.</p>
+    </div>
+
     <h3 class="mg-faq__label">Shipping Costs</h3>
 
     <div class="mg-faq__item">

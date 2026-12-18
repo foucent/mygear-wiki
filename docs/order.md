@@ -116,6 +116,8 @@ After payment, I start sourcing and packing. If an item is temporarily out of st
 
 You can still adjust contents before packing is finalized — message me as early as possible.
 
+Need help with an order? Email me at <span data-mg-email data-user="support" data-domain="mygear.top"></span> — I usually reply within 24 hours, and including your order number helps me check faster.
+
 <div class="admonition note mg-page-note">
   <p class="admonition-title">Related</p>
   <p><a href="/blades/">Blades</a> · <a href="/rubbers/">Rubbers</a> · <a href="/FAQ/">FAQ & Shipping</a> · <a href="/updates/">Updates & Reviews</a></p>

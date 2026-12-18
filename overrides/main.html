@@ -100,9 +100,21 @@
     <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6b08d93adfcbffc160f9d031" data-style-height="52px" data-style-width="100%">
       <a href="https://www.trustpilot.com/review/mygear.top" target="_blank" rel="noopener">Trustpilot</a>
     </div>
+    <a class="mg-tp-mobile" href="https://www.trustpilot.com/review/mygear.top" target="_blank" rel="noopener">
+      Review us on <svg class="mg-tp-mobile__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00b67a" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7L5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><span class="mg-tp-mobile__word">Trustpilot</span>
+    </a>
   </div>
   {%- endif %}
-  {{ super() }}
+  <footer class="md-footer">
+    <div class="md-footer-meta md-typeset">
+      <div class="md-footer-meta__inner md-grid">
+        <div class="mg-footer-lines">
+          <p class="mg-footer-email"><span data-mg-email data-user="support" data-domain="mygear.top"></span><span class="mg-footer-reply"><span aria-hidden="true">&middot;</span> Replies within 24h</span></p>
+          <p class="mg-footer-copyright">{{ config.copyright }}</p>
+        </div>
+      </div>
+    </div>
+  </footer>
 {% endblock %}
 
 {% block scripts %}

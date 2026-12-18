@@ -1,5 +1,5 @@
 ---
-title: "VIP Rewards, Points Balance & Perks | MyGear.Top"
+title: "VIP Rewards (Beta), Points Balance & Perks | MyGear.Top"
 icon: material/crown-outline
 description: "MyGear.Top VIP rewards — every order earns points, check your balance by phone number, and trade points for edge tape, vouchers and gifts."
 hide:
@@ -8,9 +8,9 @@ hide:
 
 <section class="mg-vip-hero">
   <p class="mg-vip-hero__eyebrow">VIP rewards</p>
-  <h1 class="mg-vip-hero__title">Every order earns points. Redeem them for gear.</h1>
-  <p class="mg-vip-hero__lead">Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which can be redeemed for gear, vouchers, and gifts.</p>
-  <a class="mg-vip-hero__btn" href="#quick-points-balance-lookup">Check my points <span aria-hidden="true">&rarr;</span></a>
+  <h1 class="mg-vip-hero__title">Every order earns points. Redeem them for gear. (Beta)</h1>
+  <p class="mg-vip-hero__lead">Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which can be redeemed for gear, vouchers, and gifts. Enter your phone number below to check your points and account balance — including prepayments, refunds, and order differences.</p>
+  <a class="mg-vip-hero__btn" href="#quick-points-balance-lookup">Check my account <span aria-hidden="true">&rarr;</span></a>
   <p class="mg-vip-hero__note">New here? Register on <a href="https://wa.me/8618627156285">WhatsApp</a> with the phone number you order with.</p>
 </section>
 

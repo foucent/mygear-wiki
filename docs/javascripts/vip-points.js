@@ -21,6 +21,138 @@
     return node;
   }
 
+  function toNumber(value) {
+    if (typeof value === "number") return isFinite(value) ? value : 0;
+    if (typeof value === "string") {
+      var match = value.replace(/,/g, "").match(/-?\d+(?:\.\d+)?/);
+      if (match) {
+        var n = parseFloat(match[0]);
+        return isFinite(n) ? n : 0;
+      }
+    }
+    return 0;
+  }
+
+  function money(value) {
+    var n = Math.round(toNumber(value) * 100) / 100;
+    return (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2);
+  }
+
+  function signedMoney(value) {
+    var n = Math.round(toNumber(value) * 100) / 100;
+    if (n > 0) return "+$" + n.toFixed(2);
+    if (n < 0) return "-$" + Math.abs(n).toFixed(2);
+    return "$0.00";
+  }
+
+  var BALANCE_TYPE_LABELS = {
+    "预充值": "Prepayment",
+    "退款": "Refund",
+    "差额": "Balance difference",
+    "消费抵扣": "Redemption"
+  };
+
+  function renderBalance(card, data) {
+    var wrap = el("div", "mg-vip__balance");
+    wrap.appendChild(el("p", "mg-vip__balance-label", "Account balance"));
+    wrap.appendChild(el("p", "mg-vip__balance-value", money(data.balance)));
+
+    var updated = data.balance_updated_at;
+    if (updated != null && String(updated).trim()) {
+      wrap.appendChild(
+        el("p", "mg-vip__balance-updated", "Updated " + String(updated).trim())
+      );
+    }
+
+    wrap.appendChild(
+      el(
+        "p",
+        "mg-vip__balance-hint",
+        "Prepayments, refunds, and order differences are shown here in real time. Use them on your next order, or contact support to arrange a refund."
+      )
+    );
+
+    var rawLogs = data.balance_logs;
+    if (typeof rawLogs === "string") {
+      try {
+        rawLogs = JSON.parse(rawLogs);
+      } catch (e) {
+        rawLogs = [];
+      }
+    }
+    var logs = Array.isArray(rawLogs)
+      ? rawLogs.filter(function (entry) {
+          return entry && typeof entry === "object";
+        })
+      : [];
+    logs.sort(function (a, b) {
+      var ta = Date.parse(a.date);
+      var tb = Date.parse(b.date);
+      if (isNaN(ta)) ta = 0;
+      if (isNaN(tb)) tb = 0;
+      return tb - ta;
+    });
+
+    if (!logs.length) {
+      wrap.appendChild(el("p", "mg-vip__history-empty", "No balance changes yet."));
+      card.appendChild(wrap);
+      return;
+    }
+
+    var list = el("ul", "mg-vip__history-list");
+    list.hidden = true;
+    var toggle = el(
+      "button",
+      "mg-vip__history-toggle",
+      "Show balance history (" + logs.length + ")"
+    );
+    toggle.type = "button";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.addEventListener("click", function () {
+      var open = list.hidden;
+      list.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent =
+        (open ? "Hide" : "Show") + " balance history (" + logs.length + ")";
+    });
+
+    logs.forEach(function (entry) {
+      var item = el("li", "mg-vip__history-item");
+      var main = el("div", "mg-vip__history-main");
+      var meta = el("div", "mg-vip__history-meta");
+
+      var rawType = String(entry.type || "").trim();
+      meta.appendChild(
+        el(
+          "span",
+          "mg-vip__history-type",
+          BALANCE_TYPE_LABELS[rawType] || rawType || "Balance change"
+        )
+      );
+      meta.appendChild(el("span", "mg-vip__history-date", String(entry.date || "")));
+      main.appendChild(meta);
+
+      if (entry.note != null && String(entry.note).trim()) {
+        main.appendChild(el("p", "mg-vip__history-note", String(entry.note)));
+      }
+
+      var amount = toNumber(entry.amount);
+      var amountClass = "mg-vip__history-amount" +
+        (amount > 0
+          ? " mg-vip__history-amount--in"
+          : amount < 0
+          ? " mg-vip__history-amount--out"
+          : "");
+      item.appendChild(main);
+      item.appendChild(el("strong", amountClass, signedMoney(entry.amount)));
+      list.appendChild(item);
+    });
+
+    wrap.appendChild(toggle);
+    wrap.appendChild(list);
+    card.appendChild(wrap);
+  }
+
   function bind() {
     var form = document.getElementById("vip-form");
     var phone = document.getElementById("vip-phone");
@@ -65,6 +197,8 @@
       points.appendChild(document.createTextNode("Points balance: "));
       points.appendChild(el("strong", "mg-vip__points", String(data.points)));
       card.appendChild(points);
+
+      renderBalance(card, data);
 
       var note = el("p", "mg-vip__redeem");
       note.appendChild(document.createTextNode("To redeem rewards or take the discount on your next racket assembly, message us on "));
