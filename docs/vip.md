@@ -10,13 +10,13 @@ hide:
   <p class="mg-vip-hero__eyebrow">VIP rewards</p>
   <h1 class="mg-vip-hero__title">Every order earns points. Redeem them for gear. (Beta)</h1>
   <p class="mg-vip-hero__lead">Welcome to the <strong>MyGear.Top</strong> Member Club! Every order earns you points, which can be redeemed for gear, vouchers, and gifts. Enter your phone number below to check your points and account balance — including prepayments, refunds, and order differences.</p>
-  <a class="mg-vip-hero__btn" href="#quick-points-balance-lookup">Check my account <span aria-hidden="true">&rarr;</span></a>
+  <a class="mg-vip-hero__btn" href="#quickly-check-your-points-and-balance">Check my account <span aria-hidden="true">&rarr;</span></a>
   <p class="mg-vip-hero__note">New here? Register on <a href="https://wa.me/8618627156285">WhatsApp</a> with the phone number you order with.</p>
 </section>
 
 ---
 
-## Quick Points Balance Lookup
+## Quickly Check Your Points and Balance
 
 <div class="mg-vip" markdown="0">
   <form class="mg-vip__form" id="vip-form" novalidate>
