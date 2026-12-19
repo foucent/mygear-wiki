@@ -126,6 +126,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-18" data-category="butterfly">
+      <td><img src="/images/viscaria-y-code-cn-fl-88g/01.thumb.webp" data-full-src="/images/viscaria-y-code-cn-fl-88g/01.jpg" alt="Viscaria | Y-Code | CN | FL | 88g" loading="lazy" data-gallery="/images/viscaria-y-code-cn-fl-88g/01.jpg,/images/viscaria-y-code-cn-fl-88g/02.jpg,/images/viscaria-y-code-cn-fl-88g/03.jpg,/images/viscaria-y-code-cn-fl-88g/04.jpg,/images/viscaria-y-code-cn-fl-88g/05.jpg,/images/viscaria-y-code-cn-fl-88g/06.jpg,/images/viscaria-y-code-cn-fl-88g/07.jpg,/images/viscaria-y-code-cn-fl-88g/08.jpg"></td>
+      <td>Viscaria | Y-Code | CN | FL | 88g</td>
+      <td style="text-align:right">$109</td>
+    </tr>
+<tr data-added="2026-12-18" data-category="butterfly">
+      <td><img src="/images/viscaria-cn-old-t-code-91g/01.thumb.webp" data-full-src="/images/viscaria-cn-old-t-code-91g/01.jpg" alt="Viscaria | CN | Old T-Code | 91g" loading="lazy" data-gallery="/images/viscaria-cn-old-t-code-91g/01.jpg,/images/viscaria-cn-old-t-code-91g/02.jpg,/images/viscaria-cn-old-t-code-91g/03.jpg,/images/viscaria-cn-old-t-code-91g/04.jpg,/images/viscaria-cn-old-t-code-91g/05.jpg,/images/viscaria-cn-old-t-code-91g/06.jpg,/images/viscaria-cn-old-t-code-91g/07.jpg"></td>
+      <td>Viscaria | CN | Old T-Code | 91g</td>
+      <td style="text-align:right">$120</td>
+    </tr>
 <tr data-added="2026-12-17" data-category="dhs">
       <td><img src="/images/dhs-w968-ma-long-numbered-90g/01.thumb.webp" data-full-src="/images/dhs-w968-ma-long-numbered-90g/01.jpg" alt="DHS W968 | No.17 | 6mm | 90g" loading="lazy" data-gallery="/images/dhs-w968-ma-long-numbered-90g/01.jpg,/images/dhs-w968-ma-long-numbered-90g/02.jpg,/images/dhs-w968-ma-long-numbered-90g/03.jpg,/images/dhs-w968-ma-long-numbered-90g/04.jpg,/images/dhs-w968-ma-long-numbered-90g/05.jpg,/images/dhs-w968-ma-long-numbered-90g/06.jpg,/images/dhs-w968-ma-long-numbered-90g/07.jpg"></td>
       <td>DHS W968 | No.17 | 6mm | 90g</td>
