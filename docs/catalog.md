@@ -4398,6 +4398,11 @@ hide:
       <td style="text-align:right">$18</td>
     </tr>
 <tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="haifu">
+      <td><img src="/images/add-ons/haifu-national-yellow-oil.thumb.webp" data-full-src="/images/add-ons/haifu-national-yellow-oil.jpg" alt="Haifu National Yellow Oil" loading="lazy" decoding="async"></td>
+      <td>Haifu National Yellow Oil</td>
+      <td style="text-align:right">$18</td>
+    </tr>
+<tr data-type="add-on" data-popular="1" data-popular-gear="1" data-category="haifu">
       <td><img src="/images/add-ons/haifu-sea-moon-booster.thumb.webp" data-full-src="/images/add-ons/haifu-sea-moon-booster.jpg" alt="Haifu Sea Moon Booster" loading="lazy" decoding="async"></td>
       <td>Haifu Sea Moon Booster</td>
       <td style="text-align:right">$8</td>
