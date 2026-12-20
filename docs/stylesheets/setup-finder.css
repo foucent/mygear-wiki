@@ -1,0 +1,206 @@
+/* Home setup finder — lives inside the Racket Advice hero card (.mg-sb-advisor),
+   reusing the live advisor's hero band, white card, typography and .mg-adv-*
+   form controls. These rules only cover the finder's own extras. */
+
+.md-typeset .mg-setup-finder {
+  --sf-muted: var(--sb-muted);
+  --sf-border: var(--sb-line);
+}
+
+/* Intro aside line under the lead. */
+.md-typeset .mg-setup-finder .mg-sf-aside {
+  margin: 12px 0 0;
+  color: var(--sb-muted);
+  font-family: var(--ab-sans);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Option descriptions beneath each dropdown. */
+.md-typeset .mg-setup-finder .mg-sf-option-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 18px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--sb-muted);
+  font-family: var(--ab-sans);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.md-typeset .mg-setup-finder .mg-sf-option-notes li {
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .mg-setup-finder .mg-sf-option-notes strong {
+  color: var(--ab-text);
+  font-weight: 600;
+}
+
+/* Recommendation result, in the advisor card's own palette. */
+.md-typeset .mg-setup-finder .result-box {
+  display: none;
+  margin-top: 20px;
+  padding: 20px 22px;
+  border: 1px solid var(--sb-line);
+  border-radius: 0.75rem;
+  background: #fbfaf6;
+}
+
+.md-typeset .mg-setup-finder .result-box.visible {
+  display: block;
+  animation: mg-sf-fade-in 0.25s ease;
+}
+
+@keyframes mg-sf-fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.md-typeset .mg-setup-finder .result-badge {
+  display: inline-block;
+  margin: 0 0 8px;
+  color: var(--ab-accent-deep);
+  font-family: var(--ab-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-setup-finder .result-title {
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  color: var(--ab-text);
+  font-family: var(--ab-sans);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.md-typeset .mg-setup-finder .result-reason {
+  margin: 0 0 16px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.md-typeset .mg-setup-finder .rec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.md-typeset .mg-setup-finder .rec-item {
+  padding: 12px 14px;
+  border: 1px solid var(--sb-line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.md-typeset .mg-setup-finder .rec-item-label {
+  margin-bottom: 4px;
+  color: var(--sb-muted);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.md-typeset .mg-setup-finder .rec-item-value {
+  color: var(--ab-text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.md-typeset .mg-setup-finder .rec-item-note {
+  margin-top: 3px;
+  color: var(--sb-muted);
+  font-size: 12px;
+}
+
+.md-typeset .mg-setup-finder .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.md-typeset .mg-setup-finder .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 0.55rem;
+  background: var(--ab-green);
+  color: #fff;
+  font-family: var(--ab-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset .mg-setup-finder .btn-primary:hover {
+  background: var(--ab-green-deep);
+  color: #fff;
+}
+
+.md-typeset .mg-setup-finder .btn-secondary,
+.md-typeset .mg-setup-finder .btn-reset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ab-accent-deep);
+  font-family: var(--ab-sans);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.md-typeset .mg-setup-finder .btn-secondary:hover,
+.md-typeset .mg-setup-finder .btn-reset:hover {
+  color: var(--ab-green-deep);
+}
+
+.md-typeset .mg-setup-finder .mg-sf-footnote {
+  margin: 22px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--sb-line);
+  color: var(--sb-muted);
+  font-family: var(--ab-sans);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.md-typeset .mg-setup-finder .mg-sf-footnote a {
+  color: var(--ab-accent-deep);
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .md-typeset .mg-setup-finder .mg-sf-option-notes {
+    grid-template-columns: 1fr;
+  }
+  .md-typeset .mg-setup-finder .result-box {
+    padding: 16px;
+  }
+}
+
+.md-typeset .mg-setup-finder .mg-sb-advisor__intro {
+  max-width: none;
+}
+
+.md-typeset .mg-setup-finder .mg-sb-advisor__lead a {
+  color: var(--ab-accent-deep);
+  text-decoration: underline;
+  white-space: nowrap;
+}

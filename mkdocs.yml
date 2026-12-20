@@ -200,6 +200,8 @@ extra_css:
   - stylesheets/faq-page.css
   # /vip/ follows the same cream hero, serif headings and hairline cards.
   - stylesheets/vip-page.css?v=20261218
+  # Home setup finder (interactive 3-question blade/rubber recommendation).
+  - stylesheets/setup-finder.css?v=20261220
 
 extra_javascript:
   - javascripts/img-thumbs.js
@@ -225,9 +227,9 @@ extra_javascript:
   - javascripts/gear-library-toolbar.js?v=20261214
   # home-sb.js is no longer loaded: its link box, chips and shelf went with
   # the hero on 2026-11-13 (the file stays for the day the box comes back).
-  # The home page's racket advisor: five questions, a setup from the shop's
-  # stock, and the answer handed to WhatsApp; a no-op everywhere else.
-  - javascripts/racket-advisor.js
+  # The home page's setup finder: three questions and a recommended setup type;
+  # a no-op everywhere else.
+  - javascripts/setup-finder.js?v=20261220
   # Assembles the support email from data attributes so the static HTML does
   # not carry the full address.
   - javascripts/contact-email.js?v=20261218

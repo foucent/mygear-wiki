@@ -1,7 +1,7 @@
 ---
 title: "Table Tennis Guides, Blades, Rubbers & Technique | MyGear.Top"
 icon: material/book-open-page-variant
-description: "Table tennis guides on MyGear.Top — choosing a blade, fiber construction, rubber hardness and boosting, plus gear reviews and rankings. Eighteen articles and twelve shop reviews."
+description: "Table tennis guides on MyGear.Top — choosing a blade, fiber construction, rubber hardness and boosting, plus gear reviews and rankings. Nineteen articles and twelve shop reviews."
 # The header bar says "Guides"; the list below is the page, with no title of
 # its own over it.
 hide:
@@ -45,6 +45,18 @@ hide:
 <div class="mg-guide-hub" markdown="0">
   <div class="mg-guides">
     <div class="mg-guide-list">
+
+      <article class="mg-card mg-card--row" id="blade-rubber-pairing">
+        <div class="mg-card__media">
+          <img src="/images/choosing-blade-structure/01.thumb.webp" srcset="/images/choosing-blade-structure/01.thumb-480.webp 480w, /images/choosing-blade-structure/01.thumb.webp 720w, /images/choosing-blade-structure/01.thumb-1000.webp 1000w" sizes="(max-width: 767px) 92vw, 33vw" alt="Table tennis blade and rubber pairing guide" loading="lazy" decoding="async">
+        </div>
+        <div class="mg-card__copy">
+          <h2 class="mg-card__title"><a href="/guide/blade-rubber-pairing/">How to Match a Table Tennis Blade and Rubbers</a></h2>
+          <p class="mg-card__meta"><time datetime="2026-12-20">20 Dec 2026</time> &middot; Setup</p>
+          <p class="mg-card__desc">A complete pairing guide — four blade structures compared, sponge hardness and thickness, setup choices by level and playing style, and equipment FAQ.</p>
+          <p class="mg-card__more"><a href="/guide/blade-rubber-pairing/">Read more</a></p>
+        </div>
+      </article>
 
       <article class="mg-card mg-card--row" id="rubber-lifespan-and-durability">
         <div class="mg-card__media">

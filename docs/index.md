@@ -140,97 +140,128 @@ hide:
 
 <div class="mg-sb" markdown="0">
 
-  <!-- The racket advisor replaced the three-step sourcing strip on 2026-11-13
-       (user: 「部分改成咨询窗口…用户输入乒乓球龄，是习惯近台还是中远台，正手
-       体系还是反手体系，或正反手均衡等信息，我为客户提供球拍选购建议」). The
-       sourcing steps themselves still live on /order/, linked from the aside
-       line here. It asks three questions (experience, table position, wing)
-       plus an optional notes line and hands the answers to WhatsApp; the
-       advice itself is given in the chat, not on the page.
-       docs/javascripts/racket-advisor.js holds the flow and message. -->
-  <section class="mg-sb-advisor" id="how">
+  <!-- Setup finder (2026-12-20): replaces the former Racket Advice block — the
+       three-question recommendation flow lives inside the same hero card.
+       The blade comparison table, hardness notes and FAQ moved to
+       /guide/blade-rubber-pairing/. -->
+  <section class="mg-sb-advisor mg-setup-finder" id="how">
     <div class="mg-sb-inner">
       <div class="mg-sb-advisor__card">
         <div class="mg-sb-advisor__content">
-        <div class="mg-sb-advisor__intro">
-          <p class="mg-sb-advisor__eyebrow">Racket Advice</p>
-          <h1 class="mg-sb-advisor__title">Share your playing style, get a custom setup.</h1>
-          <p class="mg-sb-advisor__lead">Answer three quick questions about your game, then send them on WhatsApp.</p>
-          <p class="mg-sb-advisor__aside">Buying works the usual way: <a href="/order/">send a link, I quote it, you confirm on WhatsApp</a>.</p>
-          <noscript>
-            <p class="mg-sb-advisor__aside">The advisor needs JavaScript — or message me on WhatsApp and I'll ask the same questions.</p>
-          </noscript>
-        </div>
+          <div class="mg-sb-advisor__intro">
+            <p class="mg-sb-advisor__eyebrow">Racket Advice (Beta)</p>
+            <h1 class="mg-sb-advisor__title">Table Tennis Blade &amp; Rubber Setup Finder</h1>
+            <p class="mg-sb-advisor__lead">
+              There is no single "best" racket—only the combination that reinforces your strengths and covers your weak spots. Answer 3 quick questions to find your ideal setup type. <a href="/guide/blade-rubber-pairing/">Read the full pairing guide &rarr;</a>
+            </p>
+            <noscript>
+              <p class="mg-sb-advisor__aside">The setup finder needs JavaScript — or message me on WhatsApp and I'll ask the same questions.</p>
+            </noscript>
+          </div>
 
-        <form class="mg-adv-form" id="adv-form" novalidate>
+          <!-- 1. Interactive Setup Finder -->
+          <form class="mg-adv-form" id="sf-form" novalidate>
           <div class="mg-adv-progress">
-            <span class="mg-adv-progress__track" aria-hidden="true"><i id="adv-progress-fill"></i></span>
-            <span class="mg-adv-progress__text" id="adv-step-label" aria-live="polite">Question 1 of 3 · Your game</span>
+            <span class="mg-adv-progress__track" aria-hidden="true"><i id="sf-progress-fill"></i></span>
+            <span class="mg-adv-progress__text" id="sf-step-label" aria-live="polite">Question 1 of 3 · Your Skill Level</span>
           </div>
 
           <div class="mg-adv-box">
-            <div class="mg-adv-screen" data-step="1">
+            <div class="mg-adv-screen" data-step="level">
               <fieldset class="mg-adv-q">
-                <legend class="mg-adv-question">How long have you played?</legend>
-                <select class="mg-adv-select" name="experience">
+                <legend class="mg-adv-question">What is your skill level?</legend>
+                <select class="mg-adv-select" name="level">
                   <option value="" disabled selected>Choose one…</option>
-                  <option value="new">New to the game</option>
-                  <option value="improver">1–3 years</option>
-                  <option value="club">3–8 years</option>
-                  <option value="competitor">Competing</option>
+                  <option value="A">Beginner</option>
+                  <option value="B">Developing</option>
+                  <option value="C">Self-Taught</option>
+                  <option value="D">Advanced</option>
                 </select>
+                <ul class="mg-sf-option-notes">
+                  <li><strong>Beginner:</strong> No formal training, slower rallies, mostly pushing/driving close to the table.</li>
+                  <li><strong>Developing:</strong> Some structured training, decent strokes and tactics, building consistency.</li>
+                  <li><strong>Self-Taught:</strong> Unorthodox/club player, lots of match experience, wins with placement &amp; touch.</li>
+                  <li><strong>Advanced:</strong> Solid fundamentals, low unforced errors, comfortable in fast mid-distance rallies.</li>
+                </ul>
               </fieldset>
             </div>
 
-            <div class="mg-adv-screen" data-step="2" hidden>
+            <div class="mg-adv-screen" data-step="style" hidden>
               <fieldset class="mg-adv-q">
-                <legend class="mg-adv-question">Where do you play from?</legend>
-                <select class="mg-adv-select" name="distance">
+                <legend class="mg-adv-question">What is your primary playing style?</legend>
+                <select class="mg-adv-select" name="style">
                   <option value="" disabled selected>Choose one…</option>
-                  <option value="close">Close to the table</option>
-                  <option value="mid">Mid-distance</option>
-                  <option value="far">Away from the table</option>
+                  <option value="loop">Loop + Attack</option>
+                  <option value="attack">Attack + Loop</option>
+                  <option value="hit">Pure Flat Hit / Block</option>
+                  <option value="def">Defense / Chopper</option>
                 </select>
+                <ul class="mg-sf-option-notes">
+                  <li><strong>Loop + Attack:</strong> Mainly topspin loops, heavy spin, active acceleration on incoming balls.</li>
+                  <li><strong>Attack + Loop:</strong> Flat hits &amp; blocks first, fast pace close to the table, occasional loops.</li>
+                  <li><strong>Pure Flat Hit / Block:</strong> Minimal brushing/looping; attacks high balls and blocks/pushes low balls.</li>
+                  <li><strong>Defense / Chopper:</strong> Rarely attacks; relies on blocking, chopping, placement, and opponent's pace.</li>
+                </ul>
               </fieldset>
             </div>
 
-            <div class="mg-adv-screen" data-step="3" hidden>
+            <div class="mg-adv-screen" data-step="focus" hidden>
               <fieldset class="mg-adv-q">
-                <legend class="mg-adv-question">Which wing do you rely on?</legend>
-                <select class="mg-adv-select" name="wing">
+                <legend class="mg-adv-question">What do you want to enhance?</legend>
+                <select class="mg-adv-select" name="focus">
                   <option value="" disabled selected>Choose one…</option>
-                  <option value="fh">Forehand-dominant</option>
-                  <option value="bh">Backhand-dominant</option>
-                  <option value="both">Both about equally</option>
+                  <option value="control">Control &amp; Consistency</option>
+                  <option value="balance">All-Round Balance</option>
+                  <option value="power">Speed &amp; Top-End Power</option>
                 </select>
+                <ul class="mg-sf-option-notes">
+                  <li><strong>Control &amp; Consistency:</strong> Better short game, easier spin generation, higher landing percentage.</li>
+                  <li><strong>All-Round Balance:</strong> Smooth transition between control, spin, and attacking speed.</li>
+                  <li><strong>Speed &amp; Top-End Power:</strong> Heavier shots, faster mid-distance counters, stronger finishing power.</li>
+                </ul>
               </fieldset>
-            </div>
-
-            <div class="mg-adv-screen" data-step="4" hidden>
-              <label class="mg-adv-notes" for="adv-notes">
-                <span class="mg-adv-question">Anything else I should know? <em>(optional)</em></span>
-                <input type="text" id="adv-notes" name="notes" maxlength="300" autocomplete="off" placeholder="Your current blade, an injury, a model you're considering…">
-              </label>
             </div>
 
             <div class="mg-adv-box__foot">
               <button class="mg-adv-back" type="button" hidden>Back</button>
-              <p class="mg-adv-form__note" id="adv-note" aria-live="polite" hidden></p>
+              <p class="mg-adv-form__note" id="sf-note" aria-live="polite" hidden></p>
               <button class="mg-adv-next" type="button" hidden>Continue</button>
-              <button class="mg-adv-submit" type="submit" hidden>Send on WhatsApp</button>
+              <button class="mg-adv-submit" type="submit" hidden>Show my recommendation</button>
             </div>
           </div>
         </form>
+
+        <div class="result-box" id="resultBox">
+          <span class="result-badge" id="resBadge">Recommended Setup Type</span>
+          <h2 class="result-title" id="resTitle"></h2>
+          <p class="result-reason" id="resReason"></p>
+          <div class="rec-grid">
+            <div class="rec-item">
+              <div class="rec-item-label">Blade Type</div>
+              <div class="rec-item-value" id="resBlade"></div>
+              <div class="rec-item-note" id="resBladeNote"></div>
+            </div>
+            <div class="rec-item">
+              <div class="rec-item-label">Forehand (FH) Rubber</div>
+              <div class="rec-item-value" id="resFH"></div>
+              <div class="rec-item-note" id="resFHNote"></div>
+            </div>
+            <div class="rec-item">
+              <div class="rec-item-label">Backhand (BH) Rubber</div>
+              <div class="rec-item-value" id="resBH"></div>
+              <div class="rec-item-note" id="resBHNote"></div>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn-primary" id="resLink" href="/catalog/" target="_blank" rel="noopener">Browse Matching Setups on MyGear →</a>
+            <a class="btn-secondary" id="resAdviceLink" href="https://wa.me/8618627156285" target="_blank" rel="noopener">Recommend specific blades &amp; rubbers on WhatsApp →</a>
+            <button class="btn-reset" type="button" id="resetBtn">Change answers</button>
+          </div>
         </div>
 
-        <div class="mg-adv-result" id="adv-result" hidden aria-live="polite">
-          <p class="mg-adv-result__eyebrow">One more step</p>
-          <h2 class="mg-adv-result__title">Send your answers on WhatsApp</h2>
-          <p class="mg-adv-result__lead">The chat opens with your answers already written in.</p>
-          <div class="mg-adv-result__actions">
-            <a class="mg-adv-result__chat" id="adv-chat" href="https://wa.me/8618627156285">Open WhatsApp</a>
-            <button class="mg-adv-result__again" type="button">Change answers</button>
-          </div>
+        <p class="mg-sf-footnote">
+          Need help picking specific equipment? Explore curated pro &amp; amateur configurations in <a href="#gear">Popular setups</a>.
+        </p>
         </div>
       </div>
     </div>

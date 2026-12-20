@@ -94,6 +94,9 @@ BREADCRUMBS = {
 # Guide/article pages translated from Chinese source material.
 # slug -> (headline, lead image path or None)
 ARTICLES = {
+    "blade-rubber-pairing": (
+        "How to Match a Table Tennis Blade and Rubbers",
+        "images/choosing-blade-structure/01.webp"),
     "blade-thickness-and-flatness": (
         "Blade Thickness — Penetration, Spin vs. Speed, and Flatness",
         "images/blade-thickness/01.png"),

@@ -16,6 +16,7 @@ hide:
 
 | Date | Update |
 | --- | --- |
+| **2026-12-20** | **Improved:** the **Racket Advice** tool on the homepage — answer three quick questions to get a setup recommendation, browse matching setups, or ask me for specific blade & rubber recommendations on WhatsApp. I will keep improving it — suggestions and feedback are very welcome. |
 | **2026-12-15** | **Added:** local bank accounts in **Europe** and the **United States**. If you cannot use a **Wise** transfer, you can now send **EUR** or **USD** directly from your local banking app. |
 | **2026-11-27** | **Added:** **Trustpilot** — the review link now sits at the top of every page and above the footer. If you have ordered from me before, please take a moment to leave a review and tell me what you would like improved — your feedback shapes the stock and the service. |
 | **2026-11-07** | **Added:** the **VIP Rewards** page — a member points system. Message me on **WhatsApp** to register your member details, and send any suggestions you have. |
