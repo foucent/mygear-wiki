@@ -11,88 +11,7 @@ hide:
 <!-- The hero band (photos, "MyGear.Top / Pre-owned" and the lead) was removed
      on 2026-11-28 (user: 「将 … 这一块整体去掉，将文字说明作为 tips 放在页面
      中」). Its one line of copy survives as the tip between the brand pills and
-     the table; the pre-order form now opens the page. -->
-<!-- Pre-order form (2026-11-28, user: 「将 /pre-owned/ 模仿 / 页面中的 Racket
-     Advice 功能，为用户提供二手球拍的预定（型号、87/90/93 ±1 克重、备注或
-     特殊要求）」). Like the home page's advisor it asks one question at a time
-     — model, weight, notes — inside the same long box and hands the answers
-     to WhatsApp; the reply and the stock search happen in the chat. FL is the
-     only handle we take, so it is stated in the intro and no handle field is
-     drawn. docs/javascripts/used-preorder.js holds the flow and the message. -->
-<section class="mg-preorder" id="preorder" markdown="0">
-  <div class="mg-preorder__card">
-    <div class="mg-preorder__intro">
-      <p class="mg-preorder__eyebrow">Pre-order a used blade</p>
-      <h2 class="mg-preorder__title">Haven't found a used blade you like?</h2>
-      <p class="mg-preorder__lead">Tell me the blade and the weight you play at; I'll look for one and reply on WhatsApp. For now, only <strong>popular models</strong> and <strong>FL</strong> handles are available.</p>
-    </div>
-
-    <form class="mg-adv-form mg-preorder__form" id="preorder-form" novalidate>
-      <div class="mg-adv-progress">
-        <span class="mg-adv-progress__track" aria-hidden="true"><i id="preorder-progress-fill"></i></span>
-        <span class="mg-adv-progress__text" id="preorder-step-label" aria-live="polite">Question 1 of 2 · The blade</span>
-      </div>
-
-      <div class="mg-adv-box">
-        <div class="mg-adv-screen" data-step="1">
-          <label class="mg-adv-notes" for="preorder-model">
-            <span class="mg-adv-question">Which model are you looking for?</span>
-            <input type="text" id="preorder-model" name="model" list="preorder-models" maxlength="80" autocomplete="off" placeholder="e.g. DHS W968, Butterfly Viscaria, Fan ZD SALC" required>
-          </label>
-          <datalist id="preorder-models">
-            <option value="DHS W968"></option>
-            <option value="DHS Q968"></option>
-            <option value="DHS S968"></option>
-            <option value="DHS Hurricane King (Wang Chuqin)"></option>
-            <option value="Butterfly Viscaria"></option>
-            <option value="Butterfly Fan Zhendong ALC"></option>
-            <option value="Butterfly Fan Zhendong SALC"></option>
-            <option value="Butterfly Harimoto ALC"></option>
-            <option value="Butterfly Harimoto SALC"></option>
-            <option value="Butterfly Timo Boll ALC"></option>
-            <option value="Butterfly Zhang Jike ALC"></option>
-          </datalist>
-        </div>
-
-        <div class="mg-adv-screen" data-step="2" hidden>
-          <fieldset class="mg-adv-q">
-            <legend class="mg-adv-question">What weight do you play at?</legend>
-            <select class="mg-adv-select" id="preorder-weight" name="weight">
-              <option value="" disabled selected>Choose one…</option>
-              <option value="87">87g (±1g)</option>
-              <option value="90">90g (±1g)</option>
-              <option value="93">93g (±1g)</option>
-            </select>
-          </fieldset>
-        </div>
-
-        <div class="mg-adv-screen" data-step="3" hidden>
-          <label class="mg-adv-notes" for="preorder-notes">
-            <span class="mg-adv-question">Anything else I should know? <em>(optional)</em></span>
-            <textarea id="preorder-notes" name="notes" rows="3" maxlength="300" placeholder="Condition, code/era, original box, or anything else that matters to you…"></textarea>
-          </label>
-        </div>
-
-        <div class="mg-adv-box__foot">
-          <button class="mg-adv-back" type="button" hidden>Back</button>
-          <p class="mg-adv-form__note" id="preorder-note" aria-live="polite" hidden></p>
-          <button class="mg-adv-next" type="button" hidden>Continue</button>
-          <button class="mg-adv-submit" type="submit" hidden>Send on WhatsApp</button>
-        </div>
-      </div>
-    </form>
-
-    <div class="mg-adv-result" id="preorder-result" hidden aria-live="polite">
-      <p class="mg-adv-result__eyebrow">One more step</p>
-      <h2 class="mg-adv-result__title">Send your pre-order on WhatsApp</h2>
-      <p class="mg-adv-result__lead">The chat opens with your details already written in.</p>
-      <div class="mg-adv-result__actions">
-        <a class="mg-adv-result__chat" id="preorder-chat" href="https://wa.me/8618627156285" target="_blank" rel="noopener">Open WhatsApp</a>
-        <button class="mg-adv-result__again" id="preorder-again" type="button">Edit request</button>
-      </div>
-    </div>
-  </div>
-</section>
+     the table. -->
 
 <div class="mg-shop-pills" id="pre-owned-pills" data-grid="pre-owned-grid"
      role="group" aria-label="Filter pre-owned blades by brand" markdown="0">
@@ -820,42 +739,6 @@ hide:
       <td><img src="/images/zhang-jk-alc-old-n-code-dragon-87g/01.thumb.webp" data-full-src="/images/zhang-jk-alc-old-n-code-dragon-87g/01.jpg" srcset="/images/zhang-jk-alc-old-n-code-dragon-87g/01.thumb-240.webp 180w, /images/zhang-jk-alc-old-n-code-dragon-87g/01.thumb-480.webp 360w, /images/zhang-jk-alc-old-n-code-dragon-87g/01.thumb.webp 540w, /images/zhang-jk-alc-old-n-code-dragon-87g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Zhang JK ALC | Old N-Code | Dragon | 87g" loading="lazy" data-gallery="/images/zhang-jk-alc-old-n-code-dragon-87g/01.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/02.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/03.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/04.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/05.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/06.jpg,/images/zhang-jk-alc-old-n-code-dragon-87g/07.jpg"></td>
       <td>Zhang JK ALC | Old N-Code | Dragon | 87g</td>
       <td style="text-align:right">$146</td>
-    </tr>
-
-<tr data-category="nittaku">
-      <td><img src="/images/koki-niwa-st-84g/01.thumb.webp" data-full-src="/images/koki-niwa-st-84g/01.jpg" srcset="/images/koki-niwa-st-84g/01.thumb-240.webp 135w, /images/koki-niwa-st-84g/01.thumb-480.webp 270w, /images/koki-niwa-st-84g/01.thumb.webp 405w, /images/koki-niwa-st-84g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Koki Niwa | ST | 84g" loading="lazy" data-gallery="/images/koki-niwa-st-84g/01.jpg,/images/koki-niwa-st-84g/02.jpg,/images/koki-niwa-st-84g/03.jpg,/images/koki-niwa-st-84g/04.jpg,/images/koki-niwa-st-84g/05.jpg,/images/koki-niwa-st-84g/06.jpg,/images/koki-niwa-st-84g/07.jpg"></td>
-      <td>Koki Niwa | ST | 84g</td>
-      <td style="text-align:right"><del>$68</del></td>
-    </tr>
-<tr data-category="nittaku">
-      <td><img src="/images/koki-niwa-z-carbon/01.thumb.webp" data-full-src="/images/koki-niwa-z-carbon/01.jpg" srcset="/images/koki-niwa-z-carbon/01.thumb-240.webp 180w, /images/koki-niwa-z-carbon/01.thumb-480.webp 360w, /images/koki-niwa-z-carbon/01.thumb.webp 540w, /images/koki-niwa-z-carbon/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Koki Niwa Z-Carbon" loading="lazy" data-gallery="/images/koki-niwa-z-carbon/01.jpg,/images/koki-niwa-z-carbon/02.jpg,/images/koki-niwa-z-carbon/03.jpg,/images/koki-niwa-z-carbon/04.jpg,/images/koki-niwa-z-carbon/05.jpg,/images/koki-niwa-z-carbon/06.jpg"></td>
-      <td>Koki Niwa Z-Carbon</td>
-      <td style="text-align:right"><del>$130</del></td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/viscaria-w-code-cn-86g/01.thumb.webp" data-full-src="/images/viscaria-w-code-cn-86g/01.jpg" srcset="/images/viscaria-w-code-cn-86g/01.thumb-240.webp 180w, /images/viscaria-w-code-cn-86g/01.thumb-480.webp 360w, /images/viscaria-w-code-cn-86g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | W-Code | CN | 86g" loading="lazy" data-gallery="/images/viscaria-w-code-cn-86g/01.jpg,/images/viscaria-w-code-cn-86g/02.jpg,/images/viscaria-w-code-cn-86g/03.jpg,/images/viscaria-w-code-cn-86g/05.jpg,/images/viscaria-w-code-cn-86g/06.jpg,/images/viscaria-w-code-cn-86g/07.jpg,/images/viscaria-w-code-cn-86g/08.jpg"></td>
-      <td>Viscaria | W-Code | CN | 86g</td>
-      <td style="text-align:right"><del>$93</del></td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/taksim-y-code-cn-88g/01.thumb.webp" data-full-src="/images/taksim-y-code-cn-88g/01.jpg" srcset="/images/taksim-y-code-cn-88g/01.thumb-240.webp 180w, /images/taksim-y-code-cn-88g/01.thumb-480.webp 360w, /images/taksim-y-code-cn-88g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Taksim | Y-Code | CN | 88g" loading="lazy" data-gallery="/images/taksim-y-code-cn-88g/01.jpg,/images/taksim-y-code-cn-88g/02.jpg,/images/taksim-y-code-cn-88g/03.jpg,/images/taksim-y-code-cn-88g/04.jpg,/images/taksim-y-code-cn-88g/05.jpg,/images/taksim-y-code-cn-88g/06.jpg,/images/taksim-y-code-cn-88g/07.jpg,/images/taksim-y-code-cn-88g/08.jpg"></td>
-      <td>Taksim | Y-Code | CN | 88g</td>
-      <td style="text-align:right"><del>$112</del></td>
-    </tr>
-<tr data-added="2026-09-27" data-category="butterfly">
-      <td><img src="/images/viscaria-cn-y-code-89g/01.thumb.webp" data-full-src="/images/viscaria-cn-y-code-89g/01.webp" srcset="/images/viscaria-cn-y-code-89g/01.thumb-240.webp 180w, /images/viscaria-cn-y-code-89g/01.thumb-480.webp 360w, /images/viscaria-cn-y-code-89g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | CN | Y-Code | 89g | Without box" loading="lazy" data-gallery="/images/viscaria-cn-y-code-89g/01.webp,/images/viscaria-cn-y-code-89g/02.jpg,/images/viscaria-cn-y-code-89g/03.jpg,/images/viscaria-cn-y-code-89g/04.jpg,/images/viscaria-cn-y-code-89g/05.jpg,/images/viscaria-cn-y-code-89g/06.jpg,/images/viscaria-cn-y-code-89g/07.jpg,/images/viscaria-cn-y-code-89g/08.jpg"></td>
-      <td>Viscaria | CN | Y-Code | 89g | Without box</td>
-      <td style="text-align:right"><del>$95</del></td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-x-code-jp-cs-85g/01.thumb.webp" data-full-src="/images/fan-zd-alc-x-code-jp-cs-85g/01.jpg" srcset="/images/fan-zd-alc-x-code-jp-cs-85g/01.thumb-240.webp 180w, /images/fan-zd-alc-x-code-jp-cs-85g/01.thumb-480.webp 360w, /images/fan-zd-alc-x-code-jp-cs-85g/01.thumb.webp 540w, /images/fan-zd-alc-x-code-jp-cs-85g/01.jpg 640w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | X-Code | JP | CS | 85g" loading="lazy" data-gallery="/images/fan-zd-alc-x-code-jp-cs-85g/01.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/02.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/03.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/04.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/05.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/06.jpg,/images/fan-zd-alc-x-code-jp-cs-85g/07.jpg"></td>
-      <td>Fan ZD ALC | X-Code | JP | CS | 85g</td>
-      <td style="text-align:right"><del>$115</del></td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/harimoto-salc-k-code-86g/01.thumb.webp" data-full-src="/images/harimoto-salc-k-code-86g/01.jpg" srcset="/images/harimoto-salc-k-code-86g/01.thumb-240.webp 180w, /images/harimoto-salc-k-code-86g/01.thumb-480.webp 360w, /images/harimoto-salc-k-code-86g/01.thumb.webp 540w, /images/harimoto-salc-k-code-86g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SALC | K-Code | JP | 86g" loading="lazy" data-gallery="/images/harimoto-salc-k-code-86g/01.jpg,/images/harimoto-salc-k-code-86g/02.jpg,/images/harimoto-salc-k-code-86g/03.jpg,/images/harimoto-salc-k-code-86g/04.jpg,/images/harimoto-salc-k-code-86g/05.jpg,/images/harimoto-salc-k-code-86g/06.jpg,/images/harimoto-salc-k-code-86g/07.jpg"></td>
-      <td>Harimoto SALC | K-Code | JP | 86g</td>
-      <td style="text-align:right"><del>$122</del></td>
     </tr>
 
 </tbody>
