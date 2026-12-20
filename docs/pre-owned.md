@@ -126,6 +126,11 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-20" data-category="butterfly">
+      <td><img src="/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/01.thumb.webp" data-full-src="/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/01.jpg" alt="Kong Linghui Arylate Carbon | No-Code | Old Iron Tag | FL" loading="lazy" data-gallery="/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/01.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/02.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/03.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/04.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/05.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/06.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/07.jpg,/images/butterfly-kong-linghui-arylate-carbon-no-code-old-iron-tag-fl/08.jpg"></td>
+      <td>Kong Linghui Arylate Carbon | No-Code | Old Iron Tag | FL</td>
+      <td style="text-align:right">$230</td>
+    </tr>
 <tr data-added="2026-12-18" data-category="butterfly">
       <td><img src="/images/viscaria-y-code-cn-fl-88g/01.thumb.webp" data-full-src="/images/viscaria-y-code-cn-fl-88g/01.jpg" alt="Viscaria | Y-Code | CN | FL | 88g" loading="lazy" data-gallery="/images/viscaria-y-code-cn-fl-88g/01.jpg,/images/viscaria-y-code-cn-fl-88g/02.jpg,/images/viscaria-y-code-cn-fl-88g/03.jpg,/images/viscaria-y-code-cn-fl-88g/04.jpg,/images/viscaria-y-code-cn-fl-88g/05.jpg,/images/viscaria-y-code-cn-fl-88g/06.jpg,/images/viscaria-y-code-cn-fl-88g/07.jpg,/images/viscaria-y-code-cn-fl-88g/08.jpg"></td>
       <td>Viscaria | Y-Code | CN | FL | 88g</td>
