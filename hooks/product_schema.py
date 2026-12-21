@@ -89,12 +89,16 @@ BREADCRUMBS = {
     "dignics-05": [("Home", ""), ("Rubbers", "rubbers/")],
     "tenergy-05": [("Home", ""), ("Rubbers", "rubbers/")],
     "blade-rubber-pairing": [("Home", ""), ("Guides", "guide/")],
+    "sandpaper-blades": [("Home", ""), ("Guides", "guide/")],
 }
 
 
 # Guide/article pages translated from Chinese source material.
 # slug -> (headline, lead image path or None)
 ARTICLES = {
+    "sandpaper-blades": (
+        "Sanding a Blade Face: What “Sandpaper Blades” Really Do",
+        "images/sandpaper-blades/01.webp"),
     "blade-rubber-pairing": (
         "How to Match a Table Tennis Blade and Rubbers",
         "images/choosing-blade-structure/01.webp"),
