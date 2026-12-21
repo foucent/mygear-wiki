@@ -202,6 +202,8 @@ extra_css:
   - stylesheets/vip-page.css?v=20261218
   # Home setup finder (interactive 3-question blade/rubber recommendation).
   - stylesheets/setup-finder.css?v=20261220
+  # /guide/sandpaper-blades/ MyLure FAQ-style article typography.
+  - stylesheets/guide-article-mylure.css?v=20261222
 
 extra_javascript:
   - javascripts/img-thumbs.js

@@ -8,6 +8,10 @@ source_title: "聊聊“砂板”（打磨板面）"
 imported: 2026-12-22
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins
 
 Table tennis blade sandpaper means sanding the wooden blade face — not the separate sport of sandpaper table tennis. Light, controlled sanding can fix a lifted fiber or smooth an edge; heavy sanding removes support, dwell and spin, and seldom makes a blade genuinely “better.”
