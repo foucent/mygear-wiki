@@ -115,6 +115,4 @@ Some players historically thinned the measured area or built up the shoulder to 
 
 ---
 
-*Translated and expanded from the Chinese original “聊聊‘砂板’（打磨板面）” by 黑马聊乒乓. Source: [WeChat article](https://mp.weixin.qq.com/s/8gg6VEhxI1XwTj0GLMs1_A).*
-
 Related guides: [How to Match a Table Tennis Blade and Rubbers](/guide/blade-rubber-pairing/) · [The Truth About Boosting](/guide/boosting-truth/) · [How to Choose a Blade](/guide/choosing-blade-structure/)
