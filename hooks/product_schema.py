@@ -98,7 +98,7 @@ BREADCRUMBS = {
 ARTICLES = {
     "sandpaper-blades": (
         "Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins",
-        "images/sandpaper-blades/table-tennis-blade-weight-78-6g-viscaria-scale.webp"),
+        "images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.webp"),
     "blade-rubber-pairing": (
         "How to Match a Table Tennis Blade and Rubbers",
         "images/choosing-blade-structure/01.webp"),

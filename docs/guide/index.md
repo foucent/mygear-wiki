@@ -48,7 +48,7 @@ hide:
 
       <article class="mg-card mg-card--row" id="sandpaper-blades">
         <div class="mg-card__media">
-          <img src="/images/sandpaper-blades/table-tennis-blade-weight-78-6g-viscaria-scale.thumb.webp" srcset="/images/sandpaper-blades/table-tennis-blade-weight-78-6g-viscaria-scale.thumb-480.webp 480w, /images/sandpaper-blades/table-tennis-blade-weight-78-6g-viscaria-scale.thumb.webp 720w, /images/sandpaper-blades/table-tennis-blade-weight-78-6g-viscaria-scale.thumb-1000.webp 1000w" sizes="(max-width: 767px) 92vw, 33vw" alt="Butterfly Viscaria table tennis blade weighing 78.6 g on a digital scale" loading="lazy" decoding="async">
+          <img src="/images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.thumb.webp" srcset="/images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.thumb-480.webp 480w, /images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.thumb.webp 720w, /images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.thumb-1000.webp 1000w" sizes="(max-width: 767px) 92vw, 33vw" alt="Viscaria table tennis blade face sanded by Zhang Jike" loading="lazy" decoding="async">
         </div>
         <div class="mg-card__copy">
           <h2 class="mg-card__title"><a href="/guide/sandpaper-blades/">Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins</a></h2>
