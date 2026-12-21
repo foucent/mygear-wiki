@@ -88,6 +88,7 @@ BREADCRUMBS = {
     "zyre-03": [("Home", ""), ("Rubbers", "rubbers/")],
     "dignics-05": [("Home", ""), ("Rubbers", "rubbers/")],
     "tenergy-05": [("Home", ""), ("Rubbers", "rubbers/")],
+    "blade-rubber-pairing": [("Home", ""), ("Guides", "guide/")],
 }
 
 
@@ -320,6 +321,12 @@ def on_page_context(context, page, config, nav):
         if updated_str:
             ld["dateModified"] = updated_str
         _emit(page, ld)
+        crumbs = _breadcrumb_list(slug, headline, site, page_url)
+        if crumbs:
+            _emit(page, crumbs)
+        faq = _faq_page(page.content)
+        if faq:
+            _emit(page, faq)
         return
 
     if not page.url.startswith("gear/"):
