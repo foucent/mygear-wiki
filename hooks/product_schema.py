@@ -97,8 +97,8 @@ BREADCRUMBS = {
 # slug -> (headline, lead image path or None)
 ARTICLES = {
     "sandpaper-blades": (
-        "Sanding a Blade Face: What “Sandpaper Blades” Really Do",
-        "images/sandpaper-blades/01.webp"),
+        "Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins",
+        "images/sandpaper-blades/table-tennis-blade-face-sanding-zone-600-800-grit.webp"),
     "blade-rubber-pairing": (
         "How to Match a Table Tennis Blade and Rubbers",
         "images/choosing-blade-structure/01.webp"),

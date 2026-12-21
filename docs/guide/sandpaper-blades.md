@@ -1,63 +1,120 @@
 ---
 icon: material/table-tennis
-title: "Sanding a Blade Face: What 'Sandpaper Blades' Really Do | MyGear.Top"
-description: "What sanding a table tennis blade face actually changes — weight, penetration, dwell and splintering — and why 'sandpaper blades' became a trend."
+title: "Table Tennis Blade Sandpaper: Grit Guide, Uses & Risks"
+description: "Sanding a table tennis blade face? See grit sizes, edge prep, splinter fixes, wood-type limits, and when to avoid sandpaper or keep the factory sealer."
 updated: "2026-12-22"
 source_url: "https://mp.weixin.qq.com/s/8gg6VEhxI1XwTj0GLMs1_A"
 source_title: "聊聊“砂板”（打磨板面）"
 imported: 2026-12-22
 ---
 
-# Sanding a Blade Face: What “Sandpaper Blades” Really Do
+# Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins
 
-When players here talk about a **“sandpaper blade”** (砂板), they do not mean sandpaper table tennis. They mean **sanding the blade face** — something several star players have mentioned.
+Table tennis blade sandpaper means sanding the wooden blade face — not the separate sport of sandpaper table tennis. Light, controlled sanding can fix a lifted fiber or smooth an edge; heavy sanding removes support, dwell and spin, and seldom makes a blade genuinely “better.”
 
-![Sanded table tennis blade face with the sanding area marked](../images/sandpaper-blades/01.webp)
+![Table tennis blade face with the sanding zone and edge wear marked for light 600–800 grit sanding](../images/sandpaper-blades/table-tennis-blade-face-sanding-zone-600-800-grit.webp)
 
-*The marked area is the part of the blade face players sand.*
+*The marked sanding zone and edge wear on a table tennis blade face. For spot repairs, use a flat sanding block and 600–800 grit only.*
 
-## What “sandpaper blades” originally meant
+## When to Use Sandpaper on a Table Tennis Blade Face (and When Not To)
 
-Early players sanded the blade face mainly to keep a thickness check from flagging a boosted rubber as over-thick. Top players would sand the key part of the blade's surface ply — the spot where thickness is measured — a little thinner, or build up the shoulder area. That way, even after loading the rubber with booster and making it over-thick, the racket could still pass inspection.
+Sanding is a repair and comfort tool, not a performance upgrade. The useful cases are narrow:
 
-The early professional versions of Neo Provincial Hurricane 3 and Blue Sponge Provincial worked the same way. The reason a 2.1 mm sponge existed back then was not that it played better — it was there so boosting would not push the sheet over the thickness limit. There was nothing especially remarkable about it.
+- **A lifted wood fiber or rough glue ridge** that will not sit flat before regluing.
+- **A sharp handle shoulder or wing** that needs a small comfort bevel.
+- **A minor edge burr** after a knock, where a light chamfer prevents further chipping.
+- **Light splinter prevention** on raw-wood areas — not a reason to strip a factory-sealed face.
 
-Later, Zhang Jike often talked in livestreams about the benefits of a “sandpaper blade” (sanding the blade face with sandpaper), and many players copied him. Does it really work? Does it make a blade easier to play? In a way, I think it is a bit of a smokescreen — or doing something unnecessary. It does have an effect, but much of the time our thinking stays on the surface.
+### When not to sand
 
-## 1. It shaves off a little weight
+Do not sand the playing face to chase speed, “transparency,” or a more open feel. Sanding thins the surface ply, so you reach the outer fiber sooner and the blade feels more direct — but it also lowers dwell, spin and overall support. If you cannot play through the blade, use a softer sponge or thinner rubber first; see [how to match a table tennis blade and rubbers](/guide/blade-rubber-pairing/) before removing wood.
 
-One benefit of sanding the face is weight reduction. Not as dramatic as Jike suggested — sanding 10 g off two face plies is impossible (even removing both face plies entirely probably would not save 10 g) — but a small weight reduction is real.
+Heavy sanding is especially risky. It reduces the blade’s structural support, can make the face less durable, and on thin face plies increases splintering rather than preventing it. A brand-new blade often feels stiff because it has not fully opened up; play it for a while before deciding it needs work. And Butterfly blades ship with a thin factory sealer — sanding it off exposes raw wood and raises splinter risk.
 
-## 2. A clearer, more “transparent” feel
+Historically, some players sanded the measured area of the blade face, or built up the shoulder, so heavily boosted rubber would not fail a thickness check. Early pro versions of Neo Provincial Hurricane 3 and Blue Sponge Provincial were part of that era, when 2.1 mm sponges helped leave room for booster. That is a rules workaround, not a tuning secret. Keep the complete covering within the 4.0 mm limit and use a legal sponge thickness instead.
 
-The second benefit is that the blade is easier to play through — it feels more “transparent.” That is true, but it is not really necessary.
+Weight savings are also smaller than the internet suggests. Sanding two face plies will not remove 10 g — even removing both plies entirely probably would not — though shaving a little weight from a handle or edge is possible. The trade-off is rarely worth touching the playing surface.
 
-After sanding the face, the surface ply is thinner. Because the livestream discussion is mostly about outer-fiber blades, let's talk only about that type here.
+## Sandpaper Grit Chart for Table Tennis Blades
 
-I have mentioned before that outer-fiber blades trigger the fiber's properties more easily at medium and low power than inner-fiber blades, because the fiber sits closer to the outside. When you sand the face, you reach the fiber layer more easily, so the feel becomes clearer and more transparent. That is natural.
+Grit numbers vary slightly by manufacturer. Use the finest grit that solves the problem, sand with a flat block, and test any unfamiliar grit on a hidden part of the handle first.
 
-Does it make the blade easier to play? One important job of the surface ply is to “hold the ball” — dwell. If being more transparent were the goal, why would manufacturers not simply make the face ply thinner? Some manufacturers even deliberately make the face ply thicker on certain models to improve ball-holding feel.
+| Grit | Use | Area | Risk |
+| --- | --- | --- | --- |
+| 180–240 | Rough shaping of handle or wings | Handle neck and wings only | Too coarse for the playing face; digs deep grooves |
+| 320–400 | Handle shoulder shaping or major edge repair | Handle, shoulder and outer edge | Removes veneer quickly; can round an edge too far |
+| 600–800 | Feathering lifted fibers, light edge chamfer, splinter prep | Lifted spot, edge and handle | Thins the face ply; heavy pressure leaves hollows |
+| 800–1000 | Final smoothing or very light face scuff before gluing | Spot repairs and playing face (minimal) | Removes factory sealer; over-sanding cuts dwell and glue grip |
+| 1200–1500 | Final polish of handle or repaired edge | Handle and edge repairs only | Does not fix lifting fibers; not a performance upgrade |
 
-Sanding the face can reduce dwell and therefore affect spin. Of course, for some players sanding is acceptable: if they could not play through the blade before, sanding at least gives them a way to get through it more easily.
+## Step-by-Step: Face Repair, Edge Chamfer, Shoulder and Sealing
 
-Beyond the face ply, sanding it heavily also reduces the blade's overall support. After sanding, the blade is easier to play through, maybe crisper at low power, and perhaps even faster. Even if dwell, arc and spin drop, some players can accept that — because many of them use Hurricane, and after sanding, a drop in dwell and spin does not affect them too much.
+### 1. Clean dust and old glue
 
-Of course, if that is the reasoning, it is essentially the same as lowering the rubber's hardness or thickness. You do not need to sand the blade — simply use a more transparent sponge.
+Brush away loose dust and old glue with a soft brush or dry microfiber cloth before touching sandpaper. Wipe with a barely damp cloth and let the blade dry completely; never soak the wood. Mask the playing face with painter’s tape when you are only shaping the handle or edge, so the block cannot catch the surface ply.
 
-## 3. It can reduce splintering — until it doesn't
+### 2. Repair lifted fibers before regluing
 
-Light sanding can help prevent splintering (拉丝). On blades such as DHS or Stiga, lightly sanding the face ply makes it smoother, so the rubber is less likely to lift wood fibers when it is removed. But if you sand too heavily, splintering becomes more likely. Some blades have particularly thin face plies. And Butterfly blades already have a factory-applied layer of blade sealer. Do you really want to sand that sealer off?
+If a fiber has lifted, do not pull it. Use 600–800 grit on a flat sanding block, sand **along the wood grain**, and apply very light pressure for one or two passes. Feather the lifted spot until it sits flush with the surrounding surface rather than sanding the whole face. Wipe the dust away, then apply a thin coat of blade sealer only if raw wood is exposed. A small, flat repair protects the blade; a broad sanded patch changes how it plays.
 
-A brand-new blade has not fully opened up yet when it arrives. Feeling somewhat hard to play through is normal — just play it for a while and it will settle in. Sanding it can make it less durable.
+### 3. Chamfer the edges and round sharp shoulders
 
-## The bottom line
+For a small edge bevel or sharp shoulder, start with 320–400 grit to remove the sharp corner, then finish with 600–800 grit so the wood feels smooth. Work with the block flat against the bevel and stop at the tape line protecting the playing face. Sand from the handle toward the blade rather than digging into the face ply. Remove only enough material to make the edge comfortable and resistant to chipping — a heavy chamfer weakens the edge.
 
-Choosing to sand the blade face is like this: you feel very sleepy. The right thing to do is go to sleep, but you think drinking coffee will wake you up faster.
+### 4. Treat the playing face sparingly
 
-It is a workaround with a real trade-off, not a free upgrade.
+The playing face usually needs cleaning, not sanding. For a raised glue ridge or small burr, use 800–1000 grit on a flat block with almost no pressure. One or two light passes along the grain are enough; stop as soon as the spot is level. Do not use coarse grit, do not sand across the grain, and do not sand the entire face to make it look even. If your goal is an easier-to-play feel, compare [popular blade and rubber setups](/#gear) or choose a softer rubber instead of thinning the blade.
+
+### 5. Seal raw spots instead of sanding them again
+
+Sanding and sealing do opposite jobs: sanding removes wood and sealer, while sealing fills pores and protects raw fibers. Never sand off a healthy factory sealer, especially on Butterfly blades. If a repair exposes raw wood, wipe off all dust, apply a very thin coat of blade sealer, and let it cure fully before gluing. Do not seal over old glue or wax. For compatible sealers and glues, check the [Popular gear equipment shelf](/popular-gear/).
+
+## Face Ply and Construction: What Each Blade Can Take
+
+### Soft woods and Hinoki
+
+Hinoki and other soft face woods dent and sand through quickly. Avoid sanding the playing face entirely; keep any handle or edge work to 600 grit or finer and use light pressure. Seal small raw spots rather than smoothing them further.
+
+### Limba
+
+Limba is softer than Koto and tends to lift fibers more easily. Light 600–800 grit along the grain can feather a splinter, but heavy sanding removes the veneer quickly. Keep repairs local and seal exposed wood before regluing.
+
+### Koto
+
+Koto is denser and crisper, so it resists light scuffing better but can chip at the edge. Use a flat block with 600–800 grit for edge burrs and avoid pressing hard on a sharp corner. Do not sand through the thin face ply.
+
+### Fiber and carbon blades
+
+On outer-fiber blades, the face veneer is only a thin layer above the fiber. Sanding it heavily can expose or weaken the fiber layer and changes the blade’s support. Do not sand an ALC, ZLC or carbon blade to chase a more “transparent” feel; adjust rubber sponge or thickness instead, and use the pairing guide above to match the setup.
+
+## The Bottom Line
+
+Sanding a blade face is like feeling sleepy and reaching for coffee instead of going to sleep: it can mask the symptom, but it does not solve the cause. Keep sandpaper for local repairs, edge comfort and light splinter control. Choose the finest grit, use a flat block, follow the grain, protect the factory sealer, and accept that removing wood has a real cost.
+
+## Frequently Asked Questions
+
+### What grit sandpaper should I use on a table tennis blade face?
+
+Use the finest grit that fixes the problem: 600–800 for a lifted fiber or light edge prep, and 800–1000 for a light face scuff. Avoid 180–400 on the playing face; keep coarse grit for handle shaping only, and always sand with a flat block.
+
+### Does sanding a blade face make it faster or easier to play?
+
+It can feel more transparent because you reach the outer fiber sooner, but it also thins the surface ply, reducing dwell, spin and support. If you want easier penetration, use a softer sponge or thinner rubber before removing any wood first.
+
+### Will sanding prevent splintering when I remove rubber?
+
+Light 600–800 sanding along the grain can smooth raised fibers and reduce splintering, but over-sanding thins the veneer and makes it worse. Never sand off Butterfly's factory sealer; repair only the lifted spot with a flat block, use light pressure, then reseal lightly.
+
+### Should I sand off the factory sealer on a new blade?
+
+No. Butterfly and many makers apply a thin factory sealer that reduces splintering. Sanding it off exposes raw wood and raises splinter risk. If glue needs a clean surface, wipe it clean with a damp cloth; only feather a raised fiber with 800 grit.
+
+### Can sanding a blade face fix the thickness check on boosted rubber?
+
+Some players historically thinned the measured area or built up the shoulder to hide over-thick boosted rubber. That is a rules workaround, not a tuning upgrade. Keep the complete covering within the 4.0 mm limit and use a legal sponge thickness instead.
 
 ---
 
-*Translated from the Chinese original “聊聊‘砂板’（打磨板面）” by 黑马聊乒乓. Source: [WeChat article](https://mp.weixin.qq.com/s/8gg6VEhxI1XwTj0GLMs1_A).*
+*Translated and expanded from the Chinese original “聊聊‘砂板’（打磨板面）” by 黑马聊乒乓. Source: [WeChat article](https://mp.weixin.qq.com/s/8gg6VEhxI1XwTj0GLMs1_A).*
 
-Related guides: [How to Match a Table Tennis Blade and Rubbers](blade-rubber-pairing.md) · [The Truth About Boosting](boosting-truth.md) · [How to Choose a Blade](choosing-blade-structure.md)
+Related guides: [How to Match a Table Tennis Blade and Rubbers](/guide/blade-rubber-pairing/) · [The Truth About Boosting](/guide/boosting-truth/) · [How to Choose a Blade](/guide/choosing-blade-structure/)
