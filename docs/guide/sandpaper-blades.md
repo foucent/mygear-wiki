@@ -16,9 +16,16 @@ imported: 2026-12-22
 
 Table tennis blade sandpaper means sanding the wooden blade face — not the separate sport of sandpaper table tennis. Light, controlled sanding can fix a lifted fiber or smooth an edge; heavy sanding removes support, dwell and spin, and seldom makes a blade genuinely “better.”
 
-![Viscaria table tennis blade face sanded by Zhang Jike](../images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.webp)
+<div class="mg-blade-gallery" markdown="0">
+  <figure>
+    <img class="mg-article-img" src="/images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike.webp" alt="Viscaria table tennis blade face sanded by Zhang Jike, side one" loading="lazy" decoding="async">
+  </figure>
+  <figure>
+    <img class="mg-article-img" src="/images/sandpaper-blades/viscaria-blade-face-sanded-by-zhang-jike-2.webp" alt="Viscaria table tennis blade face sanded by Zhang Jike, reverse side with sticker" loading="lazy" decoding="async">
+  </figure>
+</div>
 
-*A Viscaria blade sanded by Zhang Jike.*
+<p class="mg-blade-caption"><em>A Viscaria blade sanded by Zhang Jike.</em></p>
 
 ## When to Use Sandpaper on a Table Tennis Blade Face (and When Not To)
 

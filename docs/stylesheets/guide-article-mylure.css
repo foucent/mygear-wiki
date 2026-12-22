@@ -194,3 +194,36 @@ body:has(.mg-mylure-style) .md-typeset p em:only-child {
     overflow-x: auto;
   }
 }
+
+/* Two-image blade gallery: keep the full portrait frames visible. */
+body:has(.mg-mylure-style) .md-typeset .mg-blade-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+  margin: 18px 0 10px;
+}
+
+body:has(.mg-mylure-style) .md-typeset .mg-blade-gallery figure {
+  margin: 0;
+}
+
+body:has(.mg-mylure-style) .md-typeset .mg-blade-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+body:has(.mg-mylure-style) .md-typeset .mg-blade-caption {
+  margin: 0 0 20px !important;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  body:has(.mg-mylure-style) .md-typeset .mg-blade-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
