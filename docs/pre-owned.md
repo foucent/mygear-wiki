@@ -45,6 +45,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-24" data-category="butterfly">
+      <td><img src="/images/boll-spirit-cn-old-v-code-90g/01.thumb.webp" data-full-src="/images/boll-spirit-cn-old-v-code-90g/01.jpg" srcset="/images/boll-spirit-cn-old-v-code-90g/01.thumb-240.webp 135w, /images/boll-spirit-cn-old-v-code-90g/01.thumb-480.webp 270w, /images/boll-spirit-cn-old-v-code-90g/01.thumb.webp 405w, /images/boll-spirit-cn-old-v-code-90g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Boll Spirit | CN | Old V-Code | 90g" loading="lazy" data-gallery="/images/boll-spirit-cn-old-v-code-90g/01.jpg,/images/boll-spirit-cn-old-v-code-90g/02.jpg,/images/boll-spirit-cn-old-v-code-90g/03.jpg,/images/boll-spirit-cn-old-v-code-90g/04.jpg,/images/boll-spirit-cn-old-v-code-90g/05.jpg,/images/boll-spirit-cn-old-v-code-90g/06.jpg,/images/boll-spirit-cn-old-v-code-90g/07.jpg,/images/boll-spirit-cn-old-v-code-90g/08.jpg"></td>
+      <td>Boll Spirit | CN | Old V-Code | 90g</td>
+      <td style="text-align:right">$85</td>
+    </tr>
+<tr data-added="2026-12-24" data-category="nittaku">
+      <td><img src="/images/nittaku-mima-ito-carbon-88g/01.thumb.webp" data-full-src="/images/nittaku-mima-ito-carbon-88g/01.jpg" srcset="/images/nittaku-mima-ito-carbon-88g/01.thumb-240.webp 180w, /images/nittaku-mima-ito-carbon-88g/01.thumb-480.webp 360w, /images/nittaku-mima-ito-carbon-88g/01.thumb.webp 540w, /images/nittaku-mima-ito-carbon-88g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Nittaku Mima Ito Carbon | 88g" loading="lazy" data-gallery="/images/nittaku-mima-ito-carbon-88g/01.jpg,/images/nittaku-mima-ito-carbon-88g/02.jpg,/images/nittaku-mima-ito-carbon-88g/03.jpg,/images/nittaku-mima-ito-carbon-88g/04.jpg,/images/nittaku-mima-ito-carbon-88g/05.jpg,/images/nittaku-mima-ito-carbon-88g/06.jpg,/images/nittaku-mima-ito-carbon-88g/07.jpg,/images/nittaku-mima-ito-carbon-88g/08.jpg"></td>
+      <td>Nittaku Mima Ito Carbon | 88g</td>
+      <td style="text-align:right">$98</td>
+    </tr>
 <tr data-added="2026-12-21" data-category="dhs">
       <td><img src="/images/w968-official-no-06-86g-without-box/01.thumb.webp" data-full-src="/images/w968-official-no-06-86g-without-box/01.jpg" srcset="/images/w968-official-no-06-86g-without-box/01.thumb-240.webp 180w, /images/w968-official-no-06-86g-without-box/01.thumb-480.webp 360w, /images/w968-official-no-06-86g-without-box/01.thumb.webp 540w, /images/w968-official-no-06-86g-without-box/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DHS W968 | No.06 | 86g | Without box" loading="lazy" data-gallery="/images/w968-official-no-06-86g-without-box/01.jpg,/images/w968-official-no-06-86g-without-box/02.jpg,/images/w968-official-no-06-86g-without-box/03.jpg,/images/w968-official-no-06-86g-without-box/04.jpg,/images/w968-official-no-06-86g-without-box/05.jpg,/images/w968-official-no-06-86g-without-box/06.jpg,/images/w968-official-no-06-86g-without-box/07.jpg,/images/w968-official-no-06-86g-without-box/08.jpg"></td>
       <td>DHS W968 | No.06 | 86g | Without box</td>
