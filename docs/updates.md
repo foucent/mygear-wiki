@@ -16,6 +16,7 @@ hide:
 
 | Date | Update |
 | --- | --- |
+| **2026-12-24** | **Added:** Christmas–New Year gift popup on the homepage — place any order of any amount from **Dec 25 to Jan 1** and get a free box of **DHS 3-Star table tennis balls**. |
 | **2026-12-20** | **Improved:** the **Racket Advice** tool on the homepage — answer three quick questions to get a setup recommendation, browse matching setups, or ask me for specific blade & rubber recommendations on WhatsApp. I will keep improving it — suggestions and feedback are very welcome. |
 | **2026-12-15** | **Added:** local bank accounts in **Europe** and the **United States**. If you cannot use a **Wise** transfer, you can now send **EUR** or **USD** directly from your local banking app. |
 | **2026-11-27** | **Added:** **Trustpilot** — the review link now sits at the top of every page and above the footer. If you have ordered from me before, please take a moment to leave a review and tell me what you would like improved — your feedback shapes the stock and the service. |
