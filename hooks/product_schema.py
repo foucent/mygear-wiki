@@ -83,6 +83,19 @@ RATINGS = {
 # slug -> the trail above the product, (name, path from the site root).
 # Only the page's own URL is added automatically; the shop page it belongs to
 # is the opinion this table records.
+# Opt-in editorial Review node (SEO v3, 2026-12-25). Only add a slug here
+# when the page itself states the community score and count being summarised.
+# Unlike RATINGS (which adds aggregateRating to Product), this emits a
+# separate Review node whose reviewBody is visible on the page.
+REVIEWS = {
+    "fan-zhendong-alc": {
+        "name": "MyGear.Top community rating summary",
+        "ratingValue": 9.73,
+        "datePublished": "2026-12-25",
+        "reviewBody": "Community rating shown on the page: Overall 9.73, Speed 9.7, Spin 9.4, Control 8.87 and Feel 9.63 out of 10 from 30 reviews. The Fan Zhendong ALC pairs a fast, crisp outer-ALC response with a slightly softer short-game feel than the Viscaria at $159.",
+    },
+}
+
 BREADCRUMBS = {
     "dignics-09c": [("Home", ""), ("Rubbers", "rubbers/")],
     "zyre-03": [("Home", ""), ("Rubbers", "rubbers/")],
@@ -376,6 +389,34 @@ def on_page_context(context, page, config, nav):
         }
 
     _emit(page, ld)
+
+    review = REVIEWS.get(slug)
+    if review:
+        _emit(page, {
+            "@context": "https://schema.org/",
+            "@type": "Review",
+            "name": review["name"],
+            "itemReviewed": {
+                "@type": "Product",
+                "name": name,
+                "brand": {"@type": "Brand", "name": brand},
+                "image": image,
+                "url": page_url,
+            },
+            "author": {
+                "@type": "Organization",
+                "name": config["site_name"],
+                "url": site,
+            },
+            "datePublished": review["datePublished"],
+            "reviewBody": review["reviewBody"],
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": str(review["ratingValue"]),
+                "bestRating": "10",
+                "worstRating": "1",
+            },
+        })
 
     crumbs = _breadcrumb_list(slug, name, site, page_url)
     if crumbs:
