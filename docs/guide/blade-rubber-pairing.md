@@ -2,10 +2,14 @@
 icon: material/table-tennis
 title: "Blade & Rubber Pairing: Table Tennis Setup Guide | MyGear.Top"
 description: "Table tennis setup guide to blade and rubber pairing — compare blade structures, sponge hardness and thickness, and pick the right setup from beginner to advanced."
-updated: "2026-12-21"
+updated: "2026-12-25"
 source_title: "一篇读懂乒乓球拍底板和套胶怎么搭配"
 imported: 2026-12-20
 ---
+
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
 # How to Match a Table Tennis Blade and Rubbers
 
