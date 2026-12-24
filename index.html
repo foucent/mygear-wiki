@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="stylesheets/home-superbuy.css">
     
+      <link rel="stylesheet" href="stylesheets/holiday-popup.css?v=20261224">
+    
       <link rel="stylesheet" href="stylesheets/popular-gear.css">
     
       <link rel="stylesheet" href="stylesheets/pre-owned-preview.css?v=20261217">
@@ -1156,6 +1158,31 @@
 
 </div>
 
+<!-- Christmas – New Year gift popup (2026-12-24). Home page only; styled in
+     stylesheets/holiday-popup.css and shown once per browser by
+     javascripts/holiday-popup.js. -->
+<div class="mg-holiday" id="mg-holiday" markdown="0" hidden>
+  <div class="mg-holiday__backdrop" data-mg-holiday-close></div>
+  <div class="mg-holiday__dialog" role="dialog" aria-modal="true" aria-labelledby="mg-holiday-title" aria-describedby="mg-holiday-copy">
+    <button type="button" class="mg-holiday__close" data-mg-holiday-close aria-label="Close holiday offer">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="mg-holiday__media">
+      <img src="/images/add-ons/dhs-3-star-balls.thumb.webp" width="720" height="720" alt="A box of DHS 3-star table tennis balls with six balls in front" loading="eager" decoding="async">
+    </div>
+    <div class="mg-holiday__copy">
+      <p class="mg-holiday__eyebrow">Christmas – New Year Offer · Dec 25 – Jan 1</p>
+      <h2 class="mg-holiday__title" id="mg-holiday-title">Free DHS 3-Star Balls with Every Order</h2>
+      <p class="mg-holiday__text" id="mg-holiday-copy">Place any order of any amount between Christmas and New Year, and I will include a free box of DHS 3-star table tennis balls in your parcel.</p>
+      <p class="mg-holiday__note">Any order value · No minimum spend</p>
+      <div class="mg-holiday__actions">
+        <a class="mg-holiday__cta" href="/catalog/">Browse the catalog <span aria-hidden="true">&rarr;</span></a>
+        <a class="mg-holiday__link" href="https://wa.me/8618627156285?text=Hi%2C%20I%27d%20like%20to%20order%20with%20the%20Christmas%20%E2%80%93%20New%20Year%20offer%20(free%20DHS%203-star%20balls).%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A" target="_blank" rel="noopener noreferrer">or ask on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
 
 
 
@@ -1255,6 +1282,8 @@
         <script src="javascripts/setup-finder.js?v=20261220"></script>
       
         <script src="javascripts/contact-email.js?v=20261218"></script>
+      
+        <script src="javascripts/holiday-popup.js?v=20261224"></script>
       
     
   <script type="text/javascript" src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
