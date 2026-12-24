@@ -187,6 +187,8 @@ extra_css:
   # The home page's own layout (the Superbuy-recipe page). Last, so its plain
   # rules can beat uncrate.css's card/grid defaults on the elements they share.
   - stylesheets/home-superbuy.css
+  # Home page Christmas – New Year gift popup (shown once per browser).
+  - stylesheets/holiday-popup.css?v=20261224
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
   - stylesheets/pre-owned-preview.css?v=20261217
@@ -235,6 +237,8 @@ extra_javascript:
   # Assembles the support email from data attributes so the static HTML does
   # not carry the full address.
   - javascripts/contact-email.js?v=20261218
+  # Home page Christmas – New Year gift popup (no-op on other pages).
+  - javascripts/holiday-popup.js?v=20261224
 
 # Local `mkdocs serve` includes these; production `mkdocs build` / GitHub Pages omit them.
 draft_docs: |

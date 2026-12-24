@@ -1,0 +1,278 @@
+/* ============================================================
+   Home page Christmas – New Year gift popup (2026-12-24).
+
+   Home page only: docs/index.md carries the markup, and
+   javascripts/holiday-popup.js shows it once per browser after a
+   short delay. The offer is in the copy, not in a date test: take
+   the markup out (or bump the localStorage key in the script) when
+   the promotion ends.
+   ============================================================ */
+
+.mg-holiday {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: var(--ab-sans);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.mg-holiday[hidden] {
+  display: none;
+}
+
+.mg-holiday.is-open {
+  opacity: 1;
+}
+
+.mg-holiday__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 8, 8, 0.62);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.mg-holiday__dialog {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  width: min(760px, 100%);
+  max-height: calc(100vh - 40px);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.38);
+  transform: translateY(16px) scale(0.97);
+  transition: transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.mg-holiday.is-open .mg-holiday__dialog {
+  transform: none;
+}
+
+.mg-holiday__media {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  background: #c03b3c;
+}
+
+.mg-holiday__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+.mg-holiday__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 38px 36px 34px;
+}
+
+.mg-holiday__eyebrow {
+  margin: 0 0 12px;
+  color: var(--ab-red);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.mg-holiday__title {
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  color: #000000;
+  font-family: var(--ab-serif);
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.mg-holiday__text {
+  margin: 0;
+  color: #333333;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.mg-holiday__note {
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #ededed;
+  color: var(--ab-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+.mg-holiday__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 24px;
+}
+
+.mg-holiday__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: var(--ab-green);
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none !important;
+  box-shadow: 0 4px 14px rgba(17, 107, 51, 0.22);
+  transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mg-holiday__cta:hover {
+  background: var(--ab-green-deep);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 18px rgba(17, 107, 51, 0.28);
+}
+
+.mg-holiday__link {
+  color: #333333 !important;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  transition: color 0.18s ease;
+}
+
+.mg-holiday__link:hover {
+  color: var(--ab-red) !important;
+}
+
+.mg-holiday__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid #e4e4e4;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #18181b;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.mg-holiday__close:hover {
+  border-color: #18181b;
+  background: #18181b;
+  color: #ffffff;
+}
+
+.mg-holiday__close:focus-visible,
+.mg-holiday__cta:focus-visible,
+.mg-holiday__link:focus-visible {
+  outline: 2px solid var(--ab-red);
+  outline-offset: 2px;
+}
+
+body.mg-holiday-lock {
+  overflow: hidden;
+}
+
+@media (max-width: 720px) {
+  .mg-holiday {
+    padding: 12px;
+  }
+
+  .mg-holiday__dialog {
+    grid-template-columns: 1fr;
+    width: min(440px, 100%);
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    border-radius: 16px;
+  }
+
+  .mg-holiday__media {
+    min-height: 0;
+    aspect-ratio: 1.55 / 1;
+  }
+
+  .mg-holiday__copy {
+    padding: 24px 20px 22px;
+  }
+
+  .mg-holiday__eyebrow {
+    padding-right: 36px;
+    font-size: 10px;
+  }
+
+  .mg-holiday__title {
+    font-size: 26px;
+  }
+
+  .mg-holiday__text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .mg-holiday__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .mg-holiday__cta {
+    width: 100%;
+    padding: 13px 18px;
+  }
+
+  .mg-holiday__link {
+    text-align: center;
+  }
+
+  .mg-holiday__close {
+    top: 10px;
+    right: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mg-holiday,
+  .mg-holiday__dialog,
+  .mg-holiday__cta,
+  .mg-holiday__link,
+  .mg-holiday__close {
+    transition: none;
+  }
+
+  .mg-holiday__dialog {
+    transform: none;
+  }
+}
