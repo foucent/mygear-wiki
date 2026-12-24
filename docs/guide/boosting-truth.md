@@ -1,12 +1,22 @@
 ---
+title: "Table Tennis Rubber Boosting: Hurricane 3 & Tenergy Guide"
 icon: material/lightbulb-on-outline
 source_url: https://mp.weixin.qq.com/s/Av0frugbsDVge74reKV3Ig
 source_title: "灌与不灌的真相"
 imported: 2026-07-14
-description: "Boosting is not a moral absolute. It is a tool for opening the sponge and adding spring. Whether you need it depends on the rubber family, blade support..."
+description: "Should you boost your table tennis rubber? A guide to boosting Hurricane 3, NEO H3, Tenergy and Dignics — plus unboosted alternatives and lifespan trade-offs."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # The Truth About Boosting (and Not Boosting)
+
+> **Quick answer:** Boost only when your rubber needs it: a high-hardness Hurricane 3 on a low-spring blade is a clear candidate, while a lively blade or softer sheet may play well unboosted. Boosting opens the sponge and adds spring but shortens lifespan; tuner-free mildly tacky hybrids are the low-maintenance alternative. Catalog: Neo Hurricane 3 starts at $21 and Dignics 09C is $73.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 Boosting is not a moral absolute. It is a tool for **opening the sponge** and **adding spring**. Whether you need it depends on the rubber family, blade support, and your ability to punch through.
 
@@ -84,4 +94,18 @@ Many players successfully migrate from boosted Hurricane to:
 | Want low maintenance | Fresh tuner-free / mild-tack outers |
 | Chase max china spin weapon | Boosted Hurricane-class |
 
-Related: [Why Tenergy Before Dignics](why-tenergy-before-dignics.md)
+## Frequently Asked Questions
+
+### Do I need to boost Hurricane 3?
+
+Not always. Unboosted Hurricane 3 or NEO H3 is playable at moderate hardness on a lively blade; boosting mainly softens a walled sponge and adds spring. If the blade already has strong spring and the sponge is not extremely hard, boosting is optional rather than mandatory.
+
+### What are the downsides of boosting?
+
+Boosting usually shortens rubber lifespan, and on Butterfly Tenergy excess boost or oil can accelerate topsheet pilling. The easier an imported energy rubber feels out of the pack, the shorter its peak window tends to be.
+
+### What is an alternative to boosted Hurricane?
+
+Many players move to tuner-free mildly tacky or grippy rubbers, or hybrid sheets such as Dignics 09C and Tibhar K2, which trade some tack for easier speed without a boosting routine.
+
+Related guides: [Why Play Tenergy Before Dignics](/guide/why-tenergy-before-dignics/) · [Hurricane Blue vs Orange Sponge](/guide/hurricane-blue-vs-orange-sponge/) · [Hurricane 3 Multi-Stage Boosting](/guide/hurricane-3-multi-stage-boosting/) · [Rubber Thickness vs Hardness](/guide/choosing-thickness-vs-hardness/) · [Rubber Lifespan & Durability](/guide/rubber-lifespan-and-durability/)

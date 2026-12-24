@@ -1,18 +1,28 @@
 ---
+title: "Xu Xin Blue Label vs Tibhar Felix: Penhold Blade Review"
 icon: material/swap-horizontal
 source_url: https://mp.weixin.qq.com/s/fYL0UyXhqlGRLQtv_SLggw
 source_title: "许昕蓝标 VS 菲利克斯，谁才是直板中的王中王？"
 imported: 2026-08-15
-description: "Xu Xin Blue Label vs Tibhar Felix for penhold — construction, player evaluation keywords by stage, and key conclusions."
+description: "Xu Xin Blue Label vs Tibhar Felix penhold blades compared: outer vs inner fiber, Koto vs Limba, short game, rallies, rubbers and which player suits which."
+updated: "2026-12-25"
 ---
+
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
 # Xu Xin Blue Label vs Tibhar Felix (Penhold)
 
+> **Quick answer:** **Xu Xin Blue Label** is an outer-fiber, stained-Koto blade with deep bottom power and a higher skill threshold; **Tibhar Felix** is an inner-fiber, Limba-faced blade that is easier to play with stable continuity. Pick Blue Label for first-three-shot aggression, Felix for control and long rallies.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+
 <div class="mg-gallery mg-gallery--gear-album" markdown="0">
 
-  <a href="/images/xu-xin-blue-label-vs-tibhar-felix/01.webp"><img src="/images/xu-xin-blue-label-vs-tibhar-felix/01.thumb.webp" data-full-src="/images/xu-xin-blue-label-vs-tibhar-felix/01.webp" srcset="/images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-240.webp 240w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-480.webp 480w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb.webp 720w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 46vw, 480px" alt="Xu Xin Blue Label vs Tibhar Felix comparison photo 1" loading="lazy"></a>
+  <a href="/images/xu-xin-blue-label-vs-tibhar-felix/01.webp"><img src="/images/xu-xin-blue-label-vs-tibhar-felix/01.thumb.webp" data-full-src="/images/xu-xin-blue-label-vs-tibhar-felix/01.webp" srcset="/images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-240.webp 240w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-480.webp 480w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb.webp 720w, /images/xu-xin-blue-label-vs-tibhar-felix/01.thumb-1000.webp 1000w" sizes="(max-width: 759.98px) 46vw, 480px" alt="Xu Xin Blue Label penhold blade with dark Koto face and blue handle" loading="lazy"></a>
 
-  <a href="/images/xu-xin-blue-label-vs-tibhar-felix/02.jpg"><img src="/images/xu-xin-blue-label-vs-tibhar-felix/02.thumb.webp" data-full-src="/images/xu-xin-blue-label-vs-tibhar-felix/02.jpg" srcset="/images/xu-xin-blue-label-vs-tibhar-felix/02.thumb-240.webp 240w, /images/xu-xin-blue-label-vs-tibhar-felix/02.thumb-480.webp 480w, /images/xu-xin-blue-label-vs-tibhar-felix/02.thumb.webp 720w" sizes="(max-width: 759.98px) 46vw, 480px" alt="Xu Xin Blue Label vs Tibhar Felix comparison photo 2" loading="lazy"></a>
+  <a href="/images/xu-xin-blue-label-vs-tibhar-felix/02.jpg"><img src="/images/xu-xin-blue-label-vs-tibhar-felix/02.thumb.webp" data-full-src="/images/xu-xin-blue-label-vs-tibhar-felix/02.jpg" srcset="/images/xu-xin-blue-label-vs-tibhar-felix/02.thumb-240.webp 240w, /images/xu-xin-blue-label-vs-tibhar-felix/02.thumb-480.webp 480w, /images/xu-xin-blue-label-vs-tibhar-felix/02.thumb.webp 720w" sizes="(max-width: 759.98px) 46vw, 480px" alt="Tibhar Felix penhold blade with Limba face and blue-red handle" loading="lazy"></a>
 
 </div>
 
@@ -139,3 +149,21 @@ description: "Xu Xin Blue Label vs Tibhar Felix for penhold — construction, pl
 ---
 
 <div class="mg-compare-src">Data source: based on Chinese table tennis equipment sales reviews and player comments</div>
+
+## Frequently Asked Questions
+
+### What is the difference between Xu Xin Blue Label and Tibhar Felix?
+
+Xu Xin Blue Label is an outer-fiber blade with a stained Koto face and Ayous core; Tibhar Felix is an inner-fiber W968-style blade with a Limba face. Blue Label is crisper and more explosive, while Felix is softer and easier to keep looping.
+
+### Which penhold blade is easier to play?
+
+Felix is easier to play, with stable short-game control and continuous attack. Blue Label has a higher single-stroke threat but a higher skill threshold, especially in the short game.
+
+### Which rubbers suit each blade?
+
+Blue Label pairs best with Chinese tacky rubbers such as Hurricane 3 and Skyline 2. Felix pairs best with non-tacky or micro-tacky rubbers.
+
+---
+
+Related guides: [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Hurricane Blue vs Orange Sponge](/guide/hurricane-blue-vs-orange-sponge/)

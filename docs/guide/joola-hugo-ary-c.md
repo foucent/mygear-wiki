@@ -1,12 +1,22 @@
 ---
+title: "Joola Hugo ARY-C Table Tennis Blade Review: Balance & Power"
 icon: material/star-circle-outline
 source_url: https://mp.weixin.qq.com/s/jDHZT0kFcqJF3KXkMjavzQ
 source_title: "优拉雨果ARY-C：极致的均衡，恰如其分的刚性与暴力"
 imported: 2026-08-05
-description: "Joola Hugo ARY-C blade review — Korean-made inner green aramid-carbon blade, the current racket of Hugo Calderano. Balanced, rigid, and powerful."
+description: "Joola Hugo ARY-C blade review: Korean-made inner green aramid-carbon construction, 6.05 mm thickness, feel, short game, rubbers and who it suits best."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Joola Hugo ARY-C — Ultimate Balance, Right Amount of Rigidity and Violence
+
+> **Quick answer:** Joola Hugo ARY-C is a **Korean-made inner green aramid-carbon** blade with Limba face and Ayous core, 6.05 mm thick and about 92.5 g. It blends rigid short-game control, strong backhand support and steady mid-to-far power; players used to blades under 5.8 mm may need adaptation.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 This blade isn't just a brand flagship — it holds a significant place among this year's new blades from all brands. One reason is the results Brazilian star **Hugo Calderano** has achieved.
 
@@ -14,7 +24,7 @@ This blade isn't just a brand flagship — it holds a significant place among th
 
 His current racket, the **Joola Hugo ARY-C**, has become a talking point for many. In a way, it represents the top standard of Korean manufacturing.
 
-![Joola Hugo ARY-C](../images/joola-hugo-ary-c/01.webp)
+![Joola Hugo ARY-C blade with red rubber sheet and green-yellow handle](../images/joola-hugo-ary-c/01.webp)
 
 ## The Basics
 
@@ -30,7 +40,7 @@ Measured thickness: ARY-C **6.05mm**, Golden Waldner 5.93mm, Ola Hybrid Carbon 5
 
 In the grip, the ARY-C feels the fullest and likely the most rigid of the three. The handle color scheme references the Brazilian flag.
 
-![Joola Hugo ARY-C](../images/joola-hugo-ary-c/02.webp)
+![Joola Hugo ARY-C blade on a digital scale showing Limba face and green handle](../images/joola-hugo-ary-c/02.webp)
 
 In feel, the ARY-C is like a faster, higher-dwelling, slightly harder-to-transparent Golden Waldner; or a hybrid of the Ovtcharov ALC and the Ola Hybrid Carbon.
 
@@ -46,7 +56,7 @@ From these numbers you'd guess it has some power threshold. But even if that's t
 
 **Receiving and backhand loop:** you can bite the ball and produce more spin than expected on the backhand flip. Whether flipping or looping, you instantly feel supported by the blade. Opponents report the incoming rotation is really strong. That is, with low-to-mid power strokes you get great spin quality.
 
-![Joola Hugo ARY-C](../images/joola-hugo-ary-c/03.webp)
+![Joola Hugo ARY-C blade inside its green and blue presentation box](../images/joola-hugo-ary-c/03.webp)
 
 **Backhand and forehand attack/defense:** the compact backhand motion gets good speed. On the forehand, with a large swing it's not easy to hit through fully — but even so, its speed feels better than a typical inner ALC blade. Similar to the Ovtcharov ALC, it plays both drive and loop. When looping with power it's not easily penetrated but speed is good; when spinning, it spins a bit more than expected.
 
@@ -54,7 +64,7 @@ The backhand has strong support and rigidity. Blocking with borrowed power is ea
 
 **Mid-to-long distance:** the support and stamina remain strong. When you step back, the rigidity and rebound are enough that the blade doesn't feel hollow — it holds power steadily, and actually feels easier at mid-far range.
 
-![Joola Hugo ARY-C](../images/joola-hugo-ary-c/04.webp)
+![Joola Hugo ARY-C handle close-up showing layered wood and triangular badge](../images/joola-hugo-ary-c/04.webp)
 
 ## Verdict
 
@@ -64,6 +74,20 @@ The only real criticism: players used to thin blades (under 5.8mm) may need some
 
 Even if you can't fully penetrate it, with the right rubber (pay attention to the rubber's transparency/through-feel), its controllability and mid-power threat are already excellent. Above mid power, don't doubt its ball quality. After all, this is the hand blade of Hugo — the ambassador of violent aesthetics. A genuine benchmark product!
 
-!!! tip "Related"
+---
 
-    Fiber placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Live USD references: [Blades](../popular-gear.md).
+## Frequently Asked Questions
+
+### What is the Joola Hugo ARY-C made of?
+
+It is Korean-made with a Limba face, Ayous reinforcement, green aramid-carbon fiber and an Ayous core. It measures 6.05 mm thick with a head around 159×152 mm and a measured weight of 92.5 g.
+
+### How does the Joola Hugo ARY-C play in the short game?
+
+The blade body is rigid rather than spongy, so short pushes and flicks stay very low and controllable. With a micro-tacky rubber it does not demand much technique for short-game control.
+
+### Who is the Joola Hugo ARY-C for?
+
+It suits players who want a balanced inner green-carbon blade with strong backhand support, stable short game and steady mid-to-far-distance power. Players used to blades under 5.8 mm may need time to adapt to its 6.05 mm thickness.
+
+Related guides: [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Blades on Popular Gear](/popular-gear/)

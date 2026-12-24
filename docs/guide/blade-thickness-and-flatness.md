@@ -1,14 +1,22 @@
 ---
 icon: material/ruler
 title: "Table Tennis Blade Thickness & Flatness Guide | MyGear.Top"
-description: "How blade thickness changes penetration, spin and speed — measured figures for the Harimoto ALC, W968 and Stiga CL, plus what blade flatness means for consistency."
-updated: "2026-09-13"
+description: "How blade thickness changes penetration, spin and speed — measured figures for Harimoto ALC, W968 and Stiga CL, plus what blade flatness means for consistency."
+updated: "2026-12-25"
 source_url: https://mp.weixin.qq.com/s/al1qdKvuUYyPZe6YxN7wRw
 source_title: "聊聊球板的厚度"
 imported: 2026-09-13
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Blade Thickness — Penetration, Spin vs. Speed, and Flatness
+
+> **Quick answer:** Choose thickness by whether you can **hit through it**: thicker blades (Harimoto ALC 6.0 mm, Ovtcharov ALC 6.2 mm) are firmer on block and borrowed pace, while thinner blades add spin more easily. Measure **flatness** at several points too — uniform rebound matters more as your level rises. Catalog examples: Harimoto Innerforce ALC is $130 and Ovtcharov Innerforce ALC is $149.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 When it comes to **blade thickness**, there are really only two questions to consider. One is whether you can hit through it. The other is the trade-off between spin and speed.
 
@@ -111,7 +119,7 @@ For players at a lower level, who often can't even penetrate their rubbers, the 
   </div>
   <div class="mg-cta-card__actions">
     <a class="mg-home-hero__btn mg-home-hero__btn--primary" href="https://wa.me/8618627156285?text=Hello%2C%20I%27d%20like%20help%20picking%20a%20blade%20thickness.%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A">Request a quote on WhatsApp</a>
-    <a class="mg-cta-card__outline" href="/blades/">Live price table</a>
+    <a class="mg-cta-card__outline" href="/popular-gear/?type=blade">Live price table</a>
   </div>
 </div>
 
@@ -119,8 +127,22 @@ For players at a lower level, who often can't even penetrate their rubbers, the 
 
 For live USD pricing on the blades mentioned here, see the [Blades price list](../popular-gear.md). We ship worldwide — see [How to Order](../order.md).
 
-!!! tip "Related"
-
-    Blade structure: [How to Choose a Blade: All-Wood, Outer & Inner Fiber](../guide/choosing-blade-structure.md). Fibre placement: [Outer vs Inner Fiber](../guide/outer-vs-inner-fiber.md). Rubber thickness and hardness: [Rubber Thickness vs Hardness](../guide/choosing-thickness-vs-hardness.md).
-
 <p class="mg-src-note">The content above is my personal opinion. If you spot an error or have a better suggestion, feel free to <a href="https://wa.me/8618627156285">message me on WhatsApp</a> — let's share better content with everyone together.</p>
+
+---
+
+## Frequently Asked Questions
+
+### Does a thicker blade give more speed or more spin?
+
+A thicker blade is generally faster for blocking and redirecting borrowed pace, but it is harder to penetrate and adds spin less easily. A thinner blade deforms more readily and helps spin generation, so choose by whether speed or spin is your priority.
+
+### What is blade flatness and why does it matter?
+
+Flatness is how consistent the blade thickness is across the face; it is normally measured at several points and averaged. Better flatness gives more uniform rebound and sweet-spot feedback, which raises margin for error, especially for higher-level players.
+
+### How much thickness variation is normal?
+
+Around 0.2 mm variation across a face is common on less expensive blades. Butterfly player-spec blades can hold variation around 0.03 mm, and the Zhang Jike Super ZLC 70th Anniversary limited edition measured very consistent.
+
+Related guides: [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [Rubber Thickness vs Hardness](/guide/choosing-thickness-vs-hardness/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/)

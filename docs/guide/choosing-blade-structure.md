@@ -1,11 +1,21 @@
 ---
+title: "Table Tennis Blade Guide: All-Wood, Outer or Inner Fiber"
 icon: material/layers-triple-outline
 source_title: "乒乓球底板怎么选？内置、外置与纯木三大类型深度解析"
 imported: 2026-08-26
-description: "How to choose a table tennis blade: the three mainstream structures — all-wood, outer fiber, and inner fiber — and how each one shapes feel, speed, spin, and the player it suits."
+description: "Compare all-wood, outer-fiber and inner-fiber table tennis blades — how each structure shapes feel, speed, spin, control and the players it suits best."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # How to Choose a Blade: All-Wood, Outer Fiber, and Inner Fiber
+
+> **Quick answer:** Choose structure by **how you create pace**: all-wood rewards fundamentals and control; outer fiber ([Viscaria](/gear/viscaria/) $133, [Fan Zhendong ALC](/gear/fan-zhendong-alc/) $159) gives earlier spring and first speed; inner fiber ([Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) $130, [DHS W968](/gear/dhs/) $352) gives more hold and spin when you swing through.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 When choosing table tennis equipment, the blade is the core component that decides your playing style and technical ceiling. Under ITTF rules, at least **85% of a legal blade must be natural wood**; the remaining 15% may be carbon, aramid, glass fiber, or other reinforcing materials. This rule gives rise to the three mainstream structures, classified by where the fiber layer sits: fiber **above** the strength ply (**outer**), fiber **below** the strength ply / above the core (**inner**), and **all-wood** with no fiber at all.
 
@@ -47,3 +57,21 @@ The inner-fiber construction is *"face ply — strength ply — fiber layer — 
 Flagship examples like **DHS W968** and **Butterfly Tomokazu Harimoto SZLC** are built precisely for the modern two-wing looping game. But that high-end performance comes with a real threshold: with insufficient power the fiber *"sleeps"* and the blade feels soft and sluggish; in passive blocking, if your power control is slightly off, light contact nets the ball (fiber not engaged) while heavy contact sends it long (fiber over-rebounds) — a narrow window of forgiveness.
 
 So inner-fiber blades demand **excellent body coordination, weight transfer, and consistent power delivery**, and best suit advancing-to-pro players who already own a complete looping technique and want high-quality rallies and mid-to-long range dominance.
+
+## Frequently Asked Questions
+
+### What are the three main table tennis blade structures?
+
+All-wood blades use no fiber; outer-fiber blades place carbon or other fiber directly under the face ply; inner-fiber blades place the fiber deeper, next to the core. ITTF rules require a legal blade to be at least 85% natural wood.
+
+### Which blade structure suits a beginner?
+
+All-wood blades are the ideal fit for beginners building muscle memory and for players refining short-game control, because feedback is linear and mistakes are not amplified. Advancing players also often consider inner fiber plus kiri for close-to-mid-table control.
+
+### Do inner-fiber blades lack speed?
+
+No. Inner-fiber blades feel closer to all-wood at light force, then release stored energy when you swing through the ball. Hitting the fiber's window demands good coordination, weight transfer and consistent power delivery, so they best suit advancing-to-pro loopers.
+
+---
+
+Related guides: [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Butterfly Viscaria Review](/gear/viscaria/) · [Fan Zhendong ALC Review](/gear/fan-zhendong-alc/)

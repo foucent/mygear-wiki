@@ -1,12 +1,22 @@
 ---
+title: "Why Play Tenergy Before Dignics? A Staged Upgrade Guide"
 icon: material/stairs
 source_url: https://mp.weixin.qq.com/s/6k_ctB0egpT4OZIFhvLvUw
 source_title: "每周乒器观察 222：既然Dignics是必然终点，为什么还要打Tenergy"
 imported: 2026-07-14
-description: "Many Butterfly stars eventually land on Dignics—yet most of them still pass through Tenergy first. That is not wasted time. For a lot of players, Tenerg..."
+description: "Why many Butterfly pros pass through Tenergy before Dignics, how Harimoto and Tojo Hayato made the switch, and when your stroke is truly ready for Dignics."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Why Play Tenergy Before Dignics?
+
+> **Quick answer:** **Tenergy is the friendlier step before Dignics**: more catapult and less force demanded, while Dignics grips better at small force but is harder to drive through. Switch only when your impact share and timing can open the sponge. Catalog: [Tenergy 05](/gear/tenergy-05/) $68, [Dignics 05](/gear/dignics-05/) $68, [Dignics 09C](/gear/dignics-09c/) $73.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 Many Butterfly stars eventually land on **Dignics**—yet most of them still pass through **Tenergy** first. That is not wasted time. For a lot of players, Tenergy is the stage where the stroke learns to punch through before a harder D-series sheet pays off.
 
@@ -73,4 +83,18 @@ A personal parallel: years ago **T80** on BH felt tough and slow; years later it
 
 Also worth watching in the same period: Tibhar’s Japan push—**Hao Shuai** on **MK Carbon + K3 PRO**, **Wu Junseong** moving from outer ALC special + D09c toward outer ALC special + **K3 PRO** after joining Tibhar. Brands follow “effective” ambassadors; gear paths still follow what the player can actually open.
 
-Related: [Boosting Truth](boosting-truth.md)
+## Frequently Asked Questions
+
+### Why do players use Tenergy before Dignics?
+
+Dignics grips better at small force but is harder to drive through, while Tenergy's catapult is friendlier and less force-demanding. Tenergy is a stage where the stroke learns to punch through before a harder D-series sheet pays off.
+
+### How did Harimoto Tomokazu move to Dignics?
+
+From 2018 to now he moved from both T05 to T05/D05, then both D05, then D05 on a Harimoto SALC: a staged migration rather than a one-step switch.
+
+### When should I switch from Tenergy to Dignics?
+
+Switch when your impact share and timing can open the sponge. Build through usable Tenergy, then a mixed setup, then full Dignics once the stroke is ready rather than demanding peak D-series performance too early.
+
+Related guides: [Boosting Truth](/guide/boosting-truth/) · [Rubber Lifespan & Durability](/guide/rubber-lifespan-and-durability/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Dignics 09C Review](/gear/dignics-09c/) · [Tenergy 05 Review](/gear/tenergy-05/)

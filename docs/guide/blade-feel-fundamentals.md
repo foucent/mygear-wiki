@@ -1,10 +1,20 @@
 ---
+title: "Amateur Blade Buying Guide: Elasticity, Hardness & Core"
 icon: material/hand-back-left-outline
-description: "This is a practical buying guide for recreational players. When you choose a blade, start with three feel fundamentals: elasticity, hardness, and core w..."
+description: "A practical table tennis blade buying guide for recreational players: understand elasticity, hardness, core wood (kiri vs ayous) and clear fiber placement."
 imported: 2026-07-22
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Amateur Blade Buying Guide: Elasticity, Hardness, and Core
+
+> **Quick answer:** Start with **elasticity, hardness and core wood** rather than brand. Beginners usually control better with lower rebound; kiri cores play linearly near the table while ayous adds mid-distance power. A strong modern amateur direction is inner fiber + kiri — Catalog examples include [Butterfly Viscaria](/gear/viscaria/) at $133 and [DHS W968](/gear/dhs/) at $352.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 This is a practical buying guide for recreational players. When you choose a blade, start with three feel fundamentals: **elasticity**, **hardness**, and **core wood**. Get those right, and brand, weight, and rubber pairing become much easier to decide.
 
@@ -117,3 +127,21 @@ If you choose an inner-fiber + kiri blade, give yourself one court reminder:
 > **Stay close. Don’t drift back.**
 
 Play to the blade’s distance window, and the setup will feel far more capable than it does from deep off the table.
+
+## Frequently Asked Questions
+
+### What are the three feel fundamentals when buying a blade?
+
+Elasticity, hardness and core wood. Get those right first, and brand, weight and rubber pairing become much easier to decide.
+
+### Should beginners avoid fast, springy blades?
+
+Yes, a lower-rebound setup is usually easier to control while strokes are forming. Coaches often use older rubbers, lower sponge hardness and no boosting to keep elasticity down for new players.
+
+### Is kiri or ayous better for an amateur blade?
+
+Kiri plays more naturally near the table with linear feedback, while ayous suits mid-distance play with more power amplification. Inner fiber plus kiri is a strong modern beginner direction if most of your play is close-to-mid table.
+
+---
+
+Related guides: [Blade Performance Metrics](/guide/blade-performance-metrics/) · [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/)

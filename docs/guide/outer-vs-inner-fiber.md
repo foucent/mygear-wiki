@@ -1,12 +1,22 @@
 ---
+title: "Outer vs Inner Fiber Table Tennis Blades: Which One Fits?"
 icon: material/layers
 source_url: https://mp.weixin.qq.com/s/xMwxUcglOtcADd555oWMUw
 source_title: "外置和内置如何选择，简单告诉你"
 imported: 2026-07-20
-description: "Under ITTF rules, a blade must be at least 85% wood. The remaining materials are usually specialty fibers. The popular layout is 5+2: five wood plies pl..."
+description: "Outer vs inner fiber table tennis blades explained: fiber placement, speed, dwell, spin, control, face wood and thickness — and how to choose your next blade."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Outer vs Inner Fiber
+
+> **Quick answer:** **Outer fiber** engages early for snappier first speed; **inner fiber** sits near the core for a more wood-like feel, easier hold and spin. Face wood and thickness can blur the difference, so match the blade to how you create pace. Catalog: Viscaria $133, Harimoto Innerforce ALC $130, DHS W968 $352.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 Under ITTF rules, a blade must be at least **85% wood**. The remaining materials are usually specialty fibers. The popular layout is **5+2**: five wood plies plus two fiber layers. Where those fibers sit decides whether the blade is **outer** or **inner**.
 
@@ -79,3 +89,21 @@ Factories usually balance fiber aggression with thickness. Boll **ZLC** was once
 1. Outer = fiber closer to the face → earlier spring, more first-speed.  
 2. Inner = fiber deeper → more wood feel until you hit through; easier control/spin for many players.  
 3. Face wood, core, and thickness can make an “inner” play fast—or an “outer” play more hold-friendly. Match the layout to **how you create pace**, not only to the fiber sticker.
+
+## Frequently Asked Questions
+
+### What is the difference between outer and inner fiber blades?
+
+Outer fiber places the fiber directly under the face ply, so it engages early for snappier rebound and first speed. Inner fiber sits on both sides of the core, so light contact feels more all-wood with easier hold, spin and arc shaping.
+
+### Why do many top players choose inner fiber blades?
+
+Plastic-ball rallies reward multi-ball control, holding the ball and shaping the arc. Inner-fiber blades stay softer at mid force and are easier to steer, which is why many national-team setups favor them.
+
+### Can an inner fiber blade still feel fast?
+
+Yes. Face wood, core and thickness matter: same inner KLC with Koto (N301) feels firmer and faster than with Limba (W968), and a thick inner blank such as 6.2 mm Harimoto SZLC can approach outer speed.
+
+---
+
+Related guides: [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [Harimoto SZLC vs SALC](/guide/harimoto-szlc-vs-salc/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/)

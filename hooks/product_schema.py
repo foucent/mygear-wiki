@@ -314,9 +314,22 @@ def on_page_context(context, page, config, nav):
 
     if page.url.startswith("guide/"):
         slug = page.url[len("guide/"):-1]
-        if slug not in ARTICLES or not page.meta.get("description"):
+        if not page.meta.get("description"):
             return
-        headline, img = ARTICLES[slug]
+        headline, img = ARTICLES.get(slug, (None, None))
+        if not headline:
+            h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page.content, re.S)
+            headline = _text(h1.group(1)) if h1 else None
+        if not img:
+            first_img = re.search(r'<img[^>]*src="([^"]+)"', page.content)
+            if first_img:
+                src = first_img.group(1).strip()
+                if src.startswith("/"):
+                    src = src[1:]
+                if not src.startswith("http"):
+                    img = src
+        if not headline:
+            return
         publisher = {"@type": "Organization", "name": config["site_name"],
                      "url": site}
         ld = {

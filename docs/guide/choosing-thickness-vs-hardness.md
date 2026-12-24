@@ -1,12 +1,22 @@
 ---
+title: "Rubber Thickness vs Hardness: 39° vs 40° Hurricane 3 Guide"
 icon: material/ruler
 source_url: https://mygear.top/how-to-choose-rubber-thickness-and-hardness/
 source_title: "How to Choose Rubber Thickness and Hardness"
 imported: 2026-07-14
-description: "This guide uses the Hurricane 3 series as examples. Classic provincial Hurricane setup question: you’re on 39° / 2.1 mm and want more power—do you go 40..."
+description: "Hurricane 3 39°/2.1 mm vs 40°/2.1 mm or 39°/2.15 mm — what changes when you raise rubber hardness or sponge thickness, and which step suits your game."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Rubber Thickness vs Hardness
+
+> **Quick answer:** For more power from 39°/2.1 mm, raising hardness to **40°/2.1 mm** gives a stiffer, higher-ceiling response; raising thickness to **39°/2.15 mm** keeps the feel and adds dwell. Pros often stay at 2.1 mm and climb hardness to stay under the 4.0 mm limit. Catalog: Neo Hurricane 3 starts at $21 and Provincial Blue is $33.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 This guide uses the **Hurricane 3** series as examples. Classic provincial Hurricane setup question: you’re on **39° / 2.1 mm** and want more power—do you go **40° / 2.1 mm** or **39° / 2.15 mm**?
 
@@ -52,4 +62,18 @@ Same hardness, thicker sponge.
 - Want **more power / stronger support**, and you trust your stroke force → **40° / 2.1 mm**
 - Want to **keep dwell and feel**, but 2.1 mm bottoms out too soon → **39° / 2.15 mm**
 
-Related: [Hurricane Blue vs Orange Sponge](hurricane-blue-vs-orange-sponge.md) · [Boosting Truth](boosting-truth.md) · [Hurricane 3 Multi-Stage Boosting](../guide/hurricane-3-multi-stage-boosting.md)
+## Frequently Asked Questions
+
+### Should I increase rubber hardness or sponge thickness for more power?
+
+Raising hardness to 40° at 2.1 mm gives a stiffer, more direct feel and a higher power ceiling if you can compress the sponge. Raising thickness to 2.15 mm at 39° keeps the rated hardness and adds slightly more dwell and cushion, but can feel less transparent.
+
+### Why do pros often choose harder rubber instead of thicker sponge?
+
+ITTF rules require topsheet, sponge, glue and booster to stay within 4.0 mm. A 2.15 mm sponge with thick glue and booster can fail a thickness check, so many pros stay at 2.1 mm and raise hardness to 41° or 42° instead.
+
+### Which change suits which player?
+
+Choose 40° / 2.1 mm if you want more power and trust your stroke force. Choose 39° / 2.15 mm if you want to keep the original dwell and feel but 2.1 mm bottoms out too soon on heavy loops.
+
+Related guides: [Hurricane Blue vs Orange Sponge](/guide/hurricane-blue-vs-orange-sponge/) · [Boosting Truth](/guide/boosting-truth/) · [Hurricane 3 Multi-Stage Boosting](/guide/hurricane-3-multi-stage-boosting/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/)

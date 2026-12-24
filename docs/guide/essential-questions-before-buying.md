@@ -1,12 +1,22 @@
 ---
+title: "Buying a Table Tennis Blade: 6 Questions Before You Buy"
 icon: material/comment-question-outline
 source_url: https://mp.weixin.qq.com/s/uqxz3iIhdzdJtUgf5ks1nA
 source_title: "买一块底板，需要关注的几个基础问题"
 imported: 2026-07-14
-description: "A beginner-friendly checklist. Before you chase brand names, check these six basics: weight, balance, blade face size, thickness, outer ply, and constru..."
+description: "Before buying a table tennis blade, check six basics: weight, balance, blade face size, thickness, outer ply and construction — a beginner-friendly checklist."
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Essential Questions Before Buying a Blade
+
+> **Quick answer:** Before buying, check **weight, balance, face size, thickness, outer ply and construction**. Common comfort targets are about 85 g for penhold and 90 g for shakehand; larger faces add hold and power but feel heavier. Pick a well-documented structure first — Catalog examples include [Viscaria](/gear/viscaria/) at $133 and [Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) at $130.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 A beginner-friendly checklist. Before you chase brand names, check these six basics: **weight**, **balance**, **blade face size**, **thickness**, **outer ply**, and **construction**.
 
@@ -130,3 +140,21 @@ Before you click buy:
 6. Construction is a common, well-documented type?
 
 For the next layer—speed, spin, control, power, and reserve power—see [Blade Performance Metrics](blade-performance-metrics.md). For elasticity, hardness, and core wood, see [Blade Feel Fundamentals](blade-feel-fundamentals.md).
+
+## Frequently Asked Questions
+
+### What weight should a beginner's table tennis blade be?
+
+A common comfortable range is around 85 g for penhold and 90 g for shakehand, with the final weight after rubbers mattering most. Published brand weights are averages, so choose the individual blade that feels right for you.
+
+### How do blade face size and balance affect play?
+
+Smaller faces around 157×150 mm feel lighter in the hand, while larger faces improve ball hold and reserve power at the cost of swing load. More head-forward balance adds attack power but tires the arm faster.
+
+### Which blade construction is easiest for beginners?
+
+Popular, well-documented structures are easier to adapt to: all-wood 5-ply or 7-ply for control and spin, outer ALC for backhand speed, and inner KLC for longer dwell and forehand arcs. Pick a common structure first for more community feedback and easier rubber pairing.
+
+---
+
+Related guides: [Blade Performance Metrics](/guide/blade-performance-metrics/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [How to Choose a Blade Structure](/guide/choosing-blade-structure/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/)

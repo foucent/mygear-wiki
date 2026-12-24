@@ -1,10 +1,20 @@
 ---
+title: "Table Tennis Blade Performance Metrics: Speed, Spin & Feel"
 icon: material/chart-bar
-description: "When you shop for a blade, brand and looks matter less than the playing qualities underneath. Beyond elasticity, hardness, and core wood, these six metr..."
+description: "Understand six table tennis blade performance metrics — speed, spin, control, hitting feel, power and reserve power — and match them to your level and style."
 imported: 2026-07-22
+updated: "2026-12-25"
 ---
 
+<div class="mg-mylure-style" hidden></div>
+
+<p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
+
 # Blade Performance Metrics
+
+> **Quick answer:** Judge a blade on **six metrics**: speed, spin, control, hitting feel, power and reserve power (dijin). Match them to your level and playing distance instead of buying the fastest blade on paper; learners need control, while off-table loopers need reserve power.
+>
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
 
 When you shop for a blade, brand and looks matter less than the playing qualities underneath. Beyond [elasticity, hardness, and core wood](blade-feel-fundamentals.md), these six metrics usually decide whether a blade fits your level and style.
 
@@ -101,3 +111,21 @@ Do not shop by one number alone. Match the metric set to your situation:
 | Forced off the table often | Reserve power, higher power ceiling |
 
 A good blade is rarely the “fastest” or “spiniest” on paper. It is the one whose speed, spin, control, feel, power, and reserve power stay balanced for *your* force range and distance from the table.
+
+## Frequently Asked Questions
+
+### What do speed, spin and control mean on a blade?
+
+Speed is the first kick off the blade and how short the dwell feels; spin is the result of blade deformation plus rubber grip; control measures how manageable the blade is on small-force shots such as pushes, soft blocks and touch play.
+
+### What is reserve power (dijin)?
+
+Reserve power is how well a blade still performs when you are forced mid-to-far from the table. A blade with strong reserve power keeps decent speed and threat on loops and counters instead of feeling empty once you drift back.
+
+### Should I choose the fastest blade I can afford?
+
+No. Match the metric set to your level and distance: learning fundamentals prioritise control and moderate speed, while forced off-table play needs more reserve power. A balanced blade for your force range usually beats the fastest or spiniest on paper.
+
+---
+
+Related guides: [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [Blade Thickness & Flatness](/guide/blade-thickness-and-flatness/) · [Essential Questions Before Buying](/guide/essential-questions-before-buying/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/)
