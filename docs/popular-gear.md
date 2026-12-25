@@ -1,5 +1,6 @@
 ---
 title: "Popular"
+icon: material/fire
 description: "Blades, rubbers and add-ons in one shelf — the gear this shop keeps coming back to, with USD prices and WhatsApp checkout."
 hide:
   - toc

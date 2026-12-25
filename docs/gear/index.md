@@ -1,5 +1,6 @@
 ---
 title: "Gear Catalog (Beta)"
+icon: material/shopping-outline
 description: "A wider shelf of table tennis gear — blades, rubbers, accessories and collectibles, priced in USD with WhatsApp checkout."
 hide:
   - toc
@@ -739,10 +740,10 @@ hide:
       <td>Stiga Infinity VPS V</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5-golden.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5-golden.jpg" alt="DHS Hurricane Long 5 Golden" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5 Golden</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$139</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="stiga">
       <td><img src="/images/gear-library-tt11/tt11-stiga-nostalgic-vii.jpg" data-full-src="/images/gear-library-tt11/tt11-stiga-nostalgic-vii.jpg" alt="Stiga Nostalgic VII" loading="lazy" decoding="async"></td>
@@ -1163,10 +1164,10 @@ hide:
       <td>Stiga Offensive Classic</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5h.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5h.jpg" alt="DHS Hurricane Long 5H" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5H</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$112</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="stiga">
       <td><img src="/images/gear-library-tt11/tt11-39024-stiga-cybershape-allround-classic-cwt-truls-edition.jpg" data-full-src="/images/gear-library-tt11/tt11-39024-stiga-cybershape-allround-classic-cwt-truls-edition.jpg" alt="Stiga Cybershape Allround Classic CWT Truls Edition" loading="lazy" decoding="async"></td>
@@ -1292,10 +1293,10 @@ hide:
       <td>Stiga Aura Hybrid Carbon Cybershape</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-long-3.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-long-3.jpg" alt="DHS Hurricane Long 3" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 3</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$110</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="victas">
       <td><img src="/images/gear-library-tt11/tt11-tsp-black-balsa-7-0.jpg" data-full-src="/images/gear-library-tt11/tt11-tsp-black-balsa-7-0.jpg" alt="Victas Black Balsa 7.0" loading="lazy" decoding="async"></td>
@@ -2053,10 +2054,10 @@ hide:
       <td>Donic Appelgren Allplay Senso V1</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5a.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5a.jpg" alt="DHS Hurricane Long 5A" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5A</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$112</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="xiom">
       <td><img src="/images/gear-library-tt11/tt11-xiom-hayabusa-arx.jpg" data-full-src="/images/gear-library-tt11/tt11-xiom-hayabusa-arx.jpg" alt="Xiom Hayabusa ARX" loading="lazy" decoding="async"></td>
@@ -2472,10 +2473,10 @@ hide:
       <td>Stiga Carbonado 145</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-ask-price="1" data-category="dhs">
+<tr data-type="blade" data-popular="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5-light.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-long-5-light.jpg" alt="DHS Hurricane Long 5 Light" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane Long 5 Light</td>
-      <td style="text-align:right"></td>
+      <td style="text-align:right">$106</td>
     </tr>
 <tr data-type="blade" data-ask-price="1" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-301t.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-301t.jpg" alt="DHS Hurricane 301T" loading="lazy" decoding="async"></td>
