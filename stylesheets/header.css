@@ -346,3 +346,67 @@
     font-size: 17px;
   }
 }
+
+/* ---------- mobile navigation stacking + scroll lock ----------
+
+   Scale (low -> high):
+     header 40 / sticky page toolbar 30 / floating buttons 80-90
+     nav backdrop 200 / nav drawer 210
+     modal overlays 1000+ / lightbox 10000
+
+   Material ships both .md-sidebar--primary and .md-overlay at z-index 5,
+   which puts them below the Gear page's sticky .gl-toolbar (30) and the
+   floating cart/WhatsApp stack (80/90). Raising both here keeps page controls
+   from painting through the open drawer, and putting the backdrop above the
+   static header prevents a bright header band from peeking through. */
+
+.md-header {
+  position: relative;
+  z-index: 40;
+}
+
+/* Material only styles .md-overlay inside its mobile breakpoint; keep these
+   overrides there too, or the empty label becomes a full-screen blocker on
+   desktop. */
+@media screen and (max-width: 76.234375em) {
+  .md-overlay {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 200 !important;
+  }
+
+  .md-sidebar--primary {
+    z-index: 210 !important;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    overflow-y: auto !important;
+    height: 100% !important;
+    max-height: 100%;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
+  /* Let the primary nav grow with its links (instead of fixed 100%) so a
+     short viewport's overflow is what the scrollwrap scrolls. */
+  .md-sidebar--primary .md-nav--primary {
+    height: auto !important;
+    min-height: 100%;
+    overflow-y: visible;
+  }
+}
+
+/* Lock the page beneath an open drawer (the checkbox lives inside <body>). */
+html:has(#__drawer:checked),
+body:has(#__drawer:checked) {
+  overflow: hidden !important;
+}
+
+/* Keep floating shop controls out of the open drawer's visual stack. */
+body:has(#__drawer:checked) .mg-float-stack,
+body:has(#__drawer:checked) .mg-wa-float {
+  visibility: hidden;
+}
