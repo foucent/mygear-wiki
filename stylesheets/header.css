@@ -11,13 +11,11 @@
    Two deliberate departures from the AceBase original:
 
    - The header is static rather than sticky, as it is there.
-   - The nav row is allowed to wrap at every width, and steps its type size
-     down. AceBase's seven CJK labels span ~727px of the 920px column; these
-     eight English labels at 28px/900 uppercase span roughly 1380px plus
-     7 × 16px of gap, which is most of a second line. Wrapping centred beats
-     both alternatives — a row sliced off at the right edge, or a horizontal
-     scrollbar — and it keeps every label whole. Measured, not estimated: the
-     acceptance check is scrollWidth <= clientWidth on .ab-mainnav__list.
+   - The desktop nav keeps all nine English labels on one centred row at
+     28px/900 with a 10px column gap; below 76.25em the row is replaced by
+     the drawer menu, so narrower screens never depend on wrapping. The
+     acceptance check is nine links sharing one y position and
+     scrollWidth <= clientWidth on .ab-mainnav__list.
    ============================================================ */
 
 .md-header {
@@ -247,10 +245,10 @@
 
 .ab-mainnav__list {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: baseline;
   justify-content: center;
-  gap: 6px 16px;
+  gap: 6px 10px;
   margin: 0;
   padding: 0.75rem 0 0;
   list-style: none;
@@ -293,9 +291,7 @@
   }
 }
 
-/* Eight English labels never fit on one 920px row at 28px, so the wrap is the
-   resting state, not a fallback — these steps only keep the second line from
-   growing taller than the first. */
+/* Breakpoint steps for the desktop row (the drawer takes over below 76.25em). */
 @media screen and (max-width: 1200px) {
   .ab-mainnav__link {
     font-size: 24px;
