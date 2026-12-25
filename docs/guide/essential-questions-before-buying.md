@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Before buying, check **weight, balance, face size, thickness, outer ply and construction**. Common comfort targets are about 85 g for penhold and 90 g for shakehand; larger faces add hold and power but feel heavier. Pick a well-documented structure first — Catalog examples include [Viscaria](/gear/viscaria/) at $133 and [Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) at $130.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 A beginner-friendly checklist. Before you chase brand names, check these six basics: **weight**, **balance**, **blade face size**, **thickness**, **outer ply**, and **construction**.
 

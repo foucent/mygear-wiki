@@ -99,7 +99,7 @@ hide:
      carrying the answers. The sourcing steps moved off the card (they still
      live on /order/, linked in the aside).
      docs/javascripts/racket-advisor.js is the questions, the rules and the
-     prices; its numbers mirror docs/catalog.md and must move when they do.
+     prices; its numbers mirror docs/gear/index.md and must move when they do.
 
      The same day, second turn (user: 「将这部分去掉，将下面这部分替代它的
      位置」): the hero itself went — headline, meta line, the link box, Get
@@ -253,7 +253,7 @@ hide:
             </div>
           </div>
           <div class="actions">
-            <a class="btn-primary" id="resLink" href="/catalog/" target="_blank" rel="noopener">Browse Matching Setups on MyGear →</a>
+            <a class="btn-primary" id="resLink" href="/gear/" target="_blank" rel="noopener">Browse Matching Setups on MyGear →</a>
             <a class="btn-secondary" id="resAdviceLink" href="https://wa.me/8618627156285" target="_blank" rel="noopener">Recommend specific blades &amp; rubbers on WhatsApp →</a>
             <button class="btn-reset" type="button" id="resetBtn">Change answers</button>
           </div>
@@ -274,7 +274,7 @@ hide:
        /blades/ to /popular-gear/ without the filter; now the banner skips
        the draft page altogether. -->
   <!-- 2026-12-09 (user: 「将 https://mygear.top/add-ons/ 的商品移至
-       https://mygear.top/catalog/，删除 add-ons目录」): /add-ons/ is gone,
+       https://mygear.top/gear/，删除 add-ons目录」): /add-ons/ is gone,
        and its cards are add-on rows in the Catalog. The fifth banner keeps its
        label — the Catalog's Type filter still calls the category Add-ons — and
        opens /popular-gear/?type=add-on (2026-12-09 follow-up: 「rubbers 和
@@ -583,7 +583,7 @@ hide:
       <p class="mg-holiday__text" id="mg-holiday-copy">Place any order of any amount between Christmas and New Year, and I will include a free box of DHS 3-star table tennis balls in your parcel.</p>
       <p class="mg-holiday__note">Any order value · No minimum spend</p>
       <div class="mg-holiday__actions">
-        <a class="mg-holiday__cta" href="/catalog/">Browse the catalog <span aria-hidden="true">&rarr;</span></a>
+        <a class="mg-holiday__cta" href="/gear/">Browse the catalog <span aria-hidden="true">&rarr;</span></a>
         <a class="mg-holiday__link" href="https://wa.me/8618627156285?text=Hi%2C%20I%27d%20like%20to%20order%20with%20the%20Christmas%20%E2%80%93%20New%20Year%20offer%20(free%20DHS%203-star%20balls).%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A" target="_blank" rel="noopener noreferrer">or ask on WhatsApp</a>
       </div>
     </div>

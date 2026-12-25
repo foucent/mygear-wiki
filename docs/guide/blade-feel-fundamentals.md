@@ -14,7 +14,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Start with **elasticity, hardness and core wood** rather than brand. Beginners usually control better with lower rebound; kiri cores play linearly near the table while ayous adds mid-distance power. A strong modern amateur direction is inner fiber + kiri — Catalog examples include [Butterfly Viscaria](/gear/viscaria/) at $133 and [DHS W968](/gear/dhs/) at $352.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 This is a practical buying guide for recreational players. When you choose a blade, start with three feel fundamentals: **elasticity**, **hardness**, and **core wood**. Get those right, and brand, weight, and rubber pairing become much easier to decide.
 

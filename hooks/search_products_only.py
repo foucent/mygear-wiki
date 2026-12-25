@@ -8,7 +8,7 @@ after search_card_anchors.py has finished writing the per-card entries.
 import json
 import os
 
-PREFIXES = ("popular-gear/#", "catalog/#")
+PREFIXES = ("popular-gear/#", "gear/#")
 
 # Material groups the anchored card entries under a document-level entry for
 # their page. With those page entries filtered out, the result list tries to
@@ -16,7 +16,7 @@ PREFIXES = ("popular-gear/#", "catalog/#")
 # title and link without adding any page copy to the index.
 PARENTS = {
     "popular-gear/": "Popular",
-    "catalog/": "Catalog",
+    "gear/": "Gear",
 }
 
 

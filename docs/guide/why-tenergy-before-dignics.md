@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** **Tenergy is the friendlier step before Dignics**: more catapult and less force demanded, while Dignics grips better at small force but is harder to drive through. Switch only when your impact share and timing can open the sponge. Catalog: [Tenergy 05](/gear/tenergy-05/) $68, [Dignics 05](/gear/dignics-05/) $68, [Dignics 09C](/gear/dignics-09c/) $73.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 Many Butterfly stars eventually land on **Dignics**—yet most of them still pass through **Tenergy** first. That is not wasted time. For a lot of players, Tenergy is the stage where the stroke learns to punch through before a harder D-series sheet pays off.
 

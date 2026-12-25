@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** **Outer fiber** engages early for snappier first speed; **inner fiber** sits near the core for a more wood-like feel, easier hold and spin. Face wood and thickness can blur the difference, so match the blade to how you create pace. Catalog: Viscaria $133, Harimoto Innerforce ALC $130, DHS W968 $352.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 Under ITTF rules, a blade must be at least **85% wood**. The remaining materials are usually specialty fibers. The popular layout is **5+2**: five wood plies plus two fiber layers. Where those fibers sit decides whether the blade is **outer** or **inner**.
 

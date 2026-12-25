@@ -1,4 +1,4 @@
-"""Turn docs/catalog.md into product records and check the catalog invariants.
+"""Turn docs/gear/index.md into product records and check the catalog invariants.
 
 The Catalog page is the single source of truth. The Popular page is a
 *projection* of the same table: every row is a product, and rows flagged
@@ -91,9 +91,9 @@ def parse_price(text: str) -> int | None:
 
 
 def load(docs_dir: str | Path) -> list[Product]:
-    """Parse every product row in catalog.md, in file order."""
+    """Parse every product row in gear/index.md, in file order."""
     root = Path(docs_dir)
-    source = (root / "catalog.md").read_text(encoding="utf-8")
+    source = (root / "gear" / "index.md").read_text(encoding="utf-8")
     products: list[Product] = []
 
     for index, match in enumerate(TR_RE.finditer(source)):

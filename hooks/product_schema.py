@@ -1,7 +1,7 @@
 """Inject schema.org JSON-LD into /gear/<slug>/ product and /guide/<slug>/ article pages.
 
 Each entry holds the facts already published on the matching page and in the
-Catalog (docs/catalog.md, the single source of truth for products): product
+Catalog (docs/gear/index.md, the single source of truth for products): product
 name, brand, primary product photo and list price in USD. Keep this table in
 sync when a page or its price changes.
 
@@ -362,7 +362,7 @@ def on_page_context(context, page, config, nav):
     if not page.url.startswith("gear/"):
         return
     slug = page.url[len("gear/"):-1]
-    if slug not in PRODUCTS:
+    if not slug or slug not in PRODUCTS:
         return
     name, brand, img, price, mpn = PRODUCTS[slug]
     if not page.meta.get("description"):

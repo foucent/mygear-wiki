@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Joola Hugo ARY-C is a **Korean-made inner green aramid-carbon** blade with Limba face and Ayous core, 6.05 mm thick and about 92.5 g. It blends rigid short-game control, strong backhand support and steady mid-to-far power; players used to blades under 5.8 mm may need adaptation.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 This blade isn't just a brand flagship — it holds a significant place among this year's new blades from all brands. One reason is the results Brazilian star **Hugo Calderano** has achieved.
 

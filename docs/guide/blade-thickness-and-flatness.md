@@ -16,7 +16,7 @@ imported: 2026-09-13
 
 > **Quick answer:** Choose thickness by whether you can **hit through it**: thicker blades (Harimoto ALC 6.0 mm, Ovtcharov ALC 6.2 mm) are firmer on block and borrowed pace, while thinner blades add spin more easily. Measure **flatness** at several points too — uniform rebound matters more as your level rises. Catalog examples: Harimoto Innerforce ALC is $130 and Ovtcharov Innerforce ALC is $149.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 When it comes to **blade thickness**, there are really only two questions to consider. One is whether you can hit through it. The other is the trade-off between spin and speed.
 

@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Acceleration starts with footwork, early reading and loose hands; gear helps through **shoes**, **racket elasticity** and **total weight**. Pick shoes that start and stop cleanly, move to springier gear only when you can control it, and lighten the setup if swing tempo is dragging.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 “Acceleration” is first a **technique** story—better footwork, earlier reads, looser hands. Gear can still help. Three practical levers: **shoes**, **racket elasticity**, and **weight**.
 

@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Boost only when your rubber needs it: a high-hardness Hurricane 3 on a low-spring blade is a clear candidate, while a lively blade or softer sheet may play well unboosted. Boosting opens the sponge and adds spring but shortens lifespan; tuner-free mildly tacky hybrids are the low-maintenance alternative. Catalog: Neo Hurricane 3 starts at $21 and Dignics 09C is $73.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 Boosting is not a moral absolute. It is a tool for **opening the sponge** and **adding spring**. Whether you need it depends on the rubber family, blade support, and your ability to punch through.
 

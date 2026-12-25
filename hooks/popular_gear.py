@@ -2,7 +2,7 @@
 
 The Catalog table is the single source of truth. A row is a product; a row
 carrying ``data-popular-gear="1"`` is also shown here. Nothing is authored
-twice, so a price or photo changed in catalog.md changes both pages.
+twice, so a price or photo changed in gear/index.md changes both pages.
 
 The blades and rubbers keep the order they had when they were hand-written
 cards in blades.md/rubbers.md (``data-popular-order``), so the fixed-seed

@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Both Super Harimoto blades use inner fiber + kiri core; **SZLC is 6.2 mm** with a faster, springier fiber, while **SALC is 5.9 mm** with longer hold and easier spin. Choose SZLC for first speed and snappy release, SALC for loaded arcs. The Harimoto Tomokazu Innerforce Super ALC is $168 in the Catalog.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 Two Butterfly “Super Harimoto” inner blades look almost identical on paper: **inner fiber + kiri core**. The real differences are fiber type and thickness—and those small numbers change speed, hold, and soft/hard feel more than people expect.
 

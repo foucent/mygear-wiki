@@ -573,7 +573,7 @@
     var filterType = "all";
     var searchQuery = "";
 
-    // /pre-owned/ and /catalog/ follow /popular-gear/: only these brands keep
+    // /pre-owned/ and /gear/ follow /popular-gear/: only these brands keep
     // a filter of their own; every other category joins "More".
     var CORE_BRANDS = [
       "butterfly", "dhs", "stiga", "tibhar", "victas", "xiom", "nittaku"

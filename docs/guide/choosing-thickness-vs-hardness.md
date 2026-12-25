@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** For more power from 39°/2.1 mm, raising hardness to **40°/2.1 mm** gives a stiffer, higher-ceiling response; raising thickness to **39°/2.15 mm** keeps the feel and adds dwell. Pros often stay at 2.1 mm and climb hardness to stay under the 4.0 mm limit. Catalog: Neo Hurricane 3 starts at $21 and Provincial Blue is $33.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 This guide uses the **Hurricane 3** series as examples. Classic provincial Hurricane setup question: you’re on **39° / 2.1 mm** and want more power—do you go **40° / 2.1 mm** or **39° / 2.15 mm**?
 

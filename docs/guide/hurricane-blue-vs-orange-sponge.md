@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** **Orange (No. 20)** is crisp and forgiving with faster first speed; **Blue (No. 22)** is denser and needs more swing, rewarding you with longer dwell and a dipping arc. Start with Orange and move to Blue only if you consistently bottom it out. Catalog: Neo Hurricane 3 $21, Provincial Orange $28, Provincial Blue $33.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 For amateurs, Hurricane 3 sponge choice is not a color preference—it is matching sponge physics to your blade and swing. Factory codes matter: **Orange ≈ No. 20**, **Blue ≈ No. 22**.
 

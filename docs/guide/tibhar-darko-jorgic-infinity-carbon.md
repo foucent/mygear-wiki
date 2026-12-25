@@ -14,7 +14,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Tibhar Darko Jorgic Infinity Carbon is an **asymmetric blade**: inner fiber on the forehand side and outer fiber on the backhand side, with Limba face, Ayous core, 5.75 mm thickness and 87.9 g measured weight. It suits players whose backhand attacks fast while the forehand builds spin with control.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 This blade isn't just another signature model — it stands out as one of the most intriguing releases this year across all brands. One reason is the performance Slovenian star **Darko Jorgic** has delivered.
 

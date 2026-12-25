@@ -1,16 +1,16 @@
 ---
-title: "Catalog(Beta)"
+title: "Gear Catalog (Beta)"
 description: "A wider shelf of table tennis gear — blades, rubbers, accessories and collectibles, priced in USD with WhatsApp checkout."
 hide:
   - toc
 ---
 
-# Catalog(Beta)
+# Gear Catalog (Beta)
 
 <div class="gl-toolbar" id="gl-toolbar" markdown="0">
   <label class="gl-toolbar__search" for="gl-search">
-    <span class="gl-toolbar__sr">Search the Catalog</span>
-    <input type="search" id="gl-search" placeholder="Search the Catalog…" autocomplete="off">
+    <span class="gl-toolbar__sr">Search gear</span>
+    <input type="search" id="gl-search" placeholder="Search gear..." autocomplete="off">
   </label>
   <label class="gl-toolbar__type" for="gl-type">
     <span>Type</span>
@@ -35,7 +35,7 @@ hide:
 <div class="admonition tip">
   <p class="admonition-title">Tip</p>
   <p>Tap a card to see its details, then use <strong>I want to know the price</strong> inside to ask on WhatsApp, where I confirm the price, availability and shipping.</p>
-  <p>This catalog is still a work in progress. If you spot an error or have a suggestion, please let me know — your feedback is very welcome.</p>
+  <p><strong>Beta catalog:</strong> prices and availability are still being verified; confirm via WhatsApp. If you spot an error or have a suggestion, please <a href="https://wa.me/8618627156285" target="_blank" rel="noopener">let me know on WhatsApp</a> — your feedback is very welcome.</p>
 </div>
 
 <!-- Add one <tr> per item below. The three cells are: photo, name, price.

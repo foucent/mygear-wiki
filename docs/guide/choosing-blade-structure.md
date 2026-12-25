@@ -15,7 +15,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Choose structure by **how you create pace**: all-wood rewards fundamentals and control; outer fiber ([Viscaria](/gear/viscaria/) $133, [Fan Zhendong ALC](/gear/fan-zhendong-alc/) $159) gives earlier spring and first speed; inner fiber ([Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) $130, [DHS W968](/gear/dhs/) $352) gives more hold and spin when you swing through.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 When choosing table tennis equipment, the blade is the core component that decides your playing style and technical ceiling. Under ITTF rules, at least **85% of a legal blade must be natural wood**; the remaining 15% may be carbon, aramid, glass fiber, or other reinforcing materials. This rule gives rise to the three mainstream structures, classified by where the fiber layer sits: fiber **above** the strength ply (**outer**), fiber **below** the strength ply / above the core (**inner**), and **all-wood** with no fiber at all.
 

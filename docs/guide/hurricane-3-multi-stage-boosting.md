@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Use five thin stages: **initial booster activation, deep softening, two-layer glue lock, final booster charge, then assembly** — waiting roughly 6–12 h, 12 h, 1 h between glue coats and 12 h. Keep layers thin and use cold air only. Neo Hurricane 3 starts at $21 in the Catalog.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 For players chasing a transparent, lively H3 sponge—not just bulk expansion. Five thin stages: open the sponge, soften deep, lock with glue, final charge, then assemble.
 

@@ -14,7 +14,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Judge a blade on **six metrics**: speed, spin, control, hitting feel, power and reserve power (dijin). Match them to your level and playing distance instead of buying the fastest blade on paper; learners need control, while off-table loopers need reserve power.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 When you shop for a blade, brand and looks matter less than the playing qualities underneath. Beyond [elasticity, hardness, and core wood](blade-feel-fundamentals.md), these six metrics usually decide whether a blade fits your level and style.
 

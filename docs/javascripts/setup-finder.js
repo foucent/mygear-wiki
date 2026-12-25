@@ -179,7 +179,7 @@
     resFHNote.textContent = rec.fhNote;
     resBH.textContent = rec.bh;
     resBHNote.textContent = rec.bhNote;
-    if (resLink) resLink.setAttribute("href", "/catalog/");
+    if (resLink) resLink.setAttribute("href", "/gear/");
     if (resAdvice) {
       var levelOpt = selects.level.options[selects.level.selectedIndex];
       var styleOpt = selects.style.options[selects.style.selectedIndex];

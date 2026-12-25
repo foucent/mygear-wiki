@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** Table Tennis Kingdom's 2025 top 10 is led by **Butterfly Harimoto Tomokazu Innerforce Super ALC**, Outerforce ALC, Yasaka Falck Carbon, Outerforce CAF and Donic Zhang Jike Original Carbon. The list reflects a Japanese specialty-shop and reader survey. Harimoto Super ALC is $168 in the Catalog.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 **Table Tennis Kingdom** (*卓球王国*), Japan's leading table tennis magazine, picked its **2025 Top 10 shakehand blades** from a survey of Japanese specialty shops and readers.
 

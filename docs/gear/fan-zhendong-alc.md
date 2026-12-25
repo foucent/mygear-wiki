@@ -24,7 +24,7 @@ updated: "2026-12-25"
 
 **Verdict:** The Butterfly Fan Zhendong ALC is worth $159 if you want fast, crisp outer-ALC response for a two-wing attacking game, with a slightly softer short-game feel than the Viscaria. If you already own a Viscaria, the difference is subtle; if you need maximum forgiveness or deeper dwell, look at an inner-fibre or all-wood blade instead.
 
-Compare all blade and rubber prices in the [Catalog](/catalog/). Details on ordering, payment and worldwide shipping are on the [How to Order](/order/) page.
+Compare all blade and rubber prices in the [Catalog](/gear/). Details on ordering, payment and worldwide shipping are on the [How to Order](/order/) page.
 
 <div class="mg-prod" markdown="0">
 
@@ -147,7 +147,7 @@ For the full decision framework, read the [Blade and Rubber Pairing Guide](/guid
 
 **Yes, if** you want a fast, crisp outer-ALC blade for a two-wing attacking game and value the slightly softer short-game feel compared with the Viscaria. **No, if** you already own a Viscaria and expect a big step up, or if your priority is maximum forgiveness and dwell rather than direct speed.
 
-At **$159 USD**, the Fan Zhendong ALC sits in the outer-ALC category as a direct, lively option with a clear Butterfly pedigree. Check current blade prices on [Popular Gear](/popular-gear/?type=blade), compare the full range in the [Catalog](/catalog/), and see the [How to Order](/order/) page for payment and worldwide shipping.
+At **$159 USD**, the Fan Zhendong ALC sits in the outer-ALC category as a direct, lively option with a clear Butterfly pedigree. Check current blade prices on [Popular Gear](/popular-gear/?type=blade), compare the full range in the [Catalog](/gear/), and see the [How to Order](/order/) page for payment and worldwide shipping.
 
 ## Frequently Asked Questions
 
@@ -169,7 +169,7 @@ It suits two-wing attackers who want fast, crisp outer-ALC response with a sligh
 
 ## Ordering
 
-For the latest price on this blade, see the [blades on Popular Gear](/popular-gear/?type=blade) or compare the full range in the [Catalog](/catalog/). We ship worldwide — see [How to Order](/order/) for payment and delivery details.
+For the latest price on this blade, see the [blades on Popular Gear](/popular-gear/?type=blade) or compare the full range in the [Catalog](/gear/). We ship worldwide — see [How to Order](/order/) for payment and delivery details.
 
 <p class="mg-src-note">The content above is my personal opinion. If you spot an error or have a better suggestion, feel free to <a href="https://wa.me/8618627156285">message me on WhatsApp</a> — let's share better content with everyone together.</p>
 

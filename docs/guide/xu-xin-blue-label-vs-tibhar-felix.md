@@ -16,7 +16,7 @@ updated: "2026-12-25"
 
 > **Quick answer:** **Xu Xin Blue Label** is an outer-fiber, stained-Koto blade with deep bottom power and a higher skill threshold; **Tibhar Felix** is an inner-fiber, Limba-faced blade that is easier to play with stable continuity. Pick Blue Label for first-three-shot aggression, Felix for control and long rallies.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/catalog/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
 
 <div class="mg-gallery mg-gallery--gear-album" markdown="0">
 
