@@ -717,6 +717,33 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   font-size: 11px;
 }
 
+.md-typeset #pre-owned-grid.mg-preowned-grid--shelf .mg-preowned-card__free-ship {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--ab-green);
+  color: #fff;
+  font-family: var(--ab-sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset #pre-owned-grid.mg-preowned-grid--shelf .mg-preowned-card__free-ship {
+    top: 8px;
+    left: 8px;
+    padding: 3px 7px;
+    font-size: 9px;
+  }
+}
+
 .md-typeset #pre-owned-grid.mg-preowned-grid--shelf .mg-preowned-card__title {
   flex: 0 0 auto;
   min-height: 0;
@@ -1081,4 +1108,15 @@ body:has(#pre-owned-grid.mg-preowned-grid--shelf) .md-content {
   font-weight: 600;
   line-height: 1.5;
   white-space: nowrap;
+}
+
+.mg-preview__tags span.mg-preview__tag--free-ship {
+  background: #e7f4ec;
+  color: var(--ab-green);
+  font-weight: 600;
+}
+
+.mg-cart-line__price .mg-cart-line__free {
+  color: var(--ab-green);
+  font-weight: 600;
 }

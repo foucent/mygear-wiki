@@ -1,6 +1,9 @@
 (function () {
   var STORAGE_KEY = "mg-price-cart-v1";
   var WA_NUMBER = "8618627156285";
+  // Same rule as /pre-owned/ (preowned-grid.js): DHS pre-owned blades at or
+  // above this price ship free, including items already sitting in a cart.
+  var FREE_SHIPPING_MIN = 250;
 
   function $(sel, root) {
     return (root || document).querySelector(sel);
@@ -45,9 +48,10 @@
     }, 0);
   }
 
-  function upsert(cart, name, price, unique) {
+  function upsert(cart, name, price, unique, freeShipping) {
     for (var i = 0; i < cart.length; i++) {
       if (cart[i].name === name) {
+        cart[i].freeShipping = !!freeShipping;
         if (unique || cart[i].unique) {
           cart[i].qty = 1;
           cart[i].unique = true;
@@ -57,7 +61,13 @@
         return { cart: cart, status: "updated" };
       }
     }
-    cart.push({ name: name, price: price, qty: 1, unique: !!unique });
+    cart.push({
+      name: name,
+      price: price,
+      qty: 1,
+      unique: !!unique,
+      freeShipping: !!freeShipping,
+    });
     return { cart: cart, status: "added" };
   }
 
@@ -72,6 +82,7 @@
           price: item.price,
           qty: qty,
           unique: !!item.unique,
+          freeShipping: !!item.freeShipping,
         };
       })
       .filter(function (item) {
@@ -81,13 +92,19 @@
 
   function normalizeCart(cart) {
     return cart.map(function (item) {
-      var unique =
-        !!item.unique || String(item.name || "").indexOf("Pre-owned · ") === 0;
+      var itemName = String(item.name || "");
+      var isPreowned = itemName.indexOf("Pre-owned · ") === 0;
+      var unique = !!item.unique || isPreowned;
+      var isDhs =
+        isPreowned && /^(?:DHS|W968)\b/i.test(itemName.replace(/^Pre-owned · /, ""));
       return {
         name: item.name,
         price: item.price,
         qty: unique ? Math.min(1, item.qty || 1) : item.qty || 1,
         unique: unique,
+        freeShipping:
+          !!item.freeShipping ||
+          (isDhs && (item.price || 0) >= FREE_SHIPPING_MIN),
       };
     });
   }
@@ -99,13 +116,23 @@
     ];
     cart.forEach(function (item, i) {
       lines.push(
-        i + 1 + ". " + item.name + " × " + item.qty + " — " + money(item.price) + " each"
+        i + 1 + ". " + item.name + " × " + item.qty + " — " + money(item.price) + " each" +
+        (item.freeShipping ? " (free shipping)" : "")
       );
     });
     lines.push("");
     lines.push("Ship to (city / postal code):");
     lines.push("");
-    lines.push("Please confirm final total + shipping. Thanks!");
+    var allFreeShipping =
+      cart.length > 0 &&
+      cart.every(function (item) {
+        return item.freeShipping;
+      });
+    lines.push(
+      allFreeShipping
+        ? "Please confirm final total. Free shipping is included. Thanks!"
+        : "Please confirm final total + shipping. Thanks!"
+    );
     return (
       "https://wa.me/" +
       WA_NUMBER +
@@ -460,6 +487,7 @@
             '<div class="mg-cart-line__price">' +
             money(item.price) +
             (item.unique ? "" : " each") +
+            (item.freeShipping ? ' <span class="mg-cart-line__free">· Free shipping</span>' : "") +
             "</div>" +
             "</div>" +
             qtyHtml +
@@ -521,8 +549,9 @@
         var name = add.getAttribute("data-name");
         var price = parseFloat(add.getAttribute("data-price"));
         var unique = add.getAttribute("data-unique") === "1";
+        var freeShipping = add.getAttribute("data-free-shipping") === "1";
         var shortName = name.replace(/^Pre-owned · /, "");
-        var result = upsert(cart, name, price, unique);
+        var result = upsert(cart, name, price, unique, freeShipping);
         cart = result.cart;
         saveCart(cart);
         render(cart);

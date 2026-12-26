@@ -191,7 +191,7 @@ extra_css:
   - stylesheets/holiday-popup.css?v=20261224
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
-  - stylesheets/pre-owned-preview.css?v=20261217
+  - stylesheets/pre-owned-preview.css?v=20261226
   # /guide/ follows the mystyle 素材 card grid.
   - stylesheets/guide-cards.css
   # /updates/ follows the /guide/ palette, type and card recipe.
@@ -211,15 +211,15 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js?v=20261218
+  - javascripts/preowned-grid.js?v=20261226-2
   - javascripts/gallery-lightbox.js
   # Card click on /pre-owned/ opens the two-column quick view.
-  - javascripts/pre-owned-preview.js?v=20261218
+  - javascripts/pre-owned-preview.js?v=20261226
   - javascripts/photo-wall.js
   - javascripts/hero-slides.js
   - javascripts/unit-copy.js
   - javascripts/bio-toggle.js
-  - javascripts/price-cart.js
+  - javascripts/price-cart.js?v=20261226-2
   - javascripts/price-pager.js
   - javascripts/guide-grid.js
   - javascripts/vip-points.js?v=20261218

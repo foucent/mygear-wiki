@@ -396,6 +396,12 @@
         span.textContent = t;
         tagsEl.appendChild(span);
       });
+      if (card.hasAttribute("data-free-shipping")) {
+        var shipTag = document.createElement("span");
+        shipTag.className = "mg-preview__tag--free-ship";
+        shipTag.textContent = "Free shipping";
+        tagsEl.appendChild(shipTag);
+      }
       if (isLibrary) {
         // Popular Gear rows in the library are firm-priced stock: they use the
         // normal cart. Catalogue rows show no price at all; their action asks
@@ -418,6 +424,7 @@
           '<span>Add to cart</span><span aria-hidden="true">+</span>';
         syncCardOptions(card);
         if (waEl) {
+          var freeShipping = card.hasAttribute("data-free-shipping");
           waEl.href = "https://wa.me/8618627156285?text=" +
             encodeURIComponent(
               (isPopularGear
@@ -426,7 +433,10 @@
                 name.trim() +
                 " (" +
                 (price ? price.textContent.trim() : "") +
-                "). Please confirm availability and shipping."
+                "). " +
+                (freeShipping ? "Free shipping is included. " : "") +
+                "Please confirm availability" +
+                (freeShipping ? "." : " and shipping.")
             );
         }
       }

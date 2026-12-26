@@ -45,6 +45,16 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-26" data-category="dhs">
+      <td><img src="/images/dhs-bo-2x-carbon-b2x-p-91g/01.thumb.webp" data-full-src="/images/dhs-bo-2x-carbon-b2x-p-91g/01.jpg" alt="DHS Bo 2X Carbon B2X-P | 91g" loading="lazy" data-gallery="/images/dhs-bo-2x-carbon-b2x-p-91g/01.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/02.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/03.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/04.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/05.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/06.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/07.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/08.jpg"></td>
+      <td>DHS Bo 2X Carbon B2X-P | 91g</td>
+      <td style="text-align:right">$27</td>
+    </tr>
+<tr data-added="2026-12-26" data-category="butterfly">
+      <td><img src="/images/reygundo-cn-old-m-code/01.thumb.webp" data-full-src="/images/reygundo-cn-old-m-code/01.jpg" alt="Reygundo | CN | Old M-Code" loading="lazy" data-gallery="/images/reygundo-cn-old-m-code/01.jpg,/images/reygundo-cn-old-m-code/02.jpg,/images/reygundo-cn-old-m-code/03.jpg,/images/reygundo-cn-old-m-code/04.jpg,/images/reygundo-cn-old-m-code/05.jpg,/images/reygundo-cn-old-m-code/06.jpg,/images/reygundo-cn-old-m-code/07.jpg,/images/reygundo-cn-old-m-code/08.jpg"></td>
+      <td>Reygundo | CN | Old M-Code</td>
+      <td style="text-align:right">$108</td>
+    </tr>
 <tr data-added="2026-12-24" data-category="butterfly">
       <td><img src="/images/boll-spirit-cn-old-v-code-90g/01.thumb.webp" data-full-src="/images/boll-spirit-cn-old-v-code-90g/01.jpg" srcset="/images/boll-spirit-cn-old-v-code-90g/01.thumb-240.webp 135w, /images/boll-spirit-cn-old-v-code-90g/01.thumb-480.webp 270w, /images/boll-spirit-cn-old-v-code-90g/01.thumb.webp 405w, /images/boll-spirit-cn-old-v-code-90g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Boll Spirit | CN | Old V-Code | 90g" loading="lazy" data-gallery="/images/boll-spirit-cn-old-v-code-90g/01.jpg,/images/boll-spirit-cn-old-v-code-90g/02.jpg,/images/boll-spirit-cn-old-v-code-90g/03.jpg,/images/boll-spirit-cn-old-v-code-90g/04.jpg,/images/boll-spirit-cn-old-v-code-90g/05.jpg,/images/boll-spirit-cn-old-v-code-90g/06.jpg,/images/boll-spirit-cn-old-v-code-90g/07.jpg,/images/boll-spirit-cn-old-v-code-90g/08.jpg"></td>
       <td>Boll Spirit | CN | Old V-Code | 90g</td>
@@ -150,26 +160,6 @@ hide:
       <td>Lin Yun-Ju SZLC | K-Code | FL</td>
       <td style="text-align:right">$207</td>
     </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/lin-yun-ju-szlc-cn-v-code-84g/01.thumb.webp" data-full-src="/images/lin-yun-ju-szlc-cn-v-code-84g/01.jpg" srcset="/images/lin-yun-ju-szlc-cn-v-code-84g/01.thumb-240.webp 180w, /images/lin-yun-ju-szlc-cn-v-code-84g/01.thumb-480.webp 360w, /images/lin-yun-ju-szlc-cn-v-code-84g/01.thumb.webp 540w, /images/lin-yun-ju-szlc-cn-v-code-84g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Lin Yun-Ju SZLC | CN | V-code | 84g" loading="lazy" data-gallery="/images/lin-yun-ju-szlc-cn-v-code-84g/01.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/02.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/03.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/04.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/05.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/06.jpg,/images/lin-yun-ju-szlc-cn-v-code-84g/07.jpg"></td>
-      <td>Lin Yun-Ju SZLC | CN | V-code | 84g</td>
-      <td style="text-align:right">$195</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/lin-yun-ju-szlc-cn-w-code-87g/01.thumb.webp" data-full-src="/images/lin-yun-ju-szlc-cn-w-code-87g/01.jpg" srcset="/images/lin-yun-ju-szlc-cn-w-code-87g/01.thumb-240.webp 180w, /images/lin-yun-ju-szlc-cn-w-code-87g/01.thumb-480.webp 360w, /images/lin-yun-ju-szlc-cn-w-code-87g/01.thumb.webp 540w, /images/lin-yun-ju-szlc-cn-w-code-87g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Lin Yun-Ju SZLC | CN | W-code | 87g" loading="lazy" data-gallery="/images/lin-yun-ju-szlc-cn-w-code-87g/01.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/02.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/03.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/04.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/05.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/06.jpg,/images/lin-yun-ju-szlc-cn-w-code-87g/07.jpg"></td>
-      <td>Lin Yun-Ju SZLC | CN | W-code | 87g</td>
-      <td style="text-align:right">$192</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/lin-yun-ju-szlc-cn-y-code-84g/01.thumb.webp" data-full-src="/images/lin-yun-ju-szlc-cn-y-code-84g/01.jpg" srcset="/images/lin-yun-ju-szlc-cn-y-code-84g/01.thumb-240.webp 180w, /images/lin-yun-ju-szlc-cn-y-code-84g/01.thumb-480.webp 360w, /images/lin-yun-ju-szlc-cn-y-code-84g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Lin Yun-Ju SZLC | CN | Y-code | 84g" loading="lazy" data-gallery="/images/lin-yun-ju-szlc-cn-y-code-84g/01.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/02.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/03.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/04.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/05.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/06.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/07.jpg,/images/lin-yun-ju-szlc-cn-y-code-84g/08.jpg"></td>
-      <td>Lin Yun-Ju SZLC | CN | Y-code | 84g</td>
-      <td style="text-align:right">$187</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/harimoto-salc--ef-bd-99-code-cn-89g/01.thumb.webp" data-full-src="/images/harimoto-salc--ef-bd-99-code-cn-89g/01.jpg" srcset="/images/harimoto-salc--ef-bd-99-code-cn-89g/01.thumb-240.webp 180w, /images/harimoto-salc--ef-bd-99-code-cn-89g/01.thumb-480.webp 360w, /images/harimoto-salc--ef-bd-99-code-cn-89g/01.thumb.webp 540w, /images/harimoto-salc--ef-bd-99-code-cn-89g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SALC |Y-code | CN | 89g" loading="lazy" data-gallery="/images/harimoto-salc--ef-bd-99-code-cn-89g/01.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/02.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/03.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/04.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/05.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/06.jpg,/images/harimoto-salc--ef-bd-99-code-cn-89g/07.jpg"></td>
-      <td>Harimoto SALC |Y-code | CN | 89g</td>
-      <td style="text-align:right">$115</td>
-    </tr>
 <tr data-category="dhs">
       <td><img src="/images/hurricane-king-wang-chuqin-fl-93g/01.thumb.webp" data-full-src="/images/hurricane-king-wang-chuqin-fl-93g/01.jpg" srcset="/images/hurricane-king-wang-chuqin-fl-93g/01.thumb-240.webp 180w, /images/hurricane-king-wang-chuqin-fl-93g/01.thumb-480.webp 360w, /images/hurricane-king-wang-chuqin-fl-93g/01.thumb.webp 540w, /images/hurricane-king-wang-chuqin-fl-93g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Hurricane King (Wang Chuqin) | FL | 93g" loading="lazy" data-gallery="/images/hurricane-king-wang-chuqin-fl-93g/01.jpg,/images/hurricane-king-wang-chuqin-fl-93g/02.jpg,/images/hurricane-king-wang-chuqin-fl-93g/03.jpg,/images/hurricane-king-wang-chuqin-fl-93g/04.jpg,/images/hurricane-king-wang-chuqin-fl-93g/05.jpg,/images/hurricane-king-wang-chuqin-fl-93g/06.jpg"></td>
       <td>Hurricane King (Wang Chuqin) | FL | 93g</td>
@@ -186,64 +176,14 @@ hide:
       <td style="text-align:right">$532</td>
     </tr>
 <tr data-category="butterfly">
-      <td><img src="/images/viscaria-p-code-cn-88g/01.thumb.webp" data-full-src="/images/viscaria-p-code-cn-88g/01.jpg" srcset="/images/viscaria-p-code-cn-88g/01.thumb-240.webp 180w, /images/viscaria-p-code-cn-88g/01.thumb-480.webp 360w, /images/viscaria-p-code-cn-88g/01.thumb.webp 540w, /images/viscaria-p-code-cn-88g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | P-Code | CN | 88g" loading="lazy" data-gallery="/images/viscaria-p-code-cn-88g/01.jpg,/images/viscaria-p-code-cn-88g/02.jpg,/images/viscaria-p-code-cn-88g/03.jpg,/images/viscaria-p-code-cn-88g/04.jpg,/images/viscaria-p-code-cn-88g/05.jpg,/images/viscaria-p-code-cn-88g/06.jpg,/images/viscaria-p-code-cn-88g/07.jpg"></td>
-      <td>Viscaria | P-Code | CN | 88g</td>
-      <td style="text-align:right">$263</td>
-    </tr>
-<tr data-category="butterfly">
       <td><img src="/images/viscaria-light-jp-85g/01.thumb.webp" data-full-src="/images/viscaria-light-jp-85g/01.jpg" srcset="/images/viscaria-light-jp-85g/01.thumb-240.webp 180w, /images/viscaria-light-jp-85g/01.thumb-480.webp 360w, /images/viscaria-light-jp-85g/01.thumb.webp 540w, /images/viscaria-light-jp-85g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria LIGHT | JP | 85g" loading="lazy" data-gallery="/images/viscaria-light-jp-85g/01.jpg,/images/viscaria-light-jp-85g/02.jpg,/images/viscaria-light-jp-85g/03.jpg,/images/viscaria-light-jp-85g/04.jpg,/images/viscaria-light-jp-85g/05.jpg,/images/viscaria-light-jp-85g/06.jpg,/images/viscaria-light-jp-85g/07.jpg"></td>
       <td>Viscaria LIGHT | JP | 85g</td>
       <td style="text-align:right">$120</td>
     </tr>
 <tr data-category="butterfly">
-      <td><img src="/images/viscaria-y-code-cn-85g/01.thumb.webp" data-full-src="/images/viscaria-y-code-cn-85g/01.webp" srcset="/images/viscaria-y-code-cn-85g/01.thumb-240.webp 180w, /images/viscaria-y-code-cn-85g/01.thumb-480.webp 360w, /images/viscaria-y-code-cn-85g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | Y-Code | CN | 85g" loading="lazy" data-gallery="/images/viscaria-y-code-cn-85g/01.webp,/images/viscaria-y-code-cn-85g/02.webp,/images/viscaria-y-code-cn-85g/03.jpg,/images/viscaria-y-code-cn-85g/04.jpg,/images/viscaria-y-code-cn-85g/05.jpg,/images/viscaria-y-code-cn-85g/06.jpg,/images/viscaria-y-code-cn-85g/07.webp,/images/viscaria-y-code-cn-85g/08.jpg"></td>
-      <td>Viscaria | Y-Code | CN | 85g</td>
-      <td style="text-align:right">$115</td>
-    </tr>
-<tr data-category="butterfly">
       <td><img src="/images/viscaria-x-code-cn-hanzi-84g/01.thumb.webp" data-full-src="/images/viscaria-x-code-cn-hanzi-84g/01.webp" srcset="/images/viscaria-x-code-cn-hanzi-84g/01.thumb-240.webp 180w, /images/viscaria-x-code-cn-hanzi-84g/01.thumb-480.webp 360w, /images/viscaria-x-code-cn-hanzi-84g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Taksim | X-Code | CN | 84g" loading="lazy" data-gallery="/images/viscaria-x-code-cn-hanzi-84g/01.webp,/images/viscaria-x-code-cn-hanzi-84g/02.webp,/images/viscaria-x-code-cn-hanzi-84g/03.jpg,/images/viscaria-x-code-cn-hanzi-84g/04.jpg,/images/viscaria-x-code-cn-hanzi-84g/05.jpg,/images/viscaria-x-code-cn-hanzi-84g/06.webp,/images/viscaria-x-code-cn-hanzi-84g/07.jpg"></td>
       <td>Taksim | X-Code | CN | 84g</td>
       <td style="text-align:right">$110</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/viscaria-k-code-jp-89g/01.thumb.webp" data-full-src="/images/viscaria-k-code-jp-89g/01.webp" srcset="/images/viscaria-k-code-jp-89g/01.thumb-240.webp 180w, /images/viscaria-k-code-jp-89g/01.thumb-480.webp 360w, /images/viscaria-k-code-jp-89g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | K-Code | JP | 89g" loading="lazy" data-gallery="/images/viscaria-k-code-jp-89g/01.webp,/images/viscaria-k-code-jp-89g/02.jpg,/images/viscaria-k-code-jp-89g/03.jpg,/images/viscaria-k-code-jp-89g/04.jpg,/images/viscaria-k-code-jp-89g/05.jpg,/images/viscaria-k-code-jp-89g/06.jpg,/images/viscaria-k-code-jp-89g/07.webp"></td>
-      <td>Viscaria | K-Code | JP | 89g</td>
-      <td style="text-align:right">$105</td>
-    </tr>
-<tr data-added="2026-09-07" data-category="butterfly">
-      <td><img src="/images/viscaria-v-code-cn-86g-2/01.thumb.webp" data-full-src="/images/viscaria-v-code-cn-86g-2/01.webp" srcset="/images/viscaria-v-code-cn-86g-2/01.thumb-240.webp 180w, /images/viscaria-v-code-cn-86g-2/01.thumb-480.webp 360w, /images/viscaria-v-code-cn-86g-2/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | V-Code | CN | 86g" loading="lazy" data-gallery="/images/viscaria-v-code-cn-86g-2/01.webp,/images/viscaria-v-code-cn-86g-2/02.webp,/images/viscaria-v-code-cn-86g-2/03.jpg,/images/viscaria-v-code-cn-86g-2/04.jpg,/images/viscaria-v-code-cn-86g-2/05.jpg,/images/viscaria-v-code-cn-86g-2/06.jpg,/images/viscaria-v-code-cn-86g-2/07.jpg,/images/viscaria-v-code-cn-86g-2/08.jpg"></td>
-      <td>Viscaria | V-Code | CN | 86g</td>
-      <td style="text-align:right">$112</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/viscaria-w-code-cn-90g/01.thumb.webp" data-full-src="/images/viscaria-w-code-cn-90g/01.webp" srcset="/images/viscaria-w-code-cn-90g/01.thumb-240.webp 180w, /images/viscaria-w-code-cn-90g/01.thumb-480.webp 360w, /images/viscaria-w-code-cn-90g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | W-Code | CN | 90g" loading="lazy" data-gallery="/images/viscaria-w-code-cn-90g/01.webp,/images/viscaria-w-code-cn-90g/02.webp,/images/viscaria-w-code-cn-90g/03.webp,/images/viscaria-w-code-cn-90g/04.webp,/images/viscaria-w-code-cn-90g/05.webp,/images/viscaria-w-code-cn-90g/06.webp,/images/viscaria-w-code-cn-90g/07.webp"></td>
-      <td>Viscaria | W-Code | CN | 90g</td>
-      <td style="text-align:right">$140</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/viscaria-y-code-cn-st-85g/01.thumb.webp" data-full-src="/images/viscaria-y-code-cn-st-85g/01.jpg" srcset="/images/viscaria-y-code-cn-st-85g/01.thumb-240.webp 180w, /images/viscaria-y-code-cn-st-85g/01.thumb-480.webp 360w, /images/viscaria-y-code-cn-st-85g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | Y-Code | CN | ST | 85g" loading="lazy" data-gallery="/images/viscaria-y-code-cn-st-85g/01.jpg,/images/viscaria-y-code-cn-st-85g/02.jpg,/images/viscaria-y-code-cn-st-85g/03.jpg,/images/viscaria-y-code-cn-st-85g/04.jpg,/images/viscaria-y-code-cn-st-85g/05.jpg,/images/viscaria-y-code-cn-st-85g/06.jpg,/images/viscaria-y-code-cn-st-85g/07.jpg,/images/viscaria-y-code-cn-st-85g/08.jpg"></td>
-      <td>Viscaria | Y-Code | CN | ST | 85g</td>
-      <td style="text-align:right">$85</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-k-code-jp-91g/01.thumb.webp" data-full-src="/images/fan-zd-alc-k-code-jp-91g/01.jpg" srcset="/images/fan-zd-alc-k-code-jp-91g/01.thumb-240.webp 180w, /images/fan-zd-alc-k-code-jp-91g/01.thumb-480.webp 360w, /images/fan-zd-alc-k-code-jp-91g/01.thumb.webp 540w, /images/fan-zd-alc-k-code-jp-91g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | K-Code | JP | 91g" loading="lazy" data-gallery="/images/fan-zd-alc-k-code-jp-91g/01.jpg,/images/fan-zd-alc-k-code-jp-91g/02.jpg,/images/fan-zd-alc-k-code-jp-91g/03.jpg,/images/fan-zd-alc-k-code-jp-91g/04.jpg,/images/fan-zd-alc-k-code-jp-91g/05.jpg,/images/fan-zd-alc-k-code-jp-91g/06.jpg,/images/fan-zd-alc-k-code-jp-91g/07.jpg"></td>
-      <td>Fan ZD ALC | K-Code | JP | 91g</td>
-      <td style="text-align:right">$135</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-x-code-jp-90g/01.thumb.webp" data-full-src="/images/fan-zd-alc-x-code-jp-90g/01.jpg" srcset="/images/fan-zd-alc-x-code-jp-90g/01.thumb-240.webp 180w, /images/fan-zd-alc-x-code-jp-90g/01.thumb-480.webp 360w, /images/fan-zd-alc-x-code-jp-90g/01.thumb.webp 540w, /images/fan-zd-alc-x-code-jp-90g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | X-Code | JP | 90g" loading="lazy" data-gallery="/images/fan-zd-alc-x-code-jp-90g/01.jpg,/images/fan-zd-alc-x-code-jp-90g/02.jpg,/images/fan-zd-alc-x-code-jp-90g/03.jpg,/images/fan-zd-alc-x-code-jp-90g/04.jpg,/images/fan-zd-alc-x-code-jp-90g/05.jpg,/images/fan-zd-alc-x-code-jp-90g/06.jpg,/images/fan-zd-alc-x-code-jp-90g/07.jpg"></td>
-      <td>Fan ZD ALC | X-Code | JP | 90g</td>
-      <td style="text-align:right">$102</td>
-    </tr>
-<tr data-added="2026-09-03" data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-x-code-jp-st-87g/01.thumb.webp" data-full-src="/images/fan-zd-alc-x-code-jp-st-87g/01.webp" srcset="/images/fan-zd-alc-x-code-jp-st-87g/01.thumb-240.webp 180w, /images/fan-zd-alc-x-code-jp-st-87g/01.thumb-480.webp 360w, /images/fan-zd-alc-x-code-jp-st-87g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | X-Code | JP | ST | 87g" loading="lazy" data-gallery="/images/fan-zd-alc-x-code-jp-st-87g/01.webp,/images/fan-zd-alc-x-code-jp-st-87g/02.webp,/images/fan-zd-alc-x-code-jp-st-87g/03.jpg,/images/fan-zd-alc-x-code-jp-st-87g/04.jpg,/images/fan-zd-alc-x-code-jp-st-87g/05.jpg,/images/fan-zd-alc-x-code-jp-st-87g/06.jpg,/images/fan-zd-alc-x-code-jp-st-87g/07.jpg,/images/fan-zd-alc-x-code-jp-st-87g/08.jpg"></td>
-      <td>Fan ZD ALC | X-Code | JP | ST | 87g</td>
-      <td style="text-align:right">$100</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-y-code-jp-90g/01.thumb.webp" data-full-src="/images/fan-zd-alc-y-code-jp-90g/01.jpg" srcset="/images/fan-zd-alc-y-code-jp-90g/01.thumb-240.webp 180w, /images/fan-zd-alc-y-code-jp-90g/01.thumb-480.webp 360w, /images/fan-zd-alc-y-code-jp-90g/01.thumb.webp 540w, /images/fan-zd-alc-y-code-jp-90g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | Y-Code | JP | 90g" loading="lazy" data-gallery="/images/fan-zd-alc-y-code-jp-90g/01.jpg,/images/fan-zd-alc-y-code-jp-90g/02.jpg,/images/fan-zd-alc-y-code-jp-90g/03.jpg,/images/fan-zd-alc-y-code-jp-90g/04.jpg,/images/fan-zd-alc-y-code-jp-90g/05.jpg,/images/fan-zd-alc-y-code-jp-90g/06.jpg"></td>
-      <td>Fan ZD ALC | Y-Code | JP | 90g</td>
-      <td style="text-align:right">$133</td>
     </tr>
 <tr data-category="stiga">
       <td><img src="/images/stiga-xu-xin005/01.thumb.webp" data-full-src="/images/stiga-xu-xin005/01.webp" srcset="/images/stiga-xu-xin005/01.thumb-240.webp 180w, /images/stiga-xu-xin005/01.thumb-480.webp 360w, /images/stiga-xu-xin005/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="STIGA | Xu Xin | CN | 92g" loading="lazy" data-gallery="/images/stiga-xu-xin005/01.webp,/images/stiga-xu-xin005/02.webp,/images/stiga-xu-xin005/03.jpg,/images/stiga-xu-xin005/04.jpg,/images/stiga-xu-xin005/05.jpg,/images/stiga-xu-xin005/06.jpg,/images/stiga-xu-xin005/07.jpg"></td>
@@ -259,26 +199,6 @@ hide:
       <td><img src="/images/stiga-xu-xin-blue-label-eu-fl-84g/01.thumb.webp" data-full-src="/images/stiga-xu-xin-blue-label-eu-fl-84g/01.webp" srcset="/images/stiga-xu-xin-blue-label-eu-fl-84g/01.thumb-240.webp 180w, /images/stiga-xu-xin-blue-label-eu-fl-84g/01.thumb-480.webp 360w, /images/stiga-xu-xin-blue-label-eu-fl-84g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="STIGA | Xu Xin | EU | FL | 84g" loading="lazy" data-gallery="/images/stiga-xu-xin-blue-label-eu-fl-84g/01.webp,/images/stiga-xu-xin-blue-label-eu-fl-84g/02.webp,/images/stiga-xu-xin-blue-label-eu-fl-84g/03.jpg,/images/stiga-xu-xin-blue-label-eu-fl-84g/04.jpg,/images/stiga-xu-xin-blue-label-eu-fl-84g/05.jpg,/images/stiga-xu-xin-blue-label-eu-fl-84g/06.jpg,/images/stiga-xu-xin-blue-label-eu-fl-84g/07.jpg"></td>
       <td>STIGA | Xu Xin | EU | FL | 84g</td>
       <td style="text-align:right">$119</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/fan-zd-salc-w-code-cn/01.thumb.webp" data-full-src="/images/fan-zd-salc-w-code-cn/01.jpg" srcset="/images/fan-zd-salc-w-code-cn/01.thumb-240.webp 180w, /images/fan-zd-salc-w-code-cn/01.thumb-480.webp 360w, /images/fan-zd-salc-w-code-cn/01.thumb.webp 540w, /images/fan-zd-salc-w-code-cn/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | W-Code | CN | 95g" loading="lazy" data-gallery="/images/fan-zd-salc-w-code-cn/01.jpg,/images/fan-zd-salc-w-code-cn/02.jpg,/images/fan-zd-salc-w-code-cn/03.jpg,/images/fan-zd-salc-w-code-cn/04.jpg,/images/fan-zd-salc-w-code-cn/05.jpg,/images/fan-zd-salc-w-code-cn/06.jpg"></td>
-      <td>Fan ZD SALC | W-Code | CN | 95g</td>
-      <td style="text-align:right">$138</td>
-    </tr>
-<tr data-category="dhs">
-      <td><img src="/images/long5_006/01.thumb.webp" data-full-src="/images/long5_006/01.jpg" srcset="/images/long5_006/01.thumb-240.webp 180w, /images/long5_006/01.thumb-480.webp 360w, /images/long5_006/01.thumb.webp 540w, /images/long5_006/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Long 5 | 2016 No.008 | 89g" loading="lazy" data-gallery="/images/long5_006/01.jpg,/images/long5_006/02.jpg,/images/long5_006/03.jpg,/images/long5_006/04.jpg,/images/long5_006/05.jpg,/images/long5_006/06.jpg,/images/long5_006/07.jpg"></td>
-      <td>Long 5 | 2016 No.008 | 89g</td>
-      <td style="text-align:right">$97</td>
-    </tr>
-<tr data-category="dhs">
-      <td><img src="/images/long-5-golden-slam/01.thumb.webp" data-full-src="/images/long-5-golden-slam/01.jpg" srcset="/images/long-5-golden-slam/01.thumb-240.webp 180w, /images/long-5-golden-slam/01.thumb-480.webp 360w, /images/long-5-golden-slam/01.thumb.webp 540w, /images/long-5-golden-slam/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Long 5 | Golden Slam" loading="lazy" data-gallery="/images/long-5-golden-slam/01.jpg,/images/long-5-golden-slam/02.jpg,/images/long-5-golden-slam/03.jpg,/images/long-5-golden-slam/04.jpg,/images/long-5-golden-slam/05.jpg,/images/long-5-golden-slam/06.jpg,/images/long-5-golden-slam/07.jpg,/images/long-5-golden-slam/08.jpg,/images/long-5-golden-slam/09.jpg"></td>
-      <td>Long 5 | Golden Slam</td>
-      <td style="text-align:right">$120</td>
-    </tr>
-<tr data-category="dhs">
-      <td><img src="/images/long-5x-fl-69/01.thumb.webp" data-full-src="/images/long-5x-fl-69/01.jpg" srcset="/images/long-5x-fl-69/01.thumb-240.webp 180w, /images/long-5x-fl-69/01.thumb-480.webp 360w, /images/long-5x-fl-69/01.thumb.webp 540w, /images/long-5x-fl-69/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Long 5x | FL" loading="lazy" data-gallery="/images/long-5x-fl-69/01.jpg,/images/long-5x-fl-69/02.jpg,/images/long-5x-fl-69/03.jpg,/images/long-5x-fl-69/04.jpg,/images/long-5x-fl-69/05.jpg,/images/long-5x-fl-69/06.jpg,/images/long-5x-fl-69/07.jpg"></td>
-      <td>Long 5x | FL</td>
-      <td style="text-align:right">$69</td>
     </tr>
 <tr data-category="butterfly">
       <td><img src="/images/taksim-h-code-cn-oversized-93g/01.thumb.webp" data-full-src="/images/taksim-h-code-cn-oversized-93g/01.webp" srcset="/images/taksim-h-code-cn-oversized-93g/01.thumb-240.webp 180w, /images/taksim-h-code-cn-oversized-93g/01.thumb-480.webp 360w, /images/taksim-h-code-cn-oversized-93g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Taksim | H-Code | CN | Oversized | 93g" loading="lazy" data-gallery="/images/taksim-h-code-cn-oversized-93g/01.webp,/images/taksim-h-code-cn-oversized-93g/02.webp,/images/taksim-h-code-cn-oversized-93g/03.webp,/images/taksim-h-code-cn-oversized-93g/04.jpg,/images/taksim-h-code-cn-oversized-93g/05.jpg,/images/taksim-h-code-cn-oversized-93g/06.jpg,/images/taksim-h-code-cn-oversized-93g/07.jpg"></td>
@@ -326,16 +246,6 @@ hide:
       <td style="text-align:right">$186</td>
     </tr>
 <tr data-category="butterfly">
-      <td><img src="/images/zhang-jk-szlc/01.thumb.webp" data-full-src="/images/zhang-jk-szlc/01.webp" srcset="/images/zhang-jk-szlc/01.thumb-240.webp 180w, /images/zhang-jk-szlc/01.thumb-480.webp 360w, /images/zhang-jk-szlc/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Zhang JK SZLC | V-Code | 91g" loading="lazy" data-gallery="/images/zhang-jk-szlc/01.webp,/images/zhang-jk-szlc/02.webp,/images/zhang-jk-szlc/03.jpg,/images/zhang-jk-szlc/04.jpg,/images/zhang-jk-szlc/05.jpg,/images/zhang-jk-szlc/06.jpg,/images/zhang-jk-szlc/07.jpg,/images/zhang-jk-szlc/08.jpg"></td>
-      <td>Zhang JK SZLC | V-Code | 91g</td>
-      <td style="text-align:right">$215</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/zhang-jk-szlc-y-code-cn-93g/01.thumb.webp" data-full-src="/images/zhang-jk-szlc-y-code-cn-93g/01.jpg" srcset="/images/zhang-jk-szlc-y-code-cn-93g/01.thumb-240.webp 180w, /images/zhang-jk-szlc-y-code-cn-93g/01.thumb-480.webp 360w, /images/zhang-jk-szlc-y-code-cn-93g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Zhang JK SZLC | Y-Code | 93g" loading="lazy" data-gallery="/images/zhang-jk-szlc-y-code-cn-93g/01.jpg,/images/zhang-jk-szlc-y-code-cn-93g/02.jpg,/images/zhang-jk-szlc-y-code-cn-93g/03.jpg,/images/zhang-jk-szlc-y-code-cn-93g/04.jpg,/images/zhang-jk-szlc-y-code-cn-93g/05.jpg,/images/zhang-jk-szlc-y-code-cn-93g/06.jpg,/images/zhang-jk-szlc-y-code-cn-93g/07.jpg"></td>
-      <td>Zhang JK SZLC | Y-Code | 93g</td>
-      <td style="text-align:right">$221</td>
-    </tr>
-<tr data-category="butterfly">
       <td><img src="/images/amultart-zlc/01.thumb.webp" data-full-src="/images/amultart-zlc/01.jpg" srcset="/images/amultart-zlc/01.thumb-240.webp 180w, /images/amultart-zlc/01.thumb-480.webp 360w, /images/amultart-zlc/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Amultart ZLC | X-Code | CN | 87g" loading="lazy" data-gallery="/images/amultart-zlc/01.jpg,/images/amultart-zlc/02.jpg,/images/amultart-zlc/03.jpg,/images/amultart-zlc/04.jpg,/images/amultart-zlc/05.jpg,/images/amultart-zlc/06.jpg,/images/amultart-zlc/07.jpg,/images/amultart-zlc/08.jpg"></td>
       <td>Amultart ZLC | X-Code | CN | 87g</td>
       <td style="text-align:right">$112</td>
@@ -359,11 +269,6 @@ hide:
       <td><img src="/images/donic-zhang-jike-original-carbon-de-91g/01.thumb.webp" data-full-src="/images/donic-zhang-jike-original-carbon-de-91g/01.jpg" srcset="/images/donic-zhang-jike-original-carbon-de-91g/01.thumb-240.webp 180w, /images/donic-zhang-jike-original-carbon-de-91g/01.thumb-480.webp 360w, /images/donic-zhang-jike-original-carbon-de-91g/01.thumb.webp 540w, /images/donic-zhang-jike-original-carbon-de-91g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DONIC Zhang Jike | Original Carbon | DE | 91g" loading="lazy" data-gallery="/images/donic-zhang-jike-original-carbon-de-91g/01.jpg,/images/donic-zhang-jike-original-carbon-de-91g/02.jpg,/images/donic-zhang-jike-original-carbon-de-91g/03.jpg,/images/donic-zhang-jike-original-carbon-de-91g/04.jpg,/images/donic-zhang-jike-original-carbon-de-91g/05.jpg,/images/donic-zhang-jike-original-carbon-de-91g/06.jpg"></td>
       <td>DONIC Zhang Jike | Original Carbon | DE | 91g</td>
       <td style="text-align:right">$153</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/harimoto-szlc-u-code-cn/01.thumb.webp" data-full-src="/images/harimoto-szlc-u-code-cn/01.jpg" srcset="/images/harimoto-szlc-u-code-cn/01.thumb-240.webp 180w, /images/harimoto-szlc-u-code-cn/01.thumb-480.webp 360w, /images/harimoto-szlc-u-code-cn/01.thumb.webp 540w, /images/harimoto-szlc-u-code-cn/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SZLC | U-Code | CN" loading="lazy" data-gallery="/images/harimoto-szlc-u-code-cn/01.jpg,/images/harimoto-szlc-u-code-cn/02.jpg,/images/harimoto-szlc-u-code-cn/03.jpg,/images/harimoto-szlc-u-code-cn/04.jpg,/images/harimoto-szlc-u-code-cn/05.jpg,/images/harimoto-szlc-u-code-cn/06.jpg,/images/harimoto-szlc-u-code-cn/07.jpg"></td>
-      <td>Harimoto SZLC | U-Code | CN</td>
-      <td style="text-align:right">$195</td>
     </tr>
 <tr data-added="2026-09-03" data-category="butterfly">
       <td><img src="/images/lin-gaoyuan-alc-t-code-cn-an-89g/01.thumb.webp" data-full-src="/images/lin-gaoyuan-alc-t-code-cn-an-89g/01.webp" srcset="/images/lin-gaoyuan-alc-t-code-cn-an-89g/01.thumb-240.webp 180w, /images/lin-gaoyuan-alc-t-code-cn-an-89g/01.thumb-480.webp 360w, /images/lin-gaoyuan-alc-t-code-cn-an-89g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Lin Gaoyuan ALC | T-Code | CN | AN | 89g" loading="lazy" data-gallery="/images/lin-gaoyuan-alc-t-code-cn-an-89g/01.webp,/images/lin-gaoyuan-alc-t-code-cn-an-89g/02.webp,/images/lin-gaoyuan-alc-t-code-cn-an-89g/03.jpg,/images/lin-gaoyuan-alc-t-code-cn-an-89g/04.jpg,/images/lin-gaoyuan-alc-t-code-cn-an-89g/05.jpg,/images/lin-gaoyuan-alc-t-code-cn-an-89g/06.jpg,/images/lin-gaoyuan-alc-t-code-cn-an-89g/07.jpg,/images/lin-gaoyuan-alc-t-code-cn-an-89g/08.jpg"></td>
@@ -414,11 +319,6 @@ hide:
       <td><img src="/images/dhs-n301-no-008-cs-85g/01.thumb.webp" data-full-src="/images/dhs-n301-no-008-cs-85g/01.jpg" srcset="/images/dhs-n301-no-008-cs-85g/01.thumb-240.webp 180w, /images/dhs-n301-no-008-cs-85g/01.thumb-480.webp 360w, /images/dhs-n301-no-008-cs-85g/01.thumb.webp 540w, /images/dhs-n301-no-008-cs-85g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DHS N301 | No.008 | CS | 85g" loading="lazy" data-gallery="/images/dhs-n301-no-008-cs-85g/01.jpg,/images/dhs-n301-no-008-cs-85g/02.jpg,/images/dhs-n301-no-008-cs-85g/03.jpg,/images/dhs-n301-no-008-cs-85g/04.jpg,/images/dhs-n301-no-008-cs-85g/05.jpg,/images/dhs-n301-no-008-cs-85g/06.jpg,/images/dhs-n301-no-008-cs-85g/07.jpg"></td>
       <td>DHS N301 | No.008 | CS | 85g</td>
       <td style="text-align:right">$200</td>
-    </tr>
-<tr data-category="butterfly">
-      <td><img src="/images/harimoto-zlc/01.thumb.webp" data-full-src="/images/harimoto-zlc/01.jpg" srcset="/images/harimoto-zlc/01.thumb-240.webp 180w, /images/harimoto-zlc/01.thumb-480.webp 360w, /images/harimoto-zlc/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto ZLC | CN | Y-Code | 84g" loading="lazy" data-gallery="/images/harimoto-zlc/01.jpg,/images/harimoto-zlc/02.jpg,/images/harimoto-zlc/03.jpg,/images/harimoto-zlc/04.jpg,/images/harimoto-zlc/05.jpg,/images/harimoto-zlc/06.jpg,/images/harimoto-zlc/07.jpg,/images/harimoto-zlc/08.jpg"></td>
-      <td>Harimoto ZLC | CN | Y-Code | 84g</td>
-      <td style="text-align:right">$119</td>
     </tr>
 <tr data-category="butterfly">
       <td><img src="/images/innerforce-layer-zlf-cn-q-code-86g/01.thumb.webp" data-full-src="/images/innerforce-layer-zlf-cn-q-code-86g/01.jpg" srcset="/images/innerforce-layer-zlf-cn-q-code-86g/01.thumb-240.webp 180w, /images/innerforce-layer-zlf-cn-q-code-86g/01.thumb-480.webp 360w, /images/innerforce-layer-zlf-cn-q-code-86g/01.thumb.webp 540w, /images/innerforce-layer-zlf-cn-q-code-86g/01.jpg 790w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Innerforce Layer ZLF | CN | Q-Code | 86g" loading="lazy" data-gallery="/images/innerforce-layer-zlf-cn-q-code-86g/01.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/02.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/03.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/04.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/05.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/06.jpg,/images/innerforce-layer-zlf-cn-q-code-86g/07.jpg"></td>
@@ -475,16 +375,6 @@ hide:
       <td>Yinhe CTTAA Special | 89g</td>
       <td style="text-align:right">$75</td>
     </tr>
-<tr data-added="2026-09-14" data-category="dhs">
-      <td><img src="/images/long-5x-cs-87g/01.thumb.webp" data-full-src="/images/long-5x-cs-87g/01.jpg" srcset="/images/long-5x-cs-87g/01.thumb-240.webp 180w, /images/long-5x-cs-87g/01.thumb-480.webp 360w, /images/long-5x-cs-87g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DHS Long 5x | CS | 87g | Without box" loading="lazy" data-gallery="/images/long-5x-cs-87g/01.jpg,/images/long-5x-cs-87g/02.jpg,/images/long-5x-cs-87g/03.jpg,/images/long-5x-cs-87g/04.jpg,/images/long-5x-cs-87g/05.jpg,/images/long-5x-cs-87g/06.jpg,/images/long-5x-cs-87g/07.jpg"></td>
-      <td>DHS Long 5x | CS | 87g | Without box</td>
-      <td style="text-align:right">$66</td>
-    </tr>
-<tr data-added="2026-09-20" data-category="butterfly">
-      <td><img src="/images/fan-zd-salc-x-code-cn-91g/01.thumb.webp" data-full-src="/images/fan-zd-salc-x-code-cn-91g/01.webp" srcset="/images/fan-zd-salc-x-code-cn-91g/01.thumb-240.webp 180w, /images/fan-zd-salc-x-code-cn-91g/01.thumb-480.webp 360w, /images/fan-zd-salc-x-code-cn-91g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | X-Code | CN | 91g | Without box" loading="lazy" data-gallery="/images/fan-zd-salc-x-code-cn-91g/01.webp,/images/fan-zd-salc-x-code-cn-91g/02.webp,/images/fan-zd-salc-x-code-cn-91g/03.jpg,/images/fan-zd-salc-x-code-cn-91g/04.jpg,/images/fan-zd-salc-x-code-cn-91g/05.jpg,/images/fan-zd-salc-x-code-cn-91g/06.jpg,/images/fan-zd-salc-x-code-cn-91g/07.jpg,/images/fan-zd-salc-x-code-cn-91g/08.jpg"></td>
-      <td>Fan ZD SALC | X-Code | CN | 91g | Without box</td>
-      <td style="text-align:right">$125</td>
-    </tr>
 <tr data-added="2026-09-22" data-category="butterfly">
       <td><img src="/images/butterfly-senkoh-ft-93g/01.thumb.webp" data-full-src="/images/butterfly-senkoh-ft-93g/01.webp" srcset="/images/butterfly-senkoh-ft-93g/01.thumb-240.webp 180w, /images/butterfly-senkoh-ft-93g/01.thumb-480.webp 360w, /images/butterfly-senkoh-ft-93g/01.thumb.webp 540w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Butterfly Senkoh FT | 93g | Without box" loading="lazy" data-gallery="/images/butterfly-senkoh-ft-93g/01.webp,/images/butterfly-senkoh-ft-93g/02.jpg,/images/butterfly-senkoh-ft-93g/03.jpg,/images/butterfly-senkoh-ft-93g/04.jpg,/images/butterfly-senkoh-ft-93g/05.jpg,/images/butterfly-senkoh-ft-93g/06.webp,/images/butterfly-senkoh-ft-93g/07.webp,/images/butterfly-senkoh-ft-93g/08.jpg"></td>
       <td>Butterfly Senkoh FT | 93g | Without box</td>
@@ -529,11 +419,6 @@ hide:
       <td><img src="/images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.thumb.webp" data-full-src="/images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.jpg" srcset="/images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.thumb.webp 540w, /images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.thumb-480.webp 360w, /images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.thumb-240.webp 180w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Effort 70th Anniversary | CN | V-Code | 85g | Without box" loading="lazy" data-gallery="/images/butterfly-effort-70th-anniversary-cn-v-code-85g/01.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/02.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/03.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/04.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/05.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/06.jpg,/images/butterfly-effort-70th-anniversary-cn-v-code-85g/07.jpg"></td>
       <td>Effort 70th Anniversary | CN | V-Code | 85g | Without box</td>
       <td style="text-align:right">$265</td>
-    </tr>
-<tr data-added="2026-10-07" data-category="dhs">
-      <td><img src="/images/long-5-golden-grand-slam-121/01.thumb.webp" data-full-src="/images/long-5-golden-grand-slam-121/01.jpg" srcset="/images/long-5-golden-grand-slam-121/01.thumb-240.webp 180w, /images/long-5-golden-grand-slam-121/01.thumb-480.webp 360w, /images/long-5-golden-grand-slam-121/01.thumb.webp 540w, /images/long-5-golden-grand-slam-121/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Long 5 | Golden Grand Slam | 89g" loading="lazy" data-gallery="/images/long-5-golden-grand-slam-121/01.jpg,/images/long-5-golden-grand-slam-121/02.jpg,/images/long-5-golden-grand-slam-121/03.jpg,/images/long-5-golden-grand-slam-121/04.jpg,/images/long-5-golden-grand-slam-121/05.jpg,/images/long-5-golden-grand-slam-121/06.jpg,/images/long-5-golden-grand-slam-121/07.jpg"></td>
-      <td>Long 5 | Golden Grand Slam | 89g</td>
-      <td style="text-align:right">$98</td>
     </tr>
 <tr data-added="2026-10-07" data-category="dhs">
       <td><img src="/images/w968-official-no-28/01.thumb.webp" data-full-src="/images/w968-official-no-28/01.jpg" srcset="/images/w968-official-no-28/01.thumb-240.webp 135w, /images/w968-official-no-28/01.thumb-480.webp 270w, /images/w968-official-no-28/01.thumb.webp 405w, /images/w968-official-no-28/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DHS W968 | No.28" loading="lazy" data-gallery="/images/w968-official-no-28/01.jpg,/images/w968-official-no-28/02.jpg,/images/w968-official-no-28/03.jpg,/images/w968-official-no-28/04.jpg,/images/w968-official-no-28/05.jpg,/images/w968-official-no-28/06.jpg,/images/w968-official-no-28/07.jpg,/images/w968-official-no-28/08.jpg"></td>
@@ -625,11 +510,6 @@ hide:
       <td>VICTAS | Koji Matsushita | FL | 87g</td>
       <td style="text-align:right">$50</td>
     </tr>
-<tr data-added="2026-10-28" data-category="butterfly">
-      <td><img src="/images/viscaria-v-code-cn-86g-without-box/01.thumb.webp" data-full-src="/images/viscaria-v-code-cn-86g-without-box/01.jpg" srcset="/images/viscaria-v-code-cn-86g-without-box/01.thumb-240.webp 180w, /images/viscaria-v-code-cn-86g-without-box/01.thumb-480.webp 360w, /images/viscaria-v-code-cn-86g-without-box/01.thumb.webp 540w, /images/viscaria-v-code-cn-86g-without-box/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Viscaria | V-Code | CN | 86g | Without box" loading="lazy" data-gallery="/images/viscaria-v-code-cn-86g-without-box/01.jpg,/images/viscaria-v-code-cn-86g-without-box/02.jpg,/images/viscaria-v-code-cn-86g-without-box/03.jpg,/images/viscaria-v-code-cn-86g-without-box/04.jpg,/images/viscaria-v-code-cn-86g-without-box/05.jpg,/images/viscaria-v-code-cn-86g-without-box/06.jpg,/images/viscaria-v-code-cn-86g-without-box/07.jpg,/images/viscaria-v-code-cn-86g-without-box/08.jpg"></td>
-      <td>Viscaria | V-Code | CN | 86g | Without box</td>
-      <td style="text-align:right">$88</td>
-    </tr>
 <tr data-added="2026-10-30" data-category="dhs">
       <td><img src="/images/dhs-long-5x-an-86-5g-original-box/01.thumb.webp" data-full-src="/images/dhs-long-5x-an-86-5g-original-box/01.jpg" srcset="/images/dhs-long-5x-an-86-5g-original-box/01.thumb-240.webp 180w, /images/dhs-long-5x-an-86-5g-original-box/01.thumb-480.webp 360w, /images/dhs-long-5x-an-86-5g-original-box/01.thumb.webp 540w, /images/dhs-long-5x-an-86-5g-original-box/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="DHS Long 5X | AN | 86.5g" loading="lazy" data-gallery="/images/dhs-long-5x-an-86-5g-original-box/01.jpg,/images/dhs-long-5x-an-86-5g-original-box/02.jpg,/images/dhs-long-5x-an-86-5g-original-box/03.jpg,/images/dhs-long-5x-an-86-5g-original-box/04.jpg,/images/dhs-long-5x-an-86-5g-original-box/05.jpg,/images/dhs-long-5x-an-86-5g-original-box/06.jpg,/images/dhs-long-5x-an-86-5g-original-box/07.jpg,/images/dhs-long-5x-an-86-5g-original-box/08.jpg"></td>
       <td>DHS Long 5X | AN | 86.5g</td>
@@ -640,25 +520,10 @@ hide:
       <td>W968 Golden Slam | No.17 | 88g</td>
       <td style="text-align:right">$283</td>
     </tr>
-<tr data-added="2026-11-06" data-category="butterfly">
-      <td><img src="/images/fan-zd-salc-y-code-cn-87g/01.thumb.webp" data-full-src="/images/fan-zd-salc-y-code-cn-87g/01.jpg" srcset="/images/fan-zd-salc-y-code-cn-87g/01.thumb-240.webp 180w, /images/fan-zd-salc-y-code-cn-87g/01.thumb-480.webp 360w, /images/fan-zd-salc-y-code-cn-87g/01.thumb.webp 540w, /images/fan-zd-salc-y-code-cn-87g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | Y-Code | CN | 87g" loading="lazy" data-gallery="/images/fan-zd-salc-y-code-cn-87g/01.jpg,/images/fan-zd-salc-y-code-cn-87g/02.jpg,/images/fan-zd-salc-y-code-cn-87g/03.jpg,/images/fan-zd-salc-y-code-cn-87g/04.jpg,/images/fan-zd-salc-y-code-cn-87g/05.jpg,/images/fan-zd-salc-y-code-cn-87g/06.jpg,/images/fan-zd-salc-y-code-cn-87g/07.jpg"></td>
-      <td>Fan ZD SALC | Y-Code | CN | 87g</td>
-      <td style="text-align:right">$170</td>
-    </tr>
-<tr data-added="2026-11-07" data-category="butterfly">
-      <td><img src="/images/fan-zd-alc-y-code-jp/01.thumb.webp" data-full-src="/images/fan-zd-alc-y-code-jp/01.jpg" srcset="/images/fan-zd-alc-y-code-jp/01.thumb-240.webp 180w, /images/fan-zd-alc-y-code-jp/01.thumb-480.webp 360w, /images/fan-zd-alc-y-code-jp/01.thumb.webp 540w, /images/fan-zd-alc-y-code-jp/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD ALC | Y-Code | JP" loading="lazy" data-gallery="/images/fan-zd-alc-y-code-jp/01.jpg,/images/fan-zd-alc-y-code-jp/02.jpg,/images/fan-zd-alc-y-code-jp/03.jpg,/images/fan-zd-alc-y-code-jp/04.jpg,/images/fan-zd-alc-y-code-jp/05.jpg,/images/fan-zd-alc-y-code-jp/06.jpg,/images/fan-zd-alc-y-code-jp/07.jpg,/images/fan-zd-alc-y-code-jp/08.jpg"></td>
-      <td>Fan ZD ALC | Y-Code | JP</td>
-      <td style="text-align:right">$92</td>
-    </tr>
 <tr data-added="2026-11-07" data-category="dhs">
       <td><img src="/images/hurricane-king-fl-91g/01.thumb.webp" data-full-src="/images/hurricane-king-fl-91g/01.jpg" srcset="/images/hurricane-king-fl-91g/01.thumb-240.webp 180w, /images/hurricane-king-fl-91g/01.thumb-480.webp 360w, /images/hurricane-king-fl-91g/01.thumb.webp 540w, /images/hurricane-king-fl-91g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Hurricane King | FL | 91g" loading="lazy" data-gallery="/images/hurricane-king-fl-91g/01.jpg,/images/hurricane-king-fl-91g/02.jpg,/images/hurricane-king-fl-91g/03.jpg,/images/hurricane-king-fl-91g/04.jpg,/images/hurricane-king-fl-91g/05.jpg,/images/hurricane-king-fl-91g/06.jpg,/images/hurricane-king-fl-91g/07.jpg,/images/hurricane-king-fl-91g/08.jpg"></td>
       <td>Hurricane King | FL | 91g</td>
       <td style="text-align:right">$59</td>
-    </tr>
-<tr data-added="2026-11-09" data-category="butterfly">
-      <td><img src="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb.webp" data-full-src="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg" srcset="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb-240.webp 180w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb-480.webp 360w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb.webp 540w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SZLC | Old U-Code | CN | 86g | Without box | Edge repaired" loading="lazy" data-gallery="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/02.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/03.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/04.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/05.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/06.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/07.jpg"></td>
-      <td>Harimoto SZLC | Old U-Code | CN | 86g | Without box | Edge repaired</td>
-      <td style="text-align:right">$139</td>
     </tr>
 <tr data-added="2026-11-11" data-category="dhs">
       <td><img src="/images/hurricane-king-wang-chuqin-fl-89g/01.thumb.webp" data-full-src="/images/hurricane-king-wang-chuqin-fl-89g/01.jpg" srcset="/images/hurricane-king-wang-chuqin-fl-89g/01.thumb-240.webp 180w, /images/hurricane-king-wang-chuqin-fl-89g/01.thumb-480.webp 360w, /images/hurricane-king-wang-chuqin-fl-89g/01.thumb.webp 540w, /images/hurricane-king-wang-chuqin-fl-89g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Hurricane King (Wang Chuqin) | FL | 89g" loading="lazy" data-gallery="/images/hurricane-king-wang-chuqin-fl-89g/01.jpg,/images/hurricane-king-wang-chuqin-fl-89g/02.jpg,/images/hurricane-king-wang-chuqin-fl-89g/03.jpg,/images/hurricane-king-wang-chuqin-fl-89g/04.jpg,/images/hurricane-king-wang-chuqin-fl-89g/05.jpg,/images/hurricane-king-wang-chuqin-fl-89g/06.jpg"></td>
@@ -689,16 +554,6 @@ hide:
       <td><img src="/images/harimoto-alc-w-code-cn-89g/01.thumb.webp" data-full-src="/images/harimoto-alc-w-code-cn-89g/01.jpg" srcset="/images/harimoto-alc-w-code-cn-89g/01.thumb-240.webp 135w, /images/harimoto-alc-w-code-cn-89g/01.thumb-480.webp 270w, /images/harimoto-alc-w-code-cn-89g/01.thumb.webp 405w, /images/harimoto-alc-w-code-cn-89g/01.jpg 1080w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto ALC | W-Code | CN | 89g" loading="lazy" data-gallery="/images/harimoto-alc-w-code-cn-89g/01.jpg,/images/harimoto-alc-w-code-cn-89g/02.jpg,/images/harimoto-alc-w-code-cn-89g/03.jpg,/images/harimoto-alc-w-code-cn-89g/04.jpg,/images/harimoto-alc-w-code-cn-89g/05.jpg,/images/harimoto-alc-w-code-cn-89g/06.jpg,/images/harimoto-alc-w-code-cn-89g/07.jpg"></td>
       <td>Harimoto ALC | W-Code | CN | 89g</td>
       <td style="text-align:right">$93</td>
-    </tr>
-<tr data-added="2026-11-19" data-category="butterfly">
-      <td><img src="/images/fan-zd-salc-k-code-jp-89g-2/01.thumb.webp" data-full-src="/images/fan-zd-salc-k-code-jp-89g-2/01.jpg" srcset="/images/fan-zd-salc-k-code-jp-89g-2/01.thumb-240.webp 180w, /images/fan-zd-salc-k-code-jp-89g-2/01.thumb-480.webp 360w, /images/fan-zd-salc-k-code-jp-89g-2/01.thumb.webp 540w, /images/fan-zd-salc-k-code-jp-89g-2/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | K-Code | JP | 89g" loading="lazy" data-gallery="/images/fan-zd-salc-k-code-jp-89g-2/01.jpg,/images/fan-zd-salc-k-code-jp-89g-2/02.jpg,/images/fan-zd-salc-k-code-jp-89g-2/03.jpg,/images/fan-zd-salc-k-code-jp-89g-2/04.jpg,/images/fan-zd-salc-k-code-jp-89g-2/05.jpg,/images/fan-zd-salc-k-code-jp-89g-2/06.jpg"></td>
-      <td>Fan ZD SALC | K-Code | JP | 89g</td>
-      <td style="text-align:right">$123</td>
-    </tr>
-<tr data-added="2026-11-19" data-category="butterfly">
-      <td><img src="/images/fan-zd-salc-x-code-jp-90g/01.thumb.webp" data-full-src="/images/fan-zd-salc-x-code-jp-90g/01.jpg" srcset="/images/fan-zd-salc-x-code-jp-90g/01.thumb-240.webp 180w, /images/fan-zd-salc-x-code-jp-90g/01.thumb-480.webp 360w, /images/fan-zd-salc-x-code-jp-90g/01.thumb.webp 540w, /images/fan-zd-salc-x-code-jp-90g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Fan ZD SALC | X-Code | JP | 90g" loading="lazy" data-gallery="/images/fan-zd-salc-x-code-jp-90g/01.jpg,/images/fan-zd-salc-x-code-jp-90g/02.jpg,/images/fan-zd-salc-x-code-jp-90g/03.jpg,/images/fan-zd-salc-x-code-jp-90g/04.jpg,/images/fan-zd-salc-x-code-jp-90g/05.jpg,/images/fan-zd-salc-x-code-jp-90g/06.jpg,/images/fan-zd-salc-x-code-jp-90g/07.jpg,/images/fan-zd-salc-x-code-jp-90g/08.jpg"></td>
-      <td>Fan ZD SALC | X-Code | JP | 90g</td>
-      <td style="text-align:right">$121</td>
     </tr>
 <tr data-added="2026-11-22" data-category="butterfly">
       <td><img src="/images/boll-alc-w-code-cn-88g/01.thumb.webp" data-full-src="/images/boll-alc-w-code-cn-88g/01.jpg" srcset="/images/boll-alc-w-code-cn-88g/01.thumb-240.webp 180w, /images/boll-alc-w-code-cn-88g/01.thumb-480.webp 360w, /images/boll-alc-w-code-cn-88g/01.thumb.webp 540w, /images/boll-alc-w-code-cn-88g/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Boll ALC | W-Code | CN | 88g" loading="lazy" data-gallery="/images/boll-alc-w-code-cn-88g/01.jpg,/images/boll-alc-w-code-cn-88g/02.jpg,/images/boll-alc-w-code-cn-88g/03.jpg,/images/boll-alc-w-code-cn-88g/04.jpg,/images/boll-alc-w-code-cn-88g/05.jpg,/images/boll-alc-w-code-cn-88g/06.jpg,/images/boll-alc-w-code-cn-88g/07.jpg"></td>
