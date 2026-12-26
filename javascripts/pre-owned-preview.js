@@ -481,7 +481,7 @@
           return;
         }
       }
-      var card = e.target.closest("#pre-owned-grid .mg-preowned-card, #gear-library-grid .mg-preowned-card, #popular-gear-grid .mg-preowned-card, .mg-sb .mg-card--player");
+      var card = e.target.closest("#gear-library-grid .mg-preowned-card, #popular-gear-grid .mg-preowned-card, .mg-sb .mg-card--player");
       if (!card) return;
       // Catalogue titles are for reading and copying; the photo and the rest
       // of the tile still open the quick view.
