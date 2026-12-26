@@ -364,6 +364,19 @@
           root._open(items, start);
         });
 
+        // /pre-owned/ cards open the photo lightbox directly — no quick-view
+        // modal. Clicking anywhere on the tile except a control does the same
+        // as clicking its cover.
+        var preownedCard = img.closest("#pre-owned-grid .mg-preowned-card");
+        if (preownedCard && preownedCard.dataset.mgLightboxCardBound !== "1") {
+          preownedCard.dataset.mgLightboxCardBound = "1";
+          preownedCard.addEventListener("click", function (e) {
+            if (e.target.closest("button, a, select, option, label, input, textarea")) return;
+            e.preventDefault();
+            root._open(items, 0);
+          });
+        }
+
         // The card's "View photo(s)" link opens the same set the image does,
         // instead of navigating off to a bare JPEG.
         var zoomLink = cardScope && cardScope.querySelector(".mg-card__zoom");
