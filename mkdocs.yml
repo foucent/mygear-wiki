@@ -211,7 +211,7 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js?v=20261226-2
+  - javascripts/preowned-grid.js?v=20261226-3
   - javascripts/gallery-lightbox.js?v=20261226
   # Quick view for library / Popular Gear / player cards; /pre-owned/ cards open the lightbox directly.
   - javascripts/pre-owned-preview.js?v=20261226-2

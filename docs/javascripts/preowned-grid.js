@@ -239,8 +239,12 @@
       var priceUpdatedDays = daysSinceAdded(tr.getAttribute("data-price-updated"));
       var priceUpdated =
         priceUpdatedDays !== null && priceUpdatedDays < PRICE_UPDATED_DAYS;
+      // Free shipping is a /pre-owned/ shelf rule only; the Gear library
+      // also uses data-shelf="1" but carries new-gear cards that must stay
+      // untouched.
       var freeShipping =
-        shelf && !sold && category === "dhs" && price >= FREE_SHIPPING_MIN;
+        shelf && gridId === "pre-owned-grid" && !sold &&
+        category === "dhs" && price >= FREE_SHIPPING_MIN;
 
       total += 1;
       // A held blade is spoken for, so it is not counted as available stock.
