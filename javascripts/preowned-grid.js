@@ -3,6 +3,8 @@
   // A row carrying data-price-updated stays in the front run with a badge for
   // this many days.
   var PRICE_UPDATED_DAYS = 14;
+  // DHS pre-owned blades at or above this price ship free on /pre-owned/.
+  var FREE_SHIPPING_MIN = 250;
 
   function $(sel, root) {
     return (root || document).querySelector(sel);
@@ -237,6 +239,8 @@
       var priceUpdatedDays = daysSinceAdded(tr.getAttribute("data-price-updated"));
       var priceUpdated =
         priceUpdatedDays !== null && priceUpdatedDays < PRICE_UPDATED_DAYS;
+      var freeShipping =
+        shelf && !sold && category === "dhs" && price >= FREE_SHIPPING_MIN;
 
       total += 1;
       // A held blade is spoken for, so it is not counted as available stock.
@@ -259,6 +263,7 @@
       card.dataset.price = String(price);
       if (sold) card.dataset.sold = "1";
       if (reserved) card.dataset.reserved = reservedFor;
+      if (freeShipping) card.setAttribute("data-free-shipping", "1");
       // The brand and product type the row carries; the toolbar reads both.
       if (tr.getAttribute("data-category")) {
         card.setAttribute("data-category", tr.getAttribute("data-category"));
@@ -318,6 +323,12 @@
           "mg-preowned-card__badge mg-preowned-card__badge--updated";
         updatedBadge.textContent = "Price updated";
         media.appendChild(updatedBadge);
+      }
+      if (freeShipping) {
+        var shipBadge = document.createElement("span");
+        shipBadge.className = "mg-preowned-card__free-ship";
+        shipBadge.textContent = "Free shipping";
+        media.appendChild(shipBadge);
       }
 
       var title = document.createElement("h3");
@@ -406,6 +417,10 @@
         cta.setAttribute("data-price", String(price));
         cta.setAttribute("data-unique", "1");
         cta.innerHTML = "<span aria-hidden='true'>+</span><span>Add to cart</span>";
+      }
+
+      if (freeShipping && cta.classList.contains("mg-cart-add")) {
+        cta.setAttribute("data-free-shipping", "1");
       }
 
       card.appendChild(media);
