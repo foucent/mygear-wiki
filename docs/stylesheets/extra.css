@@ -3207,6 +3207,11 @@ html.md-no-js .md-typeset .mg-bio__toggle {
     width: 1.35rem;
     height: 1.35rem;
   }
+  /* Keep the footer email and copyright clear of the two fixed buttons
+     (bottom 1rem + WhatsApp 3.1rem + gap + cart 3.1rem) at the end of a scroll. */
+  .md-footer-meta {
+    padding-bottom: 9rem;
+  }
 }
 
 /* Home: the Hot Gear grid that used to sit here is gone. Its twelve cards were

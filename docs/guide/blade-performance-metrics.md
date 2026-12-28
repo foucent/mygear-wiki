@@ -3,7 +3,7 @@ title: "Table Tennis Blade Performance Metrics: Speed, Spin & Feel"
 icon: material/chart-bar
 description: "Understand six table tennis blade performance metrics — speed, spin, control, hitting feel, power and reserve power — and match them to your level and style."
 imported: 2026-07-22
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -12,9 +12,9 @@ updated: "2026-12-25"
 
 # Blade Performance Metrics
 
-> **Quick answer:** Judge a blade on **six metrics**: speed, spin, control, hitting feel, power and reserve power (dijin). Match them to your level and playing distance instead of buying the fastest blade on paper; learners need control, while off-table loopers need reserve power.
+> **Quick answer:** Judge a blade on **six metrics**: speed, spin, control, hitting feel, power and reserve power (dijin / 底劲). Match them to your level and playing distance instead of buying the fastest blade on paper; learners need control, while off-table loopers need reserve power.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 When you shop for a blade, brand and looks matter less than the playing qualities underneath. Beyond [elasticity, hardness, and core wood](blade-feel-fundamentals.md), these six metrics usually decide whether a blade fits your level and style.
 
@@ -24,7 +24,7 @@ When you shop for a blade, brand and looks matter less than the playing qualitie
 
 **Speed** here means the first kick off the blade—how quickly the ball leaves the racket, and how short the dwell feels.
 
-A **crisp / springy** (`脆弹`) feel usually signals high speed: you do not need a big swing for the ball to fly out fast.
+A **crisp / springy** (脆弹) feel usually signals high speed: you do not need a big swing for the ball to fly out fast. Where that first kick comes from is a structural question too — see [all-wood, outer fiber and inner fiber blade structures](choosing-blade-structure.md).
 
 That can be a problem early on. If your stroke is still unstable, a very fast blade often makes timing and contact quality worse. Many beginners—and many loopers—prefer a blade that is a bit slower, so the ball stays on the racket longer and they can build a better arc.
 
@@ -82,9 +82,9 @@ If your game depends on finishing points with big swings, pay attention to that 
 
 ---
 
-## 6. Reserve Power (`底劲`)
+## 6. Reserve Power (底劲)
 
-**Reserve power** (often called *dijin* / 底劲) is the blade’s performance when you are forced **mid-to-far from the table**.
+**Reserve power** (often called dijin / 底劲) is the blade’s performance when you are forced **mid-to-far from the table**. This is where [inner fiber construction](choosing-blade-structure.md) earns its keep: placing the fiber deeper lets the blade hold its speed and threat once you drift back.
 
 A blade with strong reserve power still keeps:
 
@@ -118,7 +118,7 @@ A good blade is rarely the “fastest” or “spiniest” on paper. It is the o
 
 Speed is the first kick off the blade and how short the dwell feels; spin is the result of blade deformation plus rubber grip; control measures how manageable the blade is on small-force shots such as pushes, soft blocks and touch play.
 
-### What is reserve power (dijin)?
+### What is reserve power (dijin / 底劲)?
 
 Reserve power is how well a blade still performs when you are forced mid-to-far from the table. A blade with strong reserve power keeps decent speed and threat on loops and counters instead of feeling empty once you drift back.
 

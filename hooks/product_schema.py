@@ -121,6 +121,12 @@ ARTICLES = {
     "rubber-lifespan-and-durability": (
         "How Long Do Table Tennis Rubbers Last?",
         None),
+    "accelerating-with-gear": (
+        "Accelerating With Gear",
+        "images/gear-acceleration/01.jpg"),
+    "choosing-blade-structure": (
+        "How to Choose a Table Tennis Blade: All-Wood, Outer Fiber, and Inner Fiber",
+        "images/choosing-blade-structure/01.webp"),
 }
 
 

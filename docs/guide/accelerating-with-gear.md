@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/5bO144tg63pQ-ERPqc4qAQ
 source_title: "谈谈器材“加速”的问题"
 imported: 2026-07-14
 description: "How to accelerate table tennis shots with better footwork, shoe choice, blade and rubber elasticity, and lighter setups — practical gear tips from MyGear.Top."
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -16,17 +16,17 @@ updated: "2026-12-25"
 
 > **Quick answer:** Acceleration starts with footwork, early reading and loose hands; gear helps through **shoes**, **racket elasticity** and **total weight**. Pick shoes that start and stop cleanly, move to springier gear only when you can control it, and lighten the setup if swing tempo is dragging.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 “Acceleration” is first a **technique** story—better footwork, earlier reads, looser hands. Gear can still help. Three practical levers: **shoes**, **racket elasticity**, and **weight**.
 
-![Training shoes / movement setup context](../images/gear-acceleration/01.jpg)
+![White and pink Asics Attack Hyperbeat 4 table tennis shoe, side view](../images/gear-acceleration/01.jpg)
 
 ---
 
 ## 1. Start from the feet
 
-In major events you sometimes see Liu Shiwen or Chen Meng cover shoe logos with tape when personal favorites conflict with sponsors. Chen Meng’s Asics **Hyperbeat 4** (轻快王 / quick-launch line) is known for a fast first step. Mizuno **Crossmatch Plio**-class shoes earn “barefoot feel + quick start” reputations at strong value.
+In major events you sometimes see Liu Shiwen or Chen Meng cover shoe logos with tape when personal favorites conflict with sponsors. Chen Meng’s Asics **Hyperbeat 4** (quick-launch line) is known for a fast first step. Mizuno **Crossmatch Plio**-class shoes earn “barefoot feel + quick start” reputations at strong value.
 
 | Player type | Shoe lean |
 | --- | --- |
@@ -39,16 +39,16 @@ Stable, sticky first steps quietly stabilize your hands. If your footwork shoe h
 
 ## 2. Blade and rubber spring
 
-Racket elasticity is **trainable**. Players moving from ordinary ALC-style boards to outer **SZLC**, from market Hurricane Long 5 to **W968**, or from retail Butterfly to specials (inner or outer) usually feel a jump in rebound—and need days/weeks to own it.
+Racket elasticity is **trainable**. Players moving from ordinary ALC-style boards to outer **SZLC**, or from market Hurricane Long 5 to **W968**, usually feel a jump in rebound—and need days/weeks to own it.
 
 That spring can mean:
 
 - Faster borrowed pace and better block support
 - Stronger deformation store → burst and reserve power when you commit
 
-![More elastic offensive blade + rubber combo](../images/gear-acceleration/02.jpg)
+![Close-up of two wooden table tennis racket handles with Butterfly J.T.T.A.A. emblems, one red-and-grey and one blue](../images/gear-acceleration/02.jpg)
 
-You rarely get “max spring + zero adaptation cost.” Stronger players adapt faster. Rubber works the same way—habits block adaptation more than physics does. Moving ALC → SALC, or china tacky → mild-tack outers, is an intentional speed trade you practice into.
+You rarely get “max spring + zero adaptation cost.” Stronger players adapt faster. Rubber works the same way—habits block adaptation more than physics does. Moving ALC → SALC, or **Chinese tacky rubbers** → mild-tack outer rubbers, is an intentional speed trade you practice into.
 
 Slow gear can feel more faithful and controllable, but it can also mean **not enough finishing threat**—especially if spin and raw force are not your strengths. Then speed + placement become your injury-free upgrade path.
 
@@ -65,7 +65,7 @@ Pros often stack kits past **200 g** and adapt with huge training loads. Amateur
 
 Trade-off: lighter equipment often thins ball quality. Check whether your game is built more on **spin + mass**, or on **two-wing swing cadence**.
 
-![Lighter assembled racket for freer swings](../images/gear-acceleration/03.jpg)
+![Black and red table tennis rubbers on two blades shown side by side in a hand](../images/gear-acceleration/03.jpg)
 
 ---
 

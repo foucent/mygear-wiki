@@ -2353,7 +2353,7 @@
   text-align: center;
 }
 
-.mg-footer-email {
+.md-footer-meta .mg-footer-email {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -2367,7 +2367,7 @@
   line-height: 1.5;
 }
 
-.mg-footer-email a {
+.md-footer-meta .mg-footer-email a {
   color: #fff;
   text-decoration: underline;
   text-underline-offset: 3px;
