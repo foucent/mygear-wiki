@@ -300,3 +300,17 @@ body:has(.mg-mylure-style) .md-typeset .mg-gallery img {
 body:has(.mg-mylure-style) .md-typeset blockquote p + p {
   margin-top: 10px;
 }
+
+/* The article palette above also reaches the global footer (it is .md-typeset
+   too); restore the footer's white-on-black link and copyright colours. */
+body:has(.mg-mylure-style) .md-footer-meta .mg-footer-email {
+  color: #fff;
+}
+
+body:has(.mg-mylure-style) .md-footer-meta .mg-footer-email a {
+  color: #fff;
+}
+
+body:has(.mg-mylure-style) .md-footer-meta .mg-footer-copyright {
+  color: rgba(255, 255, 255, 0.58);
+}
