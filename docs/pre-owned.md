@@ -45,6 +45,11 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-28" data-category="butterfly">
+      <td><img src="/images/taksim-x-cn-old-l-code-big-round-logo/01.thumb.webp" data-full-src="/images/taksim-x-cn-old-l-code-big-round-logo/01.jpg" alt="Taksim X | CN | Old L-Code | Oversized | Big Round Logo | Large/Small Tail Logo" loading="lazy" data-gallery="/images/taksim-x-cn-old-l-code-big-round-logo/01.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/02.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/03.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/04.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/05.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/06.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/07.jpg"></td>
+      <td>Taksim X | CN | Old L-Code | Oversized | Big Round Logo | Large/Small Tail Logo</td>
+      <td style="text-align:right">$216</td>
+    </tr>
 <tr data-added="2026-12-26" data-category="dhs">
       <td><img src="/images/dhs-bo-2x-carbon-b2x-p-91g/01.thumb.webp" data-full-src="/images/dhs-bo-2x-carbon-b2x-p-91g/01.jpg" alt="DHS Bo 2X Carbon B2X-P | 91g" loading="lazy" data-gallery="/images/dhs-bo-2x-carbon-b2x-p-91g/01.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/02.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/03.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/04.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/05.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/06.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/07.jpg,/images/dhs-bo-2x-carbon-b2x-p-91g/08.jpg"></td>
       <td>DHS Bo 2X Carbon B2X-P | 91g</td>
