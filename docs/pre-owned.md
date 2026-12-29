@@ -45,6 +45,11 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-29" data-category="dhs">
+      <td><img src="/images/dhs-s968-no-025-89g/01.thumb.webp" data-full-src="/images/dhs-s968-no-025-89g/01.jpg" alt="DHS S968 | Sun Yingsha | No.025 | FL | 6.05mm | 89g" loading="lazy" data-gallery="/images/dhs-s968-no-025-89g/01.jpg,/images/dhs-s968-no-025-89g/02.jpg,/images/dhs-s968-no-025-89g/03.jpg,/images/dhs-s968-no-025-89g/04.jpg,/images/dhs-s968-no-025-89g/05.jpg,/images/dhs-s968-no-025-89g/06.jpg,/images/dhs-s968-no-025-89g/07.jpg,/images/dhs-s968-no-025-89g/08.jpg"></td>
+      <td>DHS S968 | Sun Yingsha | No.025 | FL | 6.05mm | 89g</td>
+      <td style="text-align:right">$238</td>
+    </tr>
 <tr data-added="2026-12-28" data-category="butterfly">
       <td><img src="/images/taksim-x-cn-old-l-code-big-round-logo/01.thumb.webp" data-full-src="/images/taksim-x-cn-old-l-code-big-round-logo/01.jpg" alt="Taksim X | CN | Old L-Code | Oversized | Big Round Logo | Large/Small Tail Logo" loading="lazy" data-gallery="/images/taksim-x-cn-old-l-code-big-round-logo/01.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/02.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/03.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/04.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/05.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/06.jpg,/images/taksim-x-cn-old-l-code-big-round-logo/07.jpg"></td>
       <td>Taksim X | CN | Old L-Code | Oversized | Big Round Logo | Large/Small Tail Logo</td>
