@@ -5,7 +5,7 @@ source_url: https://mygear.top/blue-sponge-vs-orange-sponge-choosing-the-right-h
 source_title: "Blue Sponge vs. Orange Sponge: Choosing the Right Hurricane 3"
 imported: 2026-07-14
 description: "Hurricane 3 Blue (No. 22) vs Orange (No. 20) sponge: differences in speed, dwell, spin, bottoming out, blade pairing and which suits your playing level."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,9 +14,9 @@ updated: "2026-12-25"
 
 # Hurricane 3: Blue Sponge vs Orange Sponge
 
-> **Quick answer:** **Orange (No. 20)** is crisp and forgiving with faster first speed; **Blue (No. 22)** is denser and needs more swing, rewarding you with longer dwell and a dipping arc. Start with Orange and move to Blue only if you consistently bottom it out. Catalog: Neo Hurricane 3 $21, Provincial Orange $28, Provincial Blue $33.
+> **Quick answer:** **Orange (No. 20)** is crisp and forgiving with faster first speed; **Blue (No. 22)** is denser and needs more swing, rewarding you with longer dwell and a dipping arc. Start with Orange and move to Blue only if you consistently bottom it out. Gear reference prices: Neo Hurricane 3 $21, Provincial Orange $28, Provincial Blue $33; confirm before payment.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 For amateurs, Hurricane 3 sponge choice is not a color preference—it is matching sponge physics to your blade and swing. Factory codes matter: **Orange ≈ No. 20**, **Blue ≈ No. 22**.
 
@@ -77,11 +77,13 @@ Blue’s extra dwell feeds spin and “floor,” but only if you can load the sp
 | Softer / more flexible (e.g. Fan Zhendong ALC, Lin Gaoyuan ALC) | **Orange** to add usable first speed |
 | Stiffer / Super ALC-class (e.g. Viscaria Super ALC) | **Blue** — wood kicks; sponge adds dwell so the ball spins instead of floating off |
 
+For the full setup framework, see the [blade and rubber pairing guide](/guide/blade-rubber-pairing/).
+
 ---
 
 ## Boost and progression
 
-Both factory sheets are meant for a boosted lifecycle. Boosting opens the sponge and unlocks elasticity—see [Boosting Truth](boosting-truth.md).
+Both factory sheets are meant for a boosted lifecycle. Boosting opens the sponge and unlocks elasticity—see [Boosting Truth](/guide/boosting-truth/).
 
 **Path:** Orange to lock in form → Blue once Orange is bottomed out and you need more ceiling.
 

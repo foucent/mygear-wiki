@@ -4,8 +4,8 @@ icon: material/swap-horizontal
 source_url: https://mp.weixin.qq.com/s/T0yAzaWtrasS8_tSLJ1ROQ
 source_title: "每周乒器观察 217：张本SZLC和SALC的区别"
 imported: 2026-07-14
-description: "Harimoto SZLC vs SALC compared: same inner fiber and kiri core, but 6.2 mm vs 5.9 mm fiber and thickness change speed, hold and spin. Which suits you?"
-updated: "2026-12-25"
+description: "Harimoto SZLC vs SALC compared: same inner fiber and paulownia core, but 6.2 mm vs 5.9 mm fiber and thickness change speed, hold and spin. Which suits you?"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,13 +14,13 @@ updated: "2026-12-25"
 
 # Harimoto SZLC vs SALC
 
-> **Quick answer:** Both Super Harimoto blades use inner fiber + kiri core; **SZLC is 6.2 mm** with a faster, springier fiber, while **SALC is 5.9 mm** with longer hold and easier spin. Choose SZLC for first speed and snappy release, SALC for loaded arcs. The Harimoto Tomokazu Innerforce Super ALC is $168 in the Catalog.
+> **Quick answer:** Both Super Harimoto blades use inner fiber + paulownia core; **SZLC is 6.2 mm** with a faster, springier fiber, while **SALC is 5.9 mm** with longer hold and easier spin. Choose SZLC for first speed and snappy release, SALC for loaded arcs. The Harimoto Tomokazu Innerforce Super ALC is $168 on Gear (reference price; confirm before payment).
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
-Two Butterfly “Super Harimoto” inner blades look almost identical on paper: **inner fiber + kiri core**. The real differences are fiber type and thickness—and those small numbers change speed, hold, and soft/hard feel more than people expect.
+Two Butterfly “Super Harimoto” inner blades look almost identical on paper: **inner fiber + paulownia core**. The real differences are fiber type and thickness—and those small numbers change speed, hold, and soft/hard feel more than people expect.
 
-![Assembled Butterfly-style setup](../images/szlc-salc-tourney/01.jpg)
+![Red rubber sheet mounted on a Butterfly Harimoto blade with a blue-and-yellow handle](../images/szlc-salc-tourney/01.jpg)
 
 ---
 
@@ -28,13 +28,13 @@ Two Butterfly “Super Harimoto” inner blades look almost identical on paper: 
 
 | | Harimoto **SZLC** | Harimoto **SALC** |
 | --- | --- | --- |
-| Layup | Inner fiber + **kiri** core | Inner fiber + **kiri** core |
+| Layup | Inner fiber + **paulownia** core | Inner fiber + **paulownia** core |
 | Fiber | **SZLC** | **SALC** |
 | Thickness (listed) | **6.2 mm** | **5.9 mm** |
 | Fiber character | Tougher / higher rebound, faster | Longer pause on contact, easier spin |
 | Speed : arc (rough read) | ~**6 : 4** | ~**4 : 6** |
 
-A **0.3 mm** thickness gap is huge on a blade. It pushes hardness feel and spring:
+A **0.3 mm** thickness gap is huge on a blade — see [blade thickness and flatness](/guide/blade-thickness-and-flatness/) for how thickness changes penetration. It pushes hardness feel and spring:
 
 - Thicker blank → easier high rebound
 - Thinner blank → softer, more dwell-oriented feel
@@ -57,7 +57,7 @@ For the two Super Harimotos, start with the simple matrix: **SZLC = faster / spr
 
 ### What is the difference between Harimoto SZLC and SALC?
 
-Both use inner fiber and a kiri core, but SZLC has SZLC fiber at 6.2 mm while SALC has SALC fiber at 5.9 mm. SZLC feels faster and springier, while SALC gives a longer pause on contact and easier spin.
+Both use inner fiber and a paulownia core, but SZLC has SZLC fiber at 6.2 mm while SALC has SALC fiber at 5.9 mm. SZLC feels faster and springier, while SALC gives a longer pause on contact and easier spin.
 
 ### Which Super Harimoto is better for looping?
 

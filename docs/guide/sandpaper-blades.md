@@ -2,7 +2,7 @@
 icon: material/table-tennis
 title: "Table Tennis Blade Sandpaper: Grit Guide, Uses & Risks"
 description: "Sanding a table tennis blade face? See grit sizes, edge prep, splinter fixes, wood-type limits, and when to avoid sandpaper or keep the factory sealer."
-updated: "2026-12-22"
+updated: "2026-12-29"
 source_url: "https://mp.weixin.qq.com/s/8gg6VEhxI1XwTj0GLMs1_A"
 source_title: "聊聊“砂板”（打磨板面）"
 imported: 2026-12-22
@@ -13,6 +13,10 @@ imported: 2026-12-22
 <p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
 # Sanding a Table Tennis Blade Face: What It Fixes and What It Ruins
+
+> **Quick answer:** Light sanding with 600–1000 grit on a flat block can fix a lifted fiber, sharp edge or glue ridge; heavy sanding thins the face ply, reduces dwell and spin, and risks exposing fiber. Keep Butterfly's factory sealer and sand only the problem spot.
+>
+> **Next step:** [How to Match a Blade and Rubbers](/guide/blade-rubber-pairing/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 Table tennis blade sandpaper means sanding the wooden blade face — not the separate sport of sandpaper table tennis. Light, controlled sanding can fix a lifted fiber or smooth an edge; heavy sanding removes support, dwell and spin, and seldom makes a blade genuinely “better.”
 

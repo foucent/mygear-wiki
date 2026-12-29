@@ -5,18 +5,18 @@ source_url: https://mp.weixin.qq.com/s/jDHZT0kFcqJF3KXkMjavzQ
 source_title: "优拉雨果ARY-C：极致的均衡，恰如其分的刚性与暴力"
 imported: 2026-08-05
 description: "Joola Hugo ARY-C blade review: Korean-made inner green aramid-carbon construction, 6.05 mm thickness, feel, short game, rubbers and who it suits best."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
 
 <p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
-# Joola Hugo ARY-C — Ultimate Balance, Right Amount of Rigidity and Violence
+# Joola Hugo ARY-C Review
 
 > **Quick answer:** Joola Hugo ARY-C is a **Korean-made inner green aramid-carbon** blade with Limba face and Ayous core, 6.05 mm thick and about 92.5 g. It blends rigid short-game control, strong backhand support and steady mid-to-far power; players used to blades under 5.8 mm may need adaptation.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 This blade isn't just a brand flagship — it holds a significant place among this year's new blades from all brands. One reason is the results Brazilian star **Hugo Calderano** has achieved.
 
@@ -32,7 +32,7 @@ The Joola Hugo ARY-C is **Korean-made**. Construction:
 
 **Limba face · Ayous reinforcement · Green aramid-carbon · Ayous core**
 
-The structure resembles the DHS **W968**, but with green aramid-carbon fiber instead. Green aramid-carbon blades are known for good rebound and excellent arc/loop ability.
+The structure resembles the DHS **W968**, but with green aramid-carbon fiber instead; see [how inner and outer fiber layouts differ](/guide/choosing-blade-structure/). Green aramid-carbon blades are known for good rebound and excellent arc/loop ability.
 
 In structure, the Hugo ARY-C is the same inner green-carbon layout as the Waldner Olympic Gold Edition (the "Golden Waldner") and the Joola Ola Hybrid Carbon — though the weave of the green aramid-carbon may differ.
 

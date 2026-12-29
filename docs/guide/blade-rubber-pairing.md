@@ -1,8 +1,8 @@
 ---
 icon: material/table-tennis
-title: "Blade & Rubber Pairing: Table Tennis Setup Guide | MyGear.Top"
-description: "Table tennis setup guide to blade and rubber pairing — compare blade structures, sponge hardness and thickness, and pick the right setup from beginner to advanced."
-updated: "2026-12-25"
+title: "Table Tennis Blade & Rubber Pairing Guide: Match by Level"
+description: "Table tennis setup guide to blade and rubber pairing — compare blade structures, sponge hardness and thickness, and choose the right setup by level."
+updated: "2026-12-29"
 source_title: "一篇读懂乒乓球拍底板和套胶怎么搭配"
 imported: 2026-12-20
 ---
@@ -12,6 +12,10 @@ imported: 2026-12-20
 <p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
 # How to Match a Table Tennis Blade and Rubbers
+
+> **Quick answer:** Choose the blade first for your 1–2 year level, then match rubber hardness to your current swing speed. Soft sponges forgive developing strokes; harder sponges reward active acceleration, and a tacky forehand with a grippier backhand is a common modern pairing.
+>
+> **Next step:** [Try the Setup Finder](/#how) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 Choosing the right table tennis setup starts with understanding **blade and rubber pairing**. This table tennis setup guide covers the four main blade structures, sponge hardness and thickness, and practical setup recommendations from beginner to advanced — so you can match a blade and rubbers to your level, playing style and goals.
 
@@ -51,7 +55,7 @@ Since blades last much longer than rubbers, choose based on where you expect you
 | **Inner Fiber (ALC / ZLC)** | Feels like wood on soft shots; great dwell | Big kick and speed when you swing hard | Developing to advanced loopers seeking spin + power |
 | **Outer Fiber (ALC / ZLC)** | Less forgiving on soft short-game touches | Direct, fast trajectory with high top-end power | Advanced attackers, blocks, flat drives & fast counters |
 
-For the full construction breakdown, see [How to Choose a Blade](choosing-blade-structure.md) and [Outer vs Inner Fiber](outer-vs-inner-fiber.md).
+For the full construction breakdown, see [How to Choose a Table Tennis Blade](/guide/choosing-blade-structure/) and [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/).
 
 ### 5-Ply All-Wood
 
@@ -85,7 +89,7 @@ Higher top-end ball quality and spin potential, faster on full swings, but requi
 
 Within the same rubber model, raising hardness or thickness both add support, but they do not feel the same. Raising **hardness** gives a stiffer, more direct feel with a higher power ceiling; raising **thickness** keeps the rated hardness while adding slightly more dwell and cushion. Note the ITTF limit: the complete blade covering — topsheet, sponge, glue and any booster — must stay within **4.0 mm**. That is why many players stay at 2.1 mm and climb hardness rather than maxing out thickness.
 
-See [Rubber Thickness vs Hardness](choosing-thickness-vs-hardness.md) for the full comparison.
+See [Rubber Thickness vs Hardness](/guide/choosing-thickness-vs-hardness/) for the full comparison.
 
 ---
 
@@ -151,4 +155,4 @@ It comes down to preference and maintenance. If you enjoy the extra bounce and s
 - **Want to see real player configurations?** Browse [Popular setups](/#gear).
 - **Ready to compare stock and prices?** Visit [Popular gear](/popular-gear/).
 
-Related guides: [How to Choose a Blade](choosing-blade-structure.md) · [Outer vs Inner Fiber](outer-vs-inner-fiber.md) · [Rubber Thickness vs Hardness](choosing-thickness-vs-hardness.md)
+Related guides: [How to Choose a Table Tennis Blade](/guide/choosing-blade-structure/) · [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [Rubber Thickness vs Hardness](/guide/choosing-thickness-vs-hardness/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/)

@@ -5,7 +5,7 @@ source_url: https://mygear.top/how-to-choose-rubber-thickness-and-hardness/
 source_title: "How to Choose Rubber Thickness and Hardness"
 imported: 2026-07-14
 description: "Hurricane 3 39°/2.1 mm vs 40°/2.1 mm or 39°/2.15 mm — what changes when you raise rubber hardness or sponge thickness, and which step suits your game."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,15 +14,15 @@ updated: "2026-12-25"
 
 # Rubber Thickness vs Hardness
 
-> **Quick answer:** For more power from 39°/2.1 mm, raising hardness to **40°/2.1 mm** gives a stiffer, higher-ceiling response; raising thickness to **39°/2.15 mm** keeps the feel and adds dwell. Pros often stay at 2.1 mm and climb hardness to stay under the 4.0 mm limit. Catalog: Neo Hurricane 3 starts at $21 and Provincial Blue is $33.
+> **Quick answer:** For more power from 39°/2.1 mm, raising hardness to **40°/2.1 mm** gives a stiffer, higher-ceiling response; raising thickness to **39°/2.15 mm** keeps the feel and adds dwell. Pros often stay at 2.1 mm and climb hardness to stay under the 4.0 mm limit. Gear reference prices: Neo Hurricane 3 starts at $21 and Provincial Blue is $33; confirm before payment.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 This guide uses the **Hurricane 3** series as examples. Classic provincial Hurricane setup question: you’re on **39° / 2.1 mm** and want more power—do you go **40° / 2.1 mm** or **39° / 2.15 mm**?
 
 In the same model, raising hardness or thickness both add support to some degree, but the feel is not the same.
 
-![Hardness vs thickness comparison graphic](../images/rubber-thickness/01.webp)
+![Close-up of DHS Neo Hurricane 3 packaging label showing 40° hardness and 2.1 mm sponge](../images/rubber-thickness/01.webp)
 
 ---
 
@@ -61,6 +61,8 @@ Same hardness, thicker sponge.
 
 - Want **more power / stronger support**, and you trust your stroke force → **40° / 2.1 mm**
 - Want to **keep dwell and feel**, but 2.1 mm bottoms out too soon → **39° / 2.15 mm**
+
+For how thickness and hardness fit into a complete setup, see the [blade and rubber pairing guide](/guide/blade-rubber-pairing/).
 
 ## Frequently Asked Questions
 

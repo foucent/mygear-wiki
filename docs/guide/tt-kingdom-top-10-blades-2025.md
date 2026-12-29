@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/R_H2j-qJdYileDm7snrLLA
 source_title: "卓球王国2025年度十大底板"
 imported: 2026-08-03
 description: "Table Tennis Kingdom's 2025 top 10 shakehand blades from a Japanese specialty-shop and reader survey, with official product photos and notes on each blade."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,56 +14,56 @@ updated: "2026-12-25"
 
 # Table Tennis Kingdom 2025 Top 10 Shakehand Blades
 
-> **Quick answer:** Table Tennis Kingdom's 2025 top 10 is led by **Butterfly Harimoto Tomokazu Innerforce Super ALC**, Outerforce ALC, Yasaka Falck Carbon, Outerforce CAF and Donic Zhang Jike Original Carbon. The list reflects a Japanese specialty-shop and reader survey. Harimoto Super ALC is $168 in the Catalog.
+> **Quick answer:** Table Tennis Kingdom's 2025 top 10 is led by **Butterfly Harimoto Tomokazu Innerforce Super ALC**, Outerforce ALC, Yasaka Falck Carbon, Outerforce CAF and Donic Zhang Jike Original Carbon. The list reflects a Japanese specialty-shop and reader survey. For the blade structures behind these picks, see [how to choose a table tennis blade](/guide/choosing-blade-structure/) and [outer vs inner fiber](/guide/outer-vs-inner-fiber/). Harimoto Super ALC is $168 on Gear (reference price; confirm before payment).
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 **Table Tennis Kingdom** (*卓球王国*), Japan's leading table tennis magazine, picked its **2025 Top 10 shakehand blades** from a survey of Japanese specialty shops and readers.
 
 ## 1. Butterfly Harimoto Tomokazu Innerforce Super ALC
 
-![Butterfly Harimoto Tomokazu Innerforce Super ALC](../images/tt-kingdom-top-10-blades-2025/harimoto-super-alc.webp)
+![Official product photo of the Butterfly Harimoto Tomokazu Innerforce Super ALC table tennis blade](../images/tt-kingdom-top-10-blades-2025/harimoto-super-alc.webp)
 
 ## 2. Butterfly Outerforce ALC
 
-![Butterfly Outerforce ALC](../images/tt-kingdom-top-10-blades-2025/outerforce-alc.webp)
+![Official product photo of the Butterfly Outerforce ALC table tennis blade](../images/tt-kingdom-top-10-blades-2025/outerforce-alc.webp)
 
 About **6.2mm** thick with a low-density **ayous** face; per official data it is less bouncy overall than the Fan Zhendong ALC.
 
 ## 3. Yasaka Falck Carbon
 
-![Yasaka Falck Carbon](../images/tt-kingdom-top-10-blades-2025/falck-carbon.webp)
+![Official product photo of the Yasaka Falck Carbon table tennis blade](../images/tt-kingdom-top-10-blades-2025/falck-carbon.webp)
 
 ## 4. Butterfly Outerforce CAF
 
-![Butterfly Outerforce CAF](../images/tt-kingdom-top-10-blades-2025/outerforce-caf.webp)
+![Official product photo of the Butterfly Outerforce CAF table tennis blade](../images/tt-kingdom-top-10-blades-2025/outerforce-caf.webp)
 
 ## 5. Donic Zhang Jike Original Carbon
 
-![Donic Zhang Jike Original Carbon](../images/tt-kingdom-top-10-blades-2025/zhang-jike-original-carbon.webp)
+![Official product photo of the Donic Zhang Jike Original Carbon table tennis blade](../images/tt-kingdom-top-10-blades-2025/zhang-jike-original-carbon.webp)
 
 ## 6. Nittaku Hina Hayata T2
 
-![Nittaku Hina Hayata T2](../images/tt-kingdom-top-10-blades-2025/hina-hayata-t2.webp)
+![Official product photo of the Nittaku Hina Hayata T2 table tennis blade](../images/tt-kingdom-top-10-blades-2025/hina-hayata-t2.webp)
 
 ## 7. Victas Koki Niwa ZC Inner
 
-![Victas Koki Niwa ZC Inner](../images/tt-kingdom-top-10-blades-2025/koki-niwa-zc-inner.jpg)
+![Official product photo of the Victas Koki Niwa ZC Inner table tennis blade](../images/tt-kingdom-top-10-blades-2025/koki-niwa-zc-inner.jpg)
 
 ## 8. Stiga Inspira Plus 灵感碳王
 
-![Stiga Inspira Plus](../images/tt-kingdom-top-10-blades-2025/stiga-inspira-plus.webp)
+![Official product photo of the Stiga Inspira Plus table tennis blade](../images/tt-kingdom-top-10-blades-2025/stiga-inspira-plus.webp)
 
 ## 9. DHS Hurricane King Wang
 
-![DHS Hurricane King Wang](../images/tt-kingdom-top-10-blades-2025/hurricane-king-wang.webp)
+![Official product photo of the DHS Hurricane King Wang table tennis blade](../images/tt-kingdom-top-10-blades-2025/hurricane-king-wang.webp)
 
 ## 10. Yasaka Falck W7
 
-![Yasaka Falck W7](../images/tt-kingdom-top-10-blades-2025/falck-w7.webp)
+![Official product photo of the Yasaka Falck W7 table tennis blade](../images/tt-kingdom-top-10-blades-2025/falck-w7.webp)
 
 !!! tip "Note"
-    All picks above are from **Table Tennis Kingdom's 2025 survey** (Japanese specialty shops + reader feedback). Rankings reflect the Japanese market — Chinese domestic results would likely differ. Prices and availability on MyGear.Top: [Blades](../popular-gear.md) · [Pre-owned](../pre-owned.md).
+    All picks above are from **Table Tennis Kingdom's 2025 survey** (Japanese specialty shops + reader feedback). Rankings reflect the Japanese market — Chinese domestic results would likely differ. See [blades on Popular Gear](/popular-gear/) and [pre-owned blades](/pre-owned/) on MyGear.Top.
 
 ## Frequently Asked Questions
 

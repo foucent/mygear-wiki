@@ -1,24 +1,26 @@
 ---
-title: "Amateur Blade Buying Guide: Elasticity, Hardness & Core"
+title: "Table Tennis Blade Buying Guide: Elasticity, Hardness & Core"
 icon: material/hand-back-left-outline
-description: "A practical table tennis blade buying guide for recreational players: understand elasticity, hardness, core wood (kiri vs ayous) and clear fiber placement."
+description: "A practical table tennis blade buying guide for recreational players: understand elasticity, hardness, core wood (paulownia vs ayous) and clear fiber placement."
 imported: 2026-07-22
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
 
 <p class="mg-mylure-back"><a href="/guide/">&larr; Back to Guides</a></p>
 
-# Amateur Blade Buying Guide: Elasticity, Hardness, and Core
+# Table Tennis Blade Buying Guide: Elasticity, Hardness, and Core
 
-> **Quick answer:** Start with **elasticity, hardness and core wood** rather than brand. Beginners usually control better with lower rebound; kiri cores play linearly near the table while ayous adds mid-distance power. A strong modern amateur direction is inner fiber + kiri — Catalog examples include [Butterfly Viscaria](/gear/viscaria/) at $133 and [DHS W968](/gear/dhs/) at $352.
+> **Quick answer:** Start with **elasticity, hardness and core wood** rather than brand. Beginners usually control better with lower rebound; paulownia cores play linearly near the table while ayous adds mid-distance power. A strong modern amateur direction is inner fiber + paulownia. Gear examples include [Butterfly Viscaria](/gear/viscaria/) at $133 and [DHS W968](/gear/dhs/) at $352 (Gear reference prices; confirm before payment).
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 This is a practical buying guide for recreational players. When you choose a blade, start with three feel fundamentals: **elasticity**, **hardness**, and **core wood**. Get those right, and brand, weight, and rubber pairing become much easier to decide.
 
-For a broader metrics checklist (speed, spin, control, power, reserve power), see [Blade Performance Metrics](blade-performance-metrics.md).
+![Two Yinhe table tennis blades with light wood faces and blue handles shown side by side](../images/blade-basics/02.webp)
+
+For a broader metrics checklist (speed, spin, control, power, reserve power), see [Blade Performance Metrics](/guide/blade-performance-metrics/).
 
 ---
 
@@ -57,11 +59,11 @@ Choose and adjust by habit and on-table feedback, not by a single “correct” 
 
 ---
 
-## 3. Core Wood: Kiri vs. Ayous
+## 3. Core Wood: Paulownia vs. Ayous
 
-For most amateur decisions, the core conversation comes down to **kiri (paulownia)** and **ayous**.
+For most amateur decisions, the core conversation comes down to **paulownia** and **ayous**.
 
-### Kiri core
+### Paulownia core
 
 - Plays more naturally **near the table**
 - Feedback feels more **linear**
@@ -75,7 +77,7 @@ For most amateur decisions, the core conversation comes down to **kiri (paulowni
 
 ### Fiber placement changes the story
 
-**Outer fiber + kiri** (classic example: **Viscaria**)
+**Outer fiber + paulownia** (classic example: **Viscaria**)
 
 - Low force: slightly lively
 - Medium force and above: once you adapt to that baseline spring, many players find it surprisingly controllable
@@ -85,13 +87,15 @@ For most amateur decisions, the core conversation comes down to **kiri (paulowni
 - Low force: calmer, less shooty, easy to place
 - High force: more flex, then the catapult appears
 
+For how face wood and thickness change this picture, see [outer vs inner fiber](/guide/outer-vs-inner-fiber/) and [blade thickness and flatness](/guide/blade-thickness-and-flatness/).
+
 ---
 
 ## A Strong Modern Beginner Direction
 
 In the celluloid era, coaches often recommended pure-wood 5-ply or 7-ply blades for beginners.
 
-In the current game, **inner fiber + kiri core** is also worth serious consideration for developing players. Common references include:
+In the current game, **inner fiber + paulownia core** is also worth serious consideration for developing players. Common references include:
 
 - **Butterfly Harimoto Tomokazu Super ALC**
 - **Donic Lind**
@@ -100,7 +104,7 @@ In the current game, **inner fiber + kiri core** is also worth serious considera
 ### Why this structure works
 
 - At low-to-medium force: inner fiber helps arc and ball hold
-- At high force: the kiri core keeps the release comparatively **linear**, with less of a sudden “step” than many ayous-core options
+- At high force: the paulownia core keeps the release comparatively **linear**, with less of a sudden “step” than many ayous-core options
 - Overall: often easier to control than ayous-core alternatives in the same class
 
 ### Trade-offs
@@ -122,7 +126,7 @@ Modern blade design increasingly aims for the same goal:
 
 > Stay as **linear and stable as possible across force levels**, while balancing ball hold and acceleration.
 
-If you choose an inner-fiber + kiri blade, give yourself one court reminder:
+If you choose an inner-fiber + paulownia blade, give yourself one court reminder:
 
 > **Stay close. Don’t drift back.**
 
@@ -138,9 +142,9 @@ Elasticity, hardness and core wood. Get those right first, and brand, weight and
 
 Yes, a lower-rebound setup is usually easier to control while strokes are forming. Coaches often use older rubbers, lower sponge hardness and no boosting to keep elasticity down for new players.
 
-### Is kiri or ayous better for an amateur blade?
+### Is paulownia or ayous better for an amateur blade?
 
-Kiri plays more naturally near the table with linear feedback, while ayous suits mid-distance play with more power amplification. Inner fiber plus kiri is a strong modern beginner direction if most of your play is close-to-mid table.
+Paulownia plays more naturally near the table with linear feedback, while ayous suits mid-distance play with more power amplification. Inner fiber plus paulownia is a strong modern beginner direction if most of your play is close-to-mid table.
 
 ---
 

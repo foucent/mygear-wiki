@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/uqxz3iIhdzdJtUgf5ks1nA
 source_title: "买一块底板，需要关注的几个基础问题"
 imported: 2026-07-14
 description: "Before buying a table tennis blade, check six basics: weight, balance, blade face size, thickness, outer ply and construction — a beginner-friendly checklist."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,13 +14,13 @@ updated: "2026-12-25"
 
 # Essential Questions Before Buying a Blade
 
-> **Quick answer:** Before buying, check **weight, balance, face size, thickness, outer ply and construction**. Common comfort targets are about 85 g for penhold and 90 g for shakehand; larger faces add hold and power but feel heavier. Pick a well-documented structure first — Catalog examples include [Viscaria](/gear/viscaria/) at $133 and [Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) at $130.
+> **Quick answer:** Before buying, check **weight, balance, face size, thickness, outer ply and construction**. Common comfort targets are about 85 g for penhold and 90 g for shakehand; larger faces add hold and power but feel heavier. Pick a well-documented structure first — Gear examples include [Viscaria](/gear/viscaria/) at $133 and [Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) at $130 (Gear reference prices; confirm before payment).
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 A beginner-friendly checklist. Before you chase brand names, check these six basics: **weight**, **balance**, **blade face size**, **thickness**, **outer ply**, and **construction**.
 
-![Butterfly Viscaria with Tibhar Hybrid K3](../images/blade-basics/01.webp)
+![Butterfly Viscaria table tennis blade with a black Tibhar Hybrid K3 rubber sheet mounted](../images/blade-basics/01.webp)
 
 ---
 
@@ -87,9 +87,9 @@ For two-wing inverted looping, thickness is a style choice:
 | Thicker (e.g. classic **Primorac Carbon ~6.9 mm**) | Stronger block/defend, more rigidity, faster borrowed pace |
 | Too thin (**&lt; 5.5 mm**) | Often vibration-heavy; defense on borrowed pace drops |
 
-Thicker “borrow-force” blades can also mute clarity and make full wood-through harder. When you fail to punch through, balls drop and errors rise.
+Thicker “borrow-force” blades can also mute clarity and make full wood-through harder. When you fail to punch through, balls drop and errors rise. For measured examples, see [blade thickness and flatness](/guide/blade-thickness-and-flatness/).
 
-![Assembled offensive setup on the table](../images/blade-basics/03.webp)
+![Table tennis blade with brown rubber mounted on a pink-purple handle, lying on a blue table](../images/blade-basics/03.webp)
 
 ---
 
@@ -124,7 +124,7 @@ Lots of builds can win matches. For beginners, popular structures are easier to 
 | Inner KLC | Longer dwell; easier forehand arcs from mid-distance |
 
 !!! tip "Beginner shortcut"
-    Pick a **popular structure** first. Hot builds have wider community feedback, easier rubber pairing advice, and fewer “mystery blank” surprises.
+    Pick a **popular structure** first. Hot builds have wider community feedback, easier rubber pairing advice, and fewer “mystery blank” surprises. See [how to choose a table tennis blade structure](/guide/choosing-blade-structure/) for the three main layouts.
 
 ---
 
@@ -139,7 +139,7 @@ Before you click buy:
 5. Outer ply matches your rubber and touch style?
 6. Construction is a common, well-documented type?
 
-For the next layer—speed, spin, control, power, and reserve power—see [Blade Performance Metrics](blade-performance-metrics.md). For elasticity, hardness, and core wood, see [Blade Feel Fundamentals](blade-feel-fundamentals.md).
+For the next layer—speed, spin, control, power, and reserve power—see [Blade Performance Metrics](/guide/blade-performance-metrics/). For elasticity, hardness, and core wood, see [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/).
 
 ## Frequently Asked Questions
 

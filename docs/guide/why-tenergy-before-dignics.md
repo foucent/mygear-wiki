@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/6k_ctB0egpT4OZIFhvLvUw
 source_title: "每周乒器观察 222：既然Dignics是必然终点，为什么还要打Tenergy"
 imported: 2026-07-14
 description: "Why many Butterfly pros pass through Tenergy before Dignics, how Harimoto and Tojo Hayato made the switch, and when your stroke is truly ready for Dignics."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,9 +14,11 @@ updated: "2026-12-25"
 
 # Why Play Tenergy Before Dignics?
 
-> **Quick answer:** **Tenergy is the friendlier step before Dignics**: more catapult and less force demanded, while Dignics grips better at small force but is harder to drive through. Switch only when your impact share and timing can open the sponge. Catalog: [Tenergy 05](/gear/tenergy-05/) $68, [Dignics 05](/gear/dignics-05/) $68, [Dignics 09C](/gear/dignics-09c/) $73.
+> **Quick answer:** **Tenergy is the friendlier step before Dignics**: more catapult and less force demanded, while Dignics grips better at small force but is harder to drive through. Switch only when your impact share and timing can open the sponge. Gear reference prices: [Tenergy 05](/gear/tenergy-05/) $68, [Dignics 05](/gear/dignics-05/) $68, [Dignics 09C](/gear/dignics-09c/) $73; confirm before payment.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
+
+For brevity, **T05**, **T05 Hard**, **T64** and **D05** refer to Tenergy 05, Tenergy 05 Hard, Tenergy 64 and Dignics 05; **D09c** refers to Dignics 09C.
 
 Many Butterfly stars eventually land on **Dignics**—yet most of them still pass through **Tenergy** first. That is not wasted time. For a lot of players, Tenergy is the stage where the stroke learns to punch through before a harder D-series sheet pays off.
 
@@ -41,7 +43,7 @@ Among Butterfly-contracted men, Tenergy users are already rare. Among women, rou
 
 On an inner blade, plenty of amateurs can fully open **T05** on FH but find **D05** a struggle. If you cannot punch through, you never get full acceleration. Top male pros usually do not have that ceiling problem.
 
-![Tournament play with modern Butterfly gear](../images/tenergy-to-dignics/03.webp)
+![Close-up of a Butterfly table tennis blade handle and black rubber face on a dark table](../images/tenergy-to-dignics/03.webp)
 
 ---
 
@@ -72,16 +74,16 @@ Even when players already suspect **double D** is the end state, they often **ca
 
 A personal parallel: years ago **T80** on BH felt tough and slow; years later it felt lightning fast; later still it felt almost *too* transparent on BH. Gear “difficulty” moves with your punch-through ability.
 
-![Assembled offensive Butterfly setup](../images/tenergy-to-dignics/04.webp)
+![Players shaking hands at a table tennis tournament table with Butterfly equipment](../images/tenergy-to-dignics/04.webp)
 
 ---
 
 ## Practical takeaway
 
 !!! tip "No one-step top-tier kit"
-    Do not demand peak D-series performance before your impact share and timing can open that sponge. Walk the stairs: usable T → mix → full D when the stroke is ready.
+    Do not demand peak D-series performance before your impact share and timing can open that sponge. Walk the stairs: usable T → mix → full D when the stroke is ready. For how boosting changes sponge life, see [Boosting Truth](/guide/boosting-truth/).
 
-Also worth watching in the same period: Tibhar’s Japan push—**Hao Shuai** on **MK Carbon + K3 PRO**, **Wu Junseong** moving from outer ALC special + D09c toward outer ALC special + **K3 PRO** after joining Tibhar. Brands follow “effective” ambassadors; gear paths still follow what the player can actually open.
+Also worth watching in the same period: Tibhar’s Japan push—**Hao Shuai** on **MK Carbon + K3 PRO**, **Wu Junseong** moving from outer ALC special + Dignics 09C toward outer ALC special + **K3 PRO** after joining Tibhar. Brands follow “effective” ambassadors; gear paths still follow what the player can actually open.
 
 ## Frequently Asked Questions
 

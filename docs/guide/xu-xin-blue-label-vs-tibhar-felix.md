@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/fYL0UyXhqlGRLQtv_SLggw
 source_title: "许昕蓝标 VS 菲利克斯，谁才是直板中的王中王？"
 imported: 2026-08-15
 description: "Xu Xin Blue Label vs Tibhar Felix penhold blades compared: outer vs inner fiber, Koto vs Limba, short game, rallies, rubbers and which player suits which."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -16,7 +16,9 @@ updated: "2026-12-25"
 
 > **Quick answer:** **Xu Xin Blue Label** is an outer-fiber, stained-Koto blade with deep bottom power and a higher skill threshold; **Tibhar Felix** is an inner-fiber, Limba-faced blade that is easier to play with stable continuity. Pick Blue Label for first-three-shot aggression, Felix for control and long rallies.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
+
+Xu Xin Blue Label and Tibhar Felix are both high-end penhold blades for offensive players, but they take opposite routes. Blue Label uses an [outer fiber layout](/guide/outer-vs-inner-fiber/) and a stained Koto face for crisp first-three-shot pressure; Felix uses an inner W968-style fiber layout and a Limba face for easier control in long rallies.
 
 <div class="mg-gallery mg-gallery--gear-album" markdown="0">
 
@@ -148,7 +150,7 @@ updated: "2026-12-25"
 
 ---
 
-<div class="mg-compare-src">Data source: based on Chinese table tennis equipment sales reviews and player comments</div>
+<div class="mg-compare-src">Specifications and playing impressions reflect the reviewed samples; wood weight and grain can vary between individual blades.</div>
 
 ## Frequently Asked Questions
 

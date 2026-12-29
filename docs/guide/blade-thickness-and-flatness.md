@@ -1,8 +1,8 @@
 ---
 icon: material/ruler
-title: "Table Tennis Blade Thickness & Flatness Guide | MyGear.Top"
+title: "Table Tennis Blade Thickness & Flatness: Spin vs Speed Guide"
 description: "How blade thickness changes penetration, spin and speed — measured figures for Harimoto ALC, W968 and Stiga CL, plus what blade flatness means for consistency."
-updated: "2026-12-25"
+updated: "2026-12-29"
 source_url: https://mp.weixin.qq.com/s/al1qdKvuUYyPZe6YxN7wRw
 source_title: "聊聊球板的厚度"
 imported: 2026-09-13
@@ -14,9 +14,9 @@ imported: 2026-09-13
 
 # Blade Thickness — Penetration, Spin vs. Speed, and Flatness
 
-> **Quick answer:** Choose thickness by whether you can **hit through it**: thicker blades (Harimoto ALC 6.0 mm, Ovtcharov ALC 6.2 mm) are firmer on block and borrowed pace, while thinner blades add spin more easily. Measure **flatness** at several points too — uniform rebound matters more as your level rises. Catalog examples: Harimoto Innerforce ALC is $130 and Ovtcharov Innerforce ALC is $149.
+> **Quick answer:** Choose thickness by whether you can **hit through it**: thicker blades (Harimoto ALC 6.0 mm, Ovtcharov ALC 6.2 mm) are firmer on block and borrowed pace, while thinner blades add spin more easily. Measure **flatness** at several points too — uniform rebound matters more as your level rises. Gear examples: Harimoto Innerforce ALC is $130 and Ovtcharov Innerforce ALC is $149 (Gear reference prices; confirm before payment).
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 When it comes to **blade thickness**, there are really only two questions to consider. One is whether you can hit through it. The other is the trade-off between spin and speed.
 
@@ -125,7 +125,7 @@ For players at a lower level, who often can't even penetrate their rubbers, the 
 
 ## Ordering
 
-For live USD pricing on the blades mentioned here, see the [Blades price list](../popular-gear.md). We ship worldwide — see [How to Order](../order.md).
+For live USD pricing on the blades mentioned here, see the [blades price list](/popular-gear/). We ship worldwide — see [How to Order](/order/).
 
 <p class="mg-src-note">The content above is my personal opinion. If you spot an error or have a better suggestion, feel free to <a href="https://wa.me/8618627156285">message me on WhatsApp</a> — let's share better content with everyone together.</p>
 

@@ -5,7 +5,7 @@ source_url: https://mp.weixin.qq.com/s/xMwxUcglOtcADd555oWMUw
 source_title: "外置和内置如何选择，简单告诉你"
 imported: 2026-07-20
 description: "Outer vs inner fiber table tennis blades explained: fiber placement, speed, dwell, spin, control, face wood and thickness — and how to choose your next blade."
-updated: "2026-12-25"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -14,16 +14,16 @@ updated: "2026-12-25"
 
 # Outer vs Inner Fiber
 
-> **Quick answer:** **Outer fiber** engages early for snappier first speed; **inner fiber** sits near the core for a more wood-like feel, easier hold and spin. Face wood and thickness can blur the difference, so match the blade to how you create pace. Catalog: Viscaria $133, Harimoto Innerforce ALC $130, DHS W968 $352.
+> **Quick answer:** **Outer fiber** engages early for snappier first speed; **inner fiber** sits near the core for a more wood-like feel, easier hold and spin. Face wood and thickness can blur the difference, so match the blade to how you create pace. Gear reference prices: Viscaria $133, Harimoto Innerforce ALC $130, DHS W968 $352; confirm before payment.
 >
-> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse the Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See live prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 Under ITTF rules, a blade must be at least **85% wood**. The remaining materials are usually specialty fibers. The popular layout is **5+2**: five wood plies plus two fiber layers. Where those fibers sit decides whether the blade is **outer** or **inner**.
 
 - **Outer fiber** — fiber sits directly under the face ply  
 - **Inner fiber** — fiber sits on both sides of the core  
 
-![Hard-face inner-fiber blade example](../images/outer-vs-inner-fiber/01.webp)
+![Wooden table tennis blade with a blue-grey handle and gold emblem on a dark table](../images/outer-vs-inner-fiber/01.webp)
 
 ---
 
@@ -34,7 +34,7 @@ Under ITTF rules, a blade must be at least **85% wood**. The remaining materials
 | Mid/light contact | Fiber engages early | More **all-wood** feel |
 | Speed / spring | Usually snappier, higher rebound | More moderate until you load hard |
 | Control / spin | Easier to feel “too springy” | Easier hold, spin, and arc shaping |
-| Typical cores | Often **kiri** | Often **ayous** |
+| Typical cores | Often **paulownia** | Often **ayous** |
 
 Outer examples lean hard into fiber character—classic outer carbon like Zhang Jike **T5000** (no aramid) is very springy and, for many players, harder to tame.
 
@@ -52,7 +52,7 @@ Even outer blades have shifted toward more dwell—**gold Viscaria**, Lin Gaoyua
     Prefer to **create** spin and shape the ball yourself → start with **inner**.  
     Prefer to **borrow** pace and chase first-speed → consider **outer**.
 
-Related blade note: [Harimoto SZLC vs SALC](harimoto-szlc-vs-salc.md) (both inner, different fiber / thickness).
+Related blade note: [Harimoto SZLC vs SALC](/guide/harimoto-szlc-vs-salc/) (both inner, different fiber / thickness).
 
 ---
 
@@ -70,7 +70,7 @@ Same inner **KLC**, different face:
 Harder faces (walnut, rosewood, ebony, bharal/岩羊, etc.) can make an inner blade block almost as quick as an outer. The difference shows more when looping:
 
 - **Hard-face inner** — big deformation + ayous cores often give **longer arcs** and stronger behind-the-table threat  
-- **Outer** — with common kiri cores, arcs are usually shorter; better suited to **near/mid-table** pace games
+- **Outer** — with common paulownia cores, arcs are usually shorter; better suited to **near/mid-table** pace games
 
 Use your stance as a filter: fast near-table counterplay → outer is a natural fit; stepping back to load heavy loops → inner (especially with a supportive core) often helps.
 
@@ -78,7 +78,7 @@ Use your stance as a filter: fast near-table counterplay → outer is a natural 
 
 ## Thickness still matters
 
-Blade thickness changes stiffness and support. A thick inner blank can approach outer speed—e.g. **6.2 mm** Harimoto **SZLC** or Ovtcharov **ALC**.
+Blade thickness changes stiffness and support; see [blade thickness and flatness](/guide/blade-thickness-and-flatness/) for the trade-offs. A thick inner blank can approach outer speed—e.g. **6.2 mm** Harimoto **SZLC** or Ovtcharov **ALC**.
 
 Factories usually balance fiber aggression with thickness. Boll **ZLC** was once called extremely violent: high-rebound **outer ZLC** would punch through immediately, so Butterfly kept the blank near **~5.5 mm** so the blade could still bend and loop.
 

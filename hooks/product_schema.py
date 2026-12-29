@@ -120,14 +120,61 @@ ARTICLES = {
         "images/blade-thickness/01.png"),
     "rubber-lifespan-and-durability": (
         "How Long Do Table Tennis Rubbers Last?",
-        None),
+        "images/stock-rubbers/neo-h3-national-blue.jpg"),
     "accelerating-with-gear": (
         "Accelerating With Gear",
         "images/gear-acceleration/01.jpg"),
     "choosing-blade-structure": (
         "How to Choose a Table Tennis Blade: All-Wood, Outer Fiber, and Inner Fiber",
         "images/choosing-blade-structure/01.webp"),
+    "blade-performance-metrics": (
+        "Blade Performance Metrics",
+        "images/blade-basics/03.webp"),
+    "blade-feel-fundamentals": (
+        "Table Tennis Blade Buying Guide: Elasticity, Hardness, and Core",
+        "images/blade-basics/02.webp"),
+    "boosting-truth": (
+        "The Truth About Boosting (and Not Boosting)",
+        "images/boosting-truth/01.webp"),
+    "choosing-thickness-vs-hardness": (
+        "Rubber Thickness vs Hardness",
+        "images/rubber-thickness/01.webp"),
+    "essential-questions-before-buying": (
+        "Essential Questions Before Buying a Blade",
+        "images/blade-basics/01.webp"),
+    "harimoto-szlc-vs-salc": (
+        "Harimoto SZLC vs SALC",
+        "images/szlc-salc-tourney/01.jpg"),
+    "hurricane-3-multi-stage-boosting": (
+        "Hurricane 3 Multi-Stage Boosting",
+        "images/h3-boost-method/01.webp"),
+    "hurricane-blue-vs-orange-sponge": (
+        "Hurricane 3: Blue Sponge vs Orange Sponge",
+        "images/hurricane-blue-orange/01.webp"),
+    "joola-hugo-ary-c": (
+        "Joola Hugo ARY-C Review",
+        "images/joola-hugo-ary-c/01.webp"),
+    "outer-vs-inner-fiber": (
+        "Outer vs Inner Fiber",
+        "images/outer-vs-inner-fiber/01.webp"),
+    "tibhar-darko-jorgic-infinity-carbon": (
+        "Tibhar Darko Jorgic Infinity Carbon Review",
+        "images/tibhar-darko-jorgic-infinity-carbon/blade_overall_1.webp"),
+    "tt-kingdom-top-10-blades-2025": (
+        "Table Tennis Kingdom 2025 Top 10 Shakehand Blades",
+        "images/tt-kingdom-top-10-blades-2025/harimoto-super-alc.webp"),
+    "why-tenergy-before-dignics": (
+        "Why Play Tenergy Before Dignics?",
+        "images/tenergy-to-dignics/03.webp"),
+    "xu-xin-blue-label-vs-tibhar-felix": (
+        "Xu Xin Blue Label vs Tibhar Felix (Penhold)",
+        "images/xu-xin-blue-label-vs-tibhar-felix/01.webp"),
 }
+
+# Every guide page gets Home > Guides > article breadcrumbs; product pages keep
+# their own explicit trails in BREADCRUMBS.
+for _guide_slug in ARTICLES:
+    BREADCRUMBS.setdefault(_guide_slug, [("Home", ""), ("Guides", "guide/")])
 
 
 # --- /blades/ -----------------------------------------------------------------

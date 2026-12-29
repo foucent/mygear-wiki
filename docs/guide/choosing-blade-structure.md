@@ -4,7 +4,7 @@ icon: material/layers-triple-outline
 source_title: "乒乓球底板怎么选？内置、外置与纯木三大类型深度解析"
 imported: 2026-08-26
 description: "Compare all-wood, outer fiber and inner fiber table tennis blades — how each structure shapes feel, speed, spin, control and the players it suits best."
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -15,7 +15,7 @@ updated: "2026-12-28"
 
 > **Quick answer:** Choose structure by **how you create pace**: all-wood rewards fundamentals and control; outer fiber ([Viscaria](/gear/viscaria/) — reference price $133; [Fan Zhendong ALC](/gear/fan-zhendong-alc/) — reference price $159) gives earlier spring and first speed; inner fiber ([Harimoto Innerforce ALC](/gear/harimoto-innerforce-alc/) — reference price $130; [DHS W968](/gear/dhs/) — reference price $352) gives more hold and spin when you swing through. These are reference USD prices from [Gear](/gear/); the final price is confirmed before payment.
 >
-> **Next step:** [See reference prices in the Equipment Library](/popular-gear/) · [Browse the Equipment Catalog](/gear/) · [How to Order](/order/)
+> **Next step:** [See reference prices on Popular Gear](/popular-gear/) · [Browse Gear](/gear/) · [How to Order](/order/)
 
 When choosing table tennis equipment, the table tennis blade is the core component that decides your playing style and technical ceiling. Under ITTF rules, at least **85% of a legal blade must be natural wood**; the remaining 15% may be carbon, aramid, glass fiber, or other reinforcing materials. This rule gives rise to the three mainstream structures, classified by where the fiber layer sits: fiber **above** the strength ply (**outer**), fiber **below** the strength ply / above the core (**inner**), and **all-wood** with no fiber at all.
 
@@ -74,4 +74,4 @@ No. Inner-fiber blades feel closer to all-wood at light force, then release stor
 
 ---
 
-Related guides: [Outer vs Inner Fiber](/guide/outer-vs-inner fiber/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Viscaria](/gear/viscaria/) · [Fan Zhendong ALC](/gear/fan-zhendong-alc/)
+Related guides: [Outer vs Inner Fiber](/guide/outer-vs-inner-fiber/) · [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/) · [Blade & Rubber Pairing Guide](/guide/blade-rubber-pairing/) · [Viscaria](/gear/viscaria/) · [Fan Zhendong ALC](/gear/fan-zhendong-alc/)

@@ -3,7 +3,7 @@ title: "Table Tennis Blade Performance Metrics: Speed, Spin & Feel"
 icon: material/chart-bar
 description: "Understand six table tennis blade performance metrics — speed, spin, control, hitting feel, power and reserve power — and match them to your level and style."
 imported: 2026-07-22
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 <div class="mg-mylure-style" hidden></div>
@@ -95,7 +95,7 @@ A blade with strong reserve power still keeps:
 Without it, many “fast close-table” blades feel empty once you drift back. With it, mid-distance and defensive-to-offense transitions stay playable.
 
 !!! note "Related reading"
-    Want the next layer—how **elasticity**, **hardness**, and **kiri vs. ayous cores** shape these feelings? See [Blade Feel Fundamentals](blade-feel-fundamentals.md).
+    Want the next layer—how **elasticity**, **hardness**, and **paulownia vs. ayous cores** shape these feelings? See [Blade Feel Fundamentals](/guide/blade-feel-fundamentals/).
 
 ---
 
