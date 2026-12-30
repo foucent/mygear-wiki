@@ -366,6 +366,8 @@
     } else {
       badgeEl.textContent = badge
         ? badge.textContent.trim()
+        : isPopularGear
+        ? "Popular Gear"
         : isLibrary
         ? "Gear Catalog"
         : "Pre-owned";
@@ -376,15 +378,15 @@
       var badgeText = badge ? badge.textContent.trim() : "";
       var customDesc = (card.getAttribute("data-description") || "").trim();
       descEl.textContent = customDesc || (isPopularGear
-        ? (badgeText === "Proxy buy"
-            ? "Proxy buy item. If you have any questions or would like more details, please contact me on WhatsApp."
-            : "In stock. If you have any questions or would like more details, please contact me on WhatsApp.")
+        ? (badgeText.indexOf("Pre-order") === 0
+            ? "Pre-order item. Arrives in 2-3 days. If you have any questions or would like more details, please contact me on WhatsApp."
+            : "If you have any questions or would like more details, please contact me on WhatsApp.")
         : isLibrary
         ? "If you have any questions or would like more details, please contact me on WhatsApp."
         : "This is a pre-owned item. If you have any questions or would like more details, please contact me on WhatsApp.");
       var parts = name.split("|").map(function (s) { return s.trim(); }).filter(Boolean);
       var tagName = isPopularGear
-        ? (badge ? badge.textContent.trim() : "In stock")
+        ? (badge ? badge.textContent.trim() : "Popular Gear")
         : isLibrary
         ? "Gear Catalog"
         : "Pre-owned";

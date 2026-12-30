@@ -243,7 +243,7 @@
   object-fit: cover;
 }
 
-/* The corner marker for what a card's price actually buys: a proxy quote rather
+/* The corner marker for what a card's price actually buys: a pre-order quote rather
    than a listing, a blade already in our own stock, or one that has to be
    ordered in before it ships. All three are the same kind of fact — a caveat on
    the cart line — so all three are drawn the same way. Two of the colours are
@@ -253,7 +253,7 @@
    adds. Square and flat, like every other badge here.
 
    One rule for both card recipes: /blades/ and /rubbers/ say "In stock" or
-   "Proxy buy" in the same words the pre-owned cards do, so it has to look the
+   "Pre-order" in the same words the pre-owned cards do, so it has to look the
    same. extra.css draws its own, smaller, mixed-case version for the pre-owned
    badge and this file is the later one, so the card keeps the shop's badge
    either way. */
@@ -280,6 +280,7 @@
 .md-typeset .mg-preowned-card__badge--proxy {
   background: #92400e;
 }
+
 
 .md-typeset .mg-card__badge--stock,
 .md-typeset .mg-preowned-card__badge--stock {

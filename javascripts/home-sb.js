@@ -7,7 +7,7 @@
    The home page's hero box, and the category pills the shelf used to carry.
 
    The page was rebuilt on acebase.cc's homepage layout on 2026-11-09 and
-   became the site's home the same day; it offers proxy buying from China, so
+   became the site's home the same day; it offers pre-orders from China, so
    the hero box does what acebase's does — a product link is a quote request,
    and Get price opens WhatsApp with the link already in the message (this
    site's checkout has always been the chat, where acebase hands the link to

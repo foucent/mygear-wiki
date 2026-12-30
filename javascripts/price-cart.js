@@ -273,7 +273,7 @@
         if (isStockBlade || isStockRubber || isAddon || (uniqueBlade && !sold)) {
           tr.classList.add("mg-price-row--stock");
         } else if (isBlade || isProxyRubber) {
-          // Amber = proxy-buy (blades + rubbers).
+          // Amber = pre-order (blades + rubbers).
           tr.classList.add("mg-price-row--blade");
         }
 
