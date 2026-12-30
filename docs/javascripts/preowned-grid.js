@@ -23,6 +23,7 @@
     return "$" + (Math.round(n * 100) / 100).toFixed(2);
   }
 
+
   function waUrl(name, price, sold) {
     var lines = [
       sold
@@ -293,11 +294,11 @@
         // Catalogue rows show no brand badge at all (2026-12-14): the brand
         // filter above already answers "who made it".
         var badgeKind = tr.getAttribute("data-badge");
-        if (badgeKind === "stock" || badgeKind === "proxy") {
+        if (badgeKind === "proxy") {
           var stockBadge = document.createElement("span");
           stockBadge.className =
-            "mg-preowned-card__badge mg-preowned-card__badge--" + badgeKind;
-          stockBadge.textContent = badgeKind === "proxy" ? "Proxy buy" : "In stock";
+            "mg-preowned-card__badge mg-preowned-card__badge--proxy";
+          stockBadge.textContent = "Pre-order";
           media.appendChild(stockBadge);
         }
       }
@@ -780,14 +781,11 @@
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
       }
-      if (showBadge) {
+      if (showBadge && !inStock) {
         var badge = document.createElement("span");
         badge.className =
-          "mg-preowned-card__badge" +
-          (inStock
-            ? " mg-preowned-card__badge--stock"
-            : " mg-preowned-card__badge--proxy");
-        badge.textContent = inStock ? "In stock" : "Proxy";
+          "mg-preowned-card__badge mg-preowned-card__badge--proxy";
+        badge.textContent = "Pre-order";
         media.appendChild(badge);
       }
 
@@ -910,4 +908,5 @@
   } else {
     initShopGrids();
   }
+
 })();

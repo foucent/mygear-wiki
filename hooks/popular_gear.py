@@ -83,8 +83,12 @@ def _shelf_card(product, docs_dir: Path) -> str:
     name = html.escape(product.name, quote=True)
     price = html.escape(product.price_text, quote=True)
     badge = "proxy" if product.badge == "proxy" else "stock"
-    badge_class = "mg-preowned-card__badge mg-preowned-card__badge--" + badge
-    badge_text = "Proxy buy" if badge == "proxy" else "In stock"
+    badge_html = ""
+    if badge == "proxy":
+        badge_html = (
+            '      <span class="mg-preowned-card__badge '
+            'mg-preowned-card__badge--proxy">Pre-order</span>\n'
+        )
     media_class = "mg-preowned-card__media"
     if product.fit:
         media_class += " mg-preowned-card__media--fit"
@@ -100,7 +104,7 @@ def _shelf_card(product, docs_dir: Path) -> str:
         '  <article class="mg-preowned-card" role="listitem" '
         'data-category="%s" data-type="%s"%s>\n'
         '    <div class="%s">\n'
-        '      <span class="%s">%s</span>\n'
+        "%s"
         "      %s\n"
         "    </div>\n"
         '    <h3 class="mg-preowned-card__title">%s</h3>\n'
@@ -114,8 +118,7 @@ def _shelf_card(product, docs_dir: Path) -> str:
             product.type,
             desc_attr,
             media_class,
-            badge_class,
-            badge_text,
+            badge_html,
             _image(product, docs_dir),
             title,
             price,

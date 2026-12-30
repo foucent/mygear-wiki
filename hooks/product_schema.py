@@ -198,7 +198,6 @@ for _guide_slug in ARTICLES:
 BADGE_AVAILABILITY = {
     "In stock": "https://schema.org/InStock",
     "Pre-order": "https://schema.org/PreOrder",
-    "Proxy buy": "https://schema.org/InStock",
 }
 
 _CARD_RE = re.compile(r'<article class="mg-preowned-card".*?</article>', re.S)

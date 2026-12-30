@@ -13,7 +13,7 @@ updated: "2026-12-25"
 <div class="mg-cta-card" markdown="0">
   <div class="mg-cta-card__body">
     <p class="mg-cta-card__title">MyGear price: $159 USD</p>
-    <p class="mg-cta-card__text">Proxy-buy item sourced to order &middot; Worldwide shipping &middot; 5.8 mm outer-ALC blade</p>
+    <p class="mg-cta-card__text">Pre-order item sourced to order &middot; Arrives in 2-3 days &middot; Worldwide shipping &middot; 5.8 mm outer-ALC blade</p>
   </div>
   <div class="mg-cta-card__actions">
     <a class="mg-home-hero__btn mg-home-hero__btn--primary" href="https://wa.me/8618627156285?text=Hello%2C%20I%27d%20like%20a%20quote%20for%20a%20brand-new%20Butterfly%20Fan%20Zhendong%20ALC%20blade.%0D%0A%0D%0AShip%20to%20(city%20%2F%20postal%20code)%3A%0D%0A%0D%0A">Get this blade quoted</a>
@@ -141,7 +141,7 @@ For the full decision framework, read the [Blade and Rubber Pairing Guide](/guid
 
 - Control is the lowest radar score at 8.87 / 10; less forgiving on soft touches than inner-fibre or all-wood blades.
 - Differences from the Viscaria are subtle, so it is not a dramatic upgrade for existing Viscaria owners.
-- It is a proxy-buy item sourced to order, so confirm lead time and availability on WhatsApp before ordering.
+- It is a pre-order item sourced to order and usually arrives in 2-3 days, so confirm lead time and availability on WhatsApp before ordering.
 
 ## Verdict: is the Fan Zhendong ALC worth $159?
 
@@ -153,7 +153,7 @@ At **$159 USD**, the Fan Zhendong ALC sits in the outer-ALC category as a direct
 
 ### How much does the Butterfly Fan Zhendong ALC cost?
 
-MyGear.Top sells the Butterfly Fan Zhendong ALC for $159 USD. It is a proxy-buy item sourced to order, and worldwide shipping is available; see the How to Order page for ordering and shipping details.
+MyGear.Top sells the Butterfly Fan Zhendong ALC for $159 USD. It is a pre-order item sourced to order that usually arrives in 2-3 days, and worldwide shipping is available; see the How to Order page for ordering and shipping details.
 
 ### Is the Fan Zhendong ALC the same as the Viscaria?
 

@@ -28,6 +28,12 @@ hide:
   </div>
 </div>
 
+<div class="admonition tip">
+  <p class="admonition-title">Tip</p>
+  <p>Prices are in <strong>USD</strong>; tap <strong>+</strong> to build a cart and check out on WhatsApp, where I confirm stock, shipping and the final total.</p>
+  <p><strong>Pre-order items</strong> arrive in <strong>2-3 days</strong>.</p>
+</div>
+
 <p class="pg-count">Showing <strong id="popular-gear-count">90</strong> items</p>
 
 <div class="mg-preowned-grid mg-preowned-grid--preowned mg-preowned-grid--shelf"
@@ -37,7 +43,3 @@ hide:
 
 <p class="pg-empty" id="popular-gear-empty" hidden>No items match that filter.</p>
 
-<div class="admonition tip">
-  <p class="admonition-title">Tip</p>
-  <p>Prices are in <strong>USD</strong>; tap <strong>+</strong> to build a cart and check out on WhatsApp, where I confirm stock, shipping and the final total.</p>
-</div>

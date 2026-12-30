@@ -24,10 +24,10 @@ hide:
 | **2026-11-04** | **Merged:** the Gear page moved onto the homepage. **Added:** an **ETC** category for accessories — glue, boosters, balls, racket cases, bags and care kits — and a **Home** link in the menu. |
 | **2026-09-25** | New black-and-white colour scheme across the site. Navigation layout adjusted, with shorter top-level menu labels. |
 | **2026-09-16** | **Added:** PayPal payments accepted. |
-| **2026-08-26** | Optimized blades & rubbers product display — in-stock grids, proxy-buy tables, compact cards, and mobile layout fixes. |
+| **2026-08-26** | Optimized blades & rubbers product display — in-stock grids, pre-order tables, compact cards, and mobile layout fixes. |
 | **2026-08-15** | **Removed:** online live chat — checkout on WhatsApp again. |
 | **2026-08-02** | **Added:** online live chat is live. No WhatsApp — chat with me on the site and order directly in the chat. |
-| **2026-07-28** | New site is officially live—please report any bugs. Proxy-buy prices updated; overall prices slightly lower. |
+| **2026-07-28** | New site is officially live—please report any bugs. Pre-order prices updated; overall prices slightly lower. |
 | **2026-07-27** | **Added:** Vietnam shipping route available. Delivery about **7–15 days**. |
 | **2026-07-24** | New site is live—welcome feedback, feature requests, and bug reports. |
 | **2026-07-12** | **Added:** Korea shipping route available. Delivery about **7–15 days**. |
