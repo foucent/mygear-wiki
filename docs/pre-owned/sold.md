@@ -19,6 +19,11 @@ price and condition — [back to what is available](/pre-owned/).
   </thead>
 <tbody>
 <tr data-category="butterfly">
+      <td><img src="/images/harimoto-alc-y-code-89g/01.thumb.webp" data-full-src="/images/harimoto-alc-y-code-89g/01.jpg" alt="Harimoto ALC | Y-code | 89g" loading="lazy" data-gallery="/images/harimoto-alc-y-code-89g/01.jpg,/images/harimoto-alc-y-code-89g/02.jpg,/images/harimoto-alc-y-code-89g/03.jpg,/images/harimoto-alc-y-code-89g/04.jpg,/images/harimoto-alc-y-code-89g/05.jpg,/images/harimoto-alc-y-code-89g/06.jpg,/images/harimoto-alc-y-code-89g/07.jpg"></td>
+      <td>Harimoto ALC | Y-code | 89g</td>
+      <td style="text-align:right"><del>$90</del></td>
+    </tr>
+<tr data-category="butterfly">
       <td><img src="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb.webp" data-full-src="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg" srcset="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb-240.webp 180w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb-480.webp 360w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.thumb.webp 540w, /images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg 1440w" sizes="(max-width: 759.98px) 46vw, 305px" alt="Harimoto SZLC | Old U-Code | CN | 86g | Without box | Edge repaired" loading="lazy" data-gallery="/images/harimoto-szlc-old-u-code-cn-86g-without-box/01.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/02.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/03.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/04.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/05.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/06.jpg,/images/harimoto-szlc-old-u-code-cn-86g-without-box/07.jpg"></td>
       <td>Harimoto SZLC | Old U-Code | CN | 86g | Without box | Edge repaired</td>
       <td style="text-align:right"><del>$139</del></td>

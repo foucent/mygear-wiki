@@ -192,6 +192,8 @@ extra_css:
   - stylesheets/popular-gear.css
   # /pre-owned/ card quick view (MyLure-style two-column modal).
   - stylesheets/pre-owned-preview.css?v=20261226-2
+  # Market Price label and "?" help on Pre-order cards.
+  - stylesheets/market-price-help.css?v=20261230
   # /guide/ follows the mystyle 素材 card grid.
   - stylesheets/guide-cards.css
   # /updates/ follows the /guide/ palette, type and card recipe.
@@ -211,10 +213,12 @@ extra_javascript:
   - javascripts/img-thumbs.js
   - javascripts/card-read-more.js
   - javascripts/whatsapp-float.js
-  - javascripts/preowned-grid.js?v=20261226-3
+  - javascripts/preowned-grid.js?v=20261230-7
   - javascripts/gallery-lightbox.js?v=20261226
   # Quick view for library / Popular Gear / player cards; /pre-owned/ cards open the lightbox directly.
-  - javascripts/pre-owned-preview.js?v=20261226-2
+  - javascripts/pre-owned-preview.js?v=20261230
+  # "?" help popover beside Market Price on Pre-order cards.
+  - javascripts/market-price-help.js?v=20261230-5
   - javascripts/photo-wall.js
   - javascripts/hero-slides.js
   - javascripts/unit-copy.js

@@ -78,10 +78,23 @@ def _image(product, docs_dir: Path) -> str:
     return "<img %s>" % " ".join(rendered)
 
 
+def _price_html(price_text: str, is_preorder: bool) -> str:
+    price = html.escape(price_text, quote=True)
+    if not is_preorder:
+        return '<p class="mg-preowned-card__price">%s</p>' % price
+    return (
+        '<p class="mg-preowned-card__price mg-preowned-card__price--market">'
+        '<span class="mg-preowned-card__price-label">Market Price</span>'
+        '<button type="button" class="mg-price-help" data-price-help '
+        'aria-label="About market prices" aria-expanded="false">?</button>'
+        '<span class="mg-preowned-card__price-value">%s</span>'
+        "</p>" % price
+    )
+
+
 def _shelf_card(product, docs_dir: Path) -> str:
     category = html.escape(product.category, quote=True)
     name = html.escape(product.name, quote=True)
-    price = html.escape(product.price_text, quote=True)
     badge = "proxy" if product.badge == "proxy" else "stock"
     badge_html = ""
     if badge == "proxy":
@@ -108,7 +121,7 @@ def _shelf_card(product, docs_dir: Path) -> str:
         "      %s\n"
         "    </div>\n"
         '    <h3 class="mg-preowned-card__title">%s</h3>\n'
-        '    <p class="mg-preowned-card__price">%s</p>\n'
+        '    %s\n'
         '    <button type="button" class="mg-cart-add mg-preowned-card__cart" '
         'aria-label="Add %s to cart" data-name="%s" data-price="%s">'
         '<span aria-hidden="true">+</span><span>Add to cart</span></button>\n'
@@ -121,7 +134,7 @@ def _shelf_card(product, docs_dir: Path) -> str:
             badge_html,
             _image(product, docs_dir),
             title,
-            price,
+            _price_html(product.price_text, badge == "proxy"),
             name,
             name,
             product.price_value,

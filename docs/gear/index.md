@@ -35,7 +35,7 @@ hide:
 
 <div class="admonition tip">
   <p class="admonition-title">Tip</p>
-  <p>Tap a card to see its details, then use <strong>I want to know the price</strong> inside to ask on WhatsApp, where I confirm the price, availability and shipping.</p>
+  <p>Tap a card to see its details, then use <strong>Check Price</strong> to ask on WhatsApp, where I confirm the price, availability and shipping.</p>
   <p><strong>Pre-order items</strong> are sourced to order and arrive in <strong>2-3 days</strong>.</p>
   <p><strong>Beta catalog:</strong> prices and availability are still being verified; confirm via WhatsApp. If you spot an error or have a suggestion, please <a href="https://wa.me/8618627156285" target="_blank" rel="noopener">let me know on WhatsApp</a> — your feedback is very welcome.</p>
 </div>
@@ -788,12 +788,12 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs" data-price-history="2026-12-17=$39;Before 2026-12-17=Price on request">
+<tr data-badge="proxy" data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs" data-price-history="2026-12-17=$39;Before 2026-12-17=Price on request">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon-b2x.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon-b2x.jpg" alt="DHS Bo 2X Carbon" loading="lazy" decoding="async"></td>
       <td>DHS Bo 2X Carbon</td>
       <td style="text-align:right">$39</td>
     </tr>
-<tr data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
+<tr data-badge="proxy" data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
       <td><img src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-golden-6-w968-ma-long.jpg" alt="DHS 6-Gold Hurricane Long 5 W968S" loading="lazy" decoding="async"></td>
       <td>DHS 6-Gold Hurricane Long 5 W968S</td>
       <td style="text-align:right">$398</td>
@@ -2443,7 +2443,7 @@ hide:
       <td>Yinhe Pro-01</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
+<tr data-badge="proxy" data-type="blade" data-popular="1" data-category="dhs" data-price-updated="2026-12-16">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-king-acb.jpg" alt="DHS Hurricane King ACB" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane King ACB</td>
       <td style="text-align:right">$92</td>
@@ -2458,7 +2458,7 @@ hide:
       <td>Yinhe Pro-05</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
+<tr data-badge="proxy" data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-carbon.jpg" alt="DHS Bo Carbon" loading="lazy" decoding="async"></td>
       <td>DHS Bo Carbon</td>
       <td style="text-align:right">$38</td>
@@ -2489,7 +2489,7 @@ hide:
       <td>Donic Appelgren Dotec Control</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
+<tr data-badge="proxy" data-type="blade" data-popular="1" data-price-updated="2026-12-17" data-category="dhs">
       <td><img src="/images/gear-library-tt11/tt11-dhs-fang-bo-all-wood.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-fang-bo-all-wood.jpg" alt="DHS Bo All-Wood" loading="lazy" decoding="async"></td>
       <td>DHS Bo All-Wood</td>
       <td style="text-align:right">$30</td>
@@ -3148,7 +3148,7 @@ hide:
       <td>Donic Coppa E1</td>
       <td style="text-align:right"></td>
     </tr>
-<tr data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
+<tr data-badge="proxy" data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-national.jpg" alt="Friendship 729 Battle II National" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II National</td>
       <td style="text-align:right">$19</td>
@@ -3301,7 +3301,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
+<tr data-badge="proxy" data-type="rubber" data-popular="1" data-category="friendship" data-price-updated="2026-12-12">
       <td><img src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" data-full-src="/images/gear-library-tt11/tt11-friendship-729-battle-ii-provincial.jpg" alt="Friendship 729 Battle II Provincial" loading="lazy" decoding="async"></td>
       <td>Friendship 729 Battle II Provincial</td>
       <td style="text-align:right">$13</td>
@@ -4011,7 +4011,7 @@ hide:
     </tr>
 
 
-<tr data-type="rubber"  data-category="dhs" data-options="38&#x27;, 39&#x27;" data-popular="1" data-price-updated="2026-12-17">
+<tr data-badge="proxy" data-type="rubber"  data-category="dhs" data-options="38&#x27;, 39&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg" data-options="38&#x27;, 39&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-blue-38.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-blue.jpg" alt="DHS Hurricane 9 blue" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 blue</td>
       <td style="text-align:right">$20</td>
@@ -4075,7 +4075,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber"  data-category="dhs" data-popular="1" data-price-updated="2026-12-17">
+<tr data-badge="proxy" data-type="rubber"  data-category="dhs" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-pink.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-pink.jpg" alt="DHS Hurricane 9 pink 38&#x27;" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 pink 38'</td>
       <td style="text-align:right">$20</td>
@@ -4140,7 +4140,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
+<tr data-badge="proxy" data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-green.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-green-38.jpg" alt="DHS Hurricane 9 green" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 green</td>
       <td style="text-align:right">$20</td>
@@ -4184,7 +4184,7 @@ hide:
       <td style="text-align:right"></td>
     </tr>
 
-<tr data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
+<tr data-badge="proxy" data-type="rubber"  data-category="dhs" data-options="37&#x27;, 38&#x27;" data-popular="1" data-price-updated="2026-12-17">
       <td><img src="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg" data-full-src="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg" data-options="37&#x27;, 38&#x27;" data-gallery="/images/gear-library-tt11/tt11-dhs-hurricane-9-violet.jpg,/images/gear-library-tt11/tt11-dhs-hurricane-9-violet-38.jpg" alt="DHS Hurricane 9 violet" loading="lazy" decoding="async"></td>
       <td>DHS Hurricane 9 violet</td>
       <td style="text-align:right">$20</td>

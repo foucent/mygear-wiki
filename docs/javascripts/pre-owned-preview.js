@@ -411,7 +411,7 @@
         priceRow.hidden = !!libraryBuy;
         if (!libraryBuy) priceLabel.textContent = "Price";
         cartBtn.innerHTML = libraryBuy
-          ? '<span>I want to know the price</span><span aria-hidden="true">→</span>'
+          ? '<span>Check Price</span><span aria-hidden="true">→</span>'
           : '<span>Add to cart</span><span aria-hidden="true">+</span>';
         syncCardOptions(card);
         syncLibraryOption(card);
