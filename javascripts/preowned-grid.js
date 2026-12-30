@@ -71,6 +71,31 @@
     );
   }
 
+  function setMarketPrice(priceEl, valueText) {
+    priceEl.classList.add("mg-preowned-card__price--market");
+    while (priceEl.firstChild) priceEl.removeChild(priceEl.firstChild);
+    var label = document.createElement("span");
+    label.className = "mg-preowned-card__price-label";
+    label.textContent = "Market Price";
+    var help = document.createElement("button");
+    help.type = "button";
+    help.className = "mg-price-help";
+    help.setAttribute("data-price-help", "");
+    help.setAttribute("aria-label", "About market prices");
+    help.setAttribute("aria-expanded", "false");
+    help.textContent = "?";
+    priceEl.appendChild(label);
+    priceEl.appendChild(help);
+    if (valueText) {
+      var value = document.createElement("span");
+      value.className = "mg-preowned-card__price-value";
+      value.textContent = valueText;
+      priceEl.appendChild(value);
+    } else {
+      priceEl.classList.add("mg-preowned-card__price--ask");
+    }
+  }
+
   function appendShopPriceBlock(card, title, priceEl, img, tr) {
     var aeUrl =
       (img && img.getAttribute("data-aliexpress-url")) ||
@@ -218,6 +243,10 @@
       // library, whose prices are estimates and whose action is a WhatsApp
       // buy request.
       var fromPopular = tr.getAttribute("data-popular") === "1";
+      var badgeKind = tr.getAttribute("data-badge") || "";
+      var isPreorder =
+        isLibrary &&
+        (badgeKind === "proxy" || tr.hasAttribute("data-price-updated"));
       var priceCell = cells[2];
       var sold = !!priceCell.querySelector("del");
       // The region the blade is held for; the row is in stock otherwise.
@@ -235,6 +264,7 @@
       // Add to cart button. data-ask-price rows land at 0 and keep the
       // "View details" cue instead (2026-12-12).
       var priced = price > 0;
+      var isAskPrice = isLibrary && !priced;
       var daysAdded = daysSinceAdded(tr.getAttribute("data-added"));
       var isNew = daysAdded !== null && daysAdded < 3;
       var priceUpdatedDays = daysSinceAdded(tr.getAttribute("data-price-updated"));
@@ -293,8 +323,7 @@
         // Priced rows carry the same status badge as their Popular card.
         // Catalogue rows show no brand badge at all (2026-12-14): the brand
         // filter above already answers "who made it".
-        var badgeKind = tr.getAttribute("data-badge");
-        if (badgeKind === "proxy") {
+        if (isPreorder || isAskPrice) {
           var stockBadge = document.createElement("span");
           stockBadge.className =
             "mg-preowned-card__badge mg-preowned-card__badge--proxy";
@@ -322,7 +351,7 @@
         newBadge.textContent = "NEW";
         media.appendChild(newBadge);
       }
-      if (priceUpdated && !sold) {
+      if (priceUpdated && !sold && !isPreorder) {
         var updatedBadge = document.createElement("span");
         updatedBadge.className =
           "mg-preowned-card__badge mg-preowned-card__badge--updated";
@@ -354,7 +383,11 @@
       } else if (isLibrary) {
         // Imported catalogue rows have no price on the card at all; only the
         // Popular Gear rows (the shop's own stock) show one.
-        if (fromPopular) {
+        if (isPreorder) {
+          setMarketPrice(priceEl, "$" + Math.round(price));
+        } else if (isAskPrice) {
+          setMarketPrice(priceEl, "");
+        } else if (fromPopular) {
           var priceValue = document.createElement("span");
           priceValue.className = "mg-preowned-card__price-value";
           priceValue.textContent = "$" + Math.round(price);
@@ -410,8 +443,8 @@
           );
           cta.target = "_blank";
           cta.rel = "noopener noreferrer";
-          cta.setAttribute("aria-label", "Ask for the price of " + name);
-          cta.innerHTML = "<span>I want to know the price</span><span aria-hidden='true'>&rarr;</span>";
+          cta.setAttribute("aria-label", "Check price for " + name);
+          cta.innerHTML = "<span aria-hidden='true'>&rarr;</span><span>Check Price</span>";
         }
       } else {
         cta = document.createElement("button");
@@ -448,6 +481,10 @@
           foot.appendChild(cta);
           card.appendChild(foot);
         } else if (priced) {
+          card.classList.add("mg-preowned-card--priced");
+          card.appendChild(priceEl);
+          card.appendChild(cta);
+        } else if (isAskPrice) {
           card.classList.add("mg-preowned-card--priced");
           card.appendChild(priceEl);
           card.appendChild(cta);
@@ -764,6 +801,7 @@
         (img && (img.getAttribute("src") || img.getAttribute("data-src"))) || "";
       var inStock = opts.isStock(srcPath(src));
       if (inStock) stock += 1;
+      var preorder = showBadge && !inStock;
 
       var card = document.createElement("article");
       card.className =
@@ -781,7 +819,7 @@
         if (window.mgImgThumbs) window.mgImgThumbs.applyListThumb(img);
         media.appendChild(img);
       }
-      if (showBadge && !inStock) {
+      if (preorder) {
         var badge = document.createElement("span");
         badge.className =
           "mg-preowned-card__badge mg-preowned-card__badge--proxy";
@@ -795,7 +833,8 @@
 
       var priceEl = document.createElement("span");
       priceEl.className = "mg-preowned-card__price";
-      priceEl.textContent = money(price);
+      if (preorder) setMarketPrice(priceEl, money(price));
+      else priceEl.textContent = money(price);
 
       var btn = document.createElement("button");
       btn.type = "button";

@@ -1,0 +1,114 @@
+/* Market Price label + "?" help on Pre-order product cards (MyLure-style). */
+
+.md-typeset .mg-preowned-card__price--market {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 5px;
+}
+
+.md-typeset .mg-preowned-card__price--market .mg-preowned-card__price-label {
+  margin: 0 !important;
+  color: var(--ab-text-muted, #71717a) !important;
+  font-family: var(--ab-sans, "Inter", -apple-system, BlinkMacSystemFont, sans-serif) !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  line-height: 1.2 !important;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.md-typeset .mg-preowned-card__price--market .mg-preowned-card__price-value {
+  display: inline;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.md-typeset .mg-price-help {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+  min-height: 15px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #d4d4d8;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #71717a;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.md-typeset .mg-price-help:hover,
+.md-typeset .mg-price-help:focus-visible,
+.md-typeset .mg-price-help[aria-expanded="true"] {
+  border-color: #18181b;
+  background: #18181b;
+  color: #ffffff;
+  outline: none;
+}
+
+.mg-price-help-pop {
+  position: fixed;
+  z-index: 900;
+  width: min(292px, calc(100vw - 24px));
+  padding: 12px 13px;
+  border-radius: 12px;
+  background: #18181b;
+  color: #ffffff;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 11.5px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.mg-price-help-pop p {
+  margin: 0;
+  color: #e4e4e7;
+}
+
+.mg-price-help-pop__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.mg-price-help-pop__actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: transparent;
+  color: #ffffff !important;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.mg-price-help-pop__actions a:hover {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #18181b !important;
+}
