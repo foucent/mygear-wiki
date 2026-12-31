@@ -46,6 +46,11 @@ hide:
   </thead>
   <tbody>
 <tr data-added="2026-12-31" data-category="butterfly">
+      <td><img src="/images/harimoto-alc-w-code-jp-89g/01.thumb.webp" data-full-src="/images/harimoto-alc-w-code-jp-89g/01.jpg" alt="Harimoto ALC | W-Code | JP | FL | 89g" loading="lazy" data-gallery="/images/harimoto-alc-w-code-jp-89g/01.jpg,/images/harimoto-alc-w-code-jp-89g/02.jpg,/images/harimoto-alc-w-code-jp-89g/03.jpg,/images/harimoto-alc-w-code-jp-89g/04.jpg,/images/harimoto-alc-w-code-jp-89g/05.jpg,/images/harimoto-alc-w-code-jp-89g/06.jpg,/images/harimoto-alc-w-code-jp-89g/07.jpg"></td>
+      <td>Harimoto ALC | W-Code | JP | FL | 89g</td>
+      <td style="text-align:right">$98</td>
+    </tr>
+<tr data-added="2026-12-31" data-category="butterfly">
       <td><img src="/images/harimoto-alc-y-code-jp-91g/01.thumb.webp" data-full-src="/images/harimoto-alc-y-code-jp-91g/01.jpg" alt="Harimoto ALC | Y-Code | JP | FL | 91g" loading="lazy" data-gallery="/images/harimoto-alc-y-code-jp-91g/01.jpg,/images/harimoto-alc-y-code-jp-91g/02.jpg,/images/harimoto-alc-y-code-jp-91g/03.jpg,/images/harimoto-alc-y-code-jp-91g/04.jpg,/images/harimoto-alc-y-code-jp-91g/05.jpg,/images/harimoto-alc-y-code-jp-91g/06.jpg,/images/harimoto-alc-y-code-jp-91g/07.jpg"></td>
       <td>Harimoto ALC | Y-Code | JP | FL | 91g</td>
       <td style="text-align:right">$110</td>
