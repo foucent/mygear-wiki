@@ -45,6 +45,11 @@ hide:
     </tr>
   </thead>
   <tbody>
+<tr data-added="2026-12-31" data-category="butterfly">
+      <td><img src="/images/harimoto-alc-y-code-jp-91g/01.thumb.webp" data-full-src="/images/harimoto-alc-y-code-jp-91g/01.jpg" alt="Harimoto ALC | Y-Code | JP | FL | 91g" loading="lazy" data-gallery="/images/harimoto-alc-y-code-jp-91g/01.jpg,/images/harimoto-alc-y-code-jp-91g/02.jpg,/images/harimoto-alc-y-code-jp-91g/03.jpg,/images/harimoto-alc-y-code-jp-91g/04.jpg,/images/harimoto-alc-y-code-jp-91g/05.jpg,/images/harimoto-alc-y-code-jp-91g/06.jpg,/images/harimoto-alc-y-code-jp-91g/07.jpg"></td>
+      <td>Harimoto ALC | Y-Code | JP | FL | 91g</td>
+      <td style="text-align:right">$110</td>
+    </tr>
 <tr data-added="2026-12-29" data-category="dhs">
       <td><img src="/images/dhs-s968-no-025-89g/01.thumb.webp" data-full-src="/images/dhs-s968-no-025-89g/01.jpg" alt="DHS S968 | Sun Yingsha | No.025 | FL | 6.05mm | 89g" loading="lazy" data-gallery="/images/dhs-s968-no-025-89g/01.jpg,/images/dhs-s968-no-025-89g/02.jpg,/images/dhs-s968-no-025-89g/03.jpg,/images/dhs-s968-no-025-89g/04.jpg,/images/dhs-s968-no-025-89g/05.jpg,/images/dhs-s968-no-025-89g/06.jpg,/images/dhs-s968-no-025-89g/07.jpg,/images/dhs-s968-no-025-89g/08.jpg"></td>
       <td>DHS S968 | Sun Yingsha | No.025 | FL | 6.05mm | 89g</td>
