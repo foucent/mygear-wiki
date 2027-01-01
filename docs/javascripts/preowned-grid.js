@@ -387,7 +387,7 @@
           setMarketPrice(priceEl, "$" + Math.round(price));
         } else if (isAskPrice) {
           setMarketPrice(priceEl, "");
-        } else if (fromPopular) {
+        } else {
           var priceValue = document.createElement("span");
           priceValue.className = "mg-preowned-card__price-value";
           priceValue.textContent = "$" + Math.round(price);
